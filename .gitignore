@@ -4,6 +4,7 @@ Logs
 .vscode
 Library
 Build
+*.slnx
 *.csproj
 *.sln
 *.unityproj
