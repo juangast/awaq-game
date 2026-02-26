@@ -1,0 +1,12 @@
+# Unity YAML merge
+*.anim merge=unityyamlmerge eol=lf
+*.asset merge=unityyamlmerge eol=lf
+*.controller merge=unityyamlmerge eol=lf
+*.mat merge=unityyamlmerge eol=lf
+*.meta merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.unity merge=unityyamlmerge eol=lf
+*.overrideController merge=unityyamlmerge eol=lf
+*.asmdef merge=unityyamlmerge eol=lf
+*.asmref merge=unityyamlmerge eol=lf
+*.inputactions merge=unityyamlmerge eol=lf
