@@ -5,3 +5,11 @@ Logs
 .vscode
 Library
 Build
+*.csproj
+*.sln
+*.unityproj
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
