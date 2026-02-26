@@ -13,3 +13,4 @@ Build
 *.booproj
 *.svd
 *.pdb
+.DS_Store
