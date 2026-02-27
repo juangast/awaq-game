@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 48c5729e24b9373478fd1a6a003787f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8229506849137262367
+    second: "laberinto_dise\xF1o_0"
+  - first:
+      213: 5531864396441055947
+    second: "laberinto_dise\xF1o_1"
+  - first:
+      213: -1880275300631947309
+    second: "laberinto_dise\xF1o_2"
+  - first:
+      213: 6862652930747612004
+    second: "laberinto_dise\xF1o_3"
+  - first:
+      213: -1431694278296172921
+    second: "laberinto_dise\xF1o_4"
+  - first:
+      213: -2186840602941218235
+    second: "laberinto_dise\xF1o_5"
+  - first:
+      213: -3933902004589286293
+    second: "laberinto_dise\xF1o_6"
+  - first:
+      213: -5407725284306277817
+    second: "laberinto_dise\xF1o_7"
+  - first:
+      213: 4077978113805332045
+    second: "laberinto_dise\xF1o_8"
+  - first:
+      213: -3530329886050330705
+    second: "laberinto_dise\xF1o_9"
+  - first:
+      213: 3473503243819331556
+    second: "laberinto_dise\xF1o_10"
+  - first:
+      213: 600480639221792947
+    second: "laberinto_dise\xF1o_11"
+  - first:
+      213: -6880653726711272273
+    second: "laberinto_dise\xF1o_12"
+  - first:
+      213: -711910921799757216
+    second: "laberinto_dise\xF1o_13"
+  - first:
+      213: 6547083290161071260
+    second: "laberinto_dise\xF1o_14"
+  - first:
+      213: -8056476854683780193
+    second: "laberinto_dise\xF1o_15"
+  - first:
+      213: 7326181706299485409
+    second: "laberinto_dise\xF1o_16"
+  - first:
+      213: -1405865371481159191
+    second: "laberinto_dise\xF1o_17"
+  - first:
+      213: -7407444310029660456
+    second: "laberinto_dise\xF1o_18"
+  - first:
+      213: 4577841092048979574
+    second: "laberinto_dise\xF1o_19"
+  - first:
+      213: -6577648449400784442
+    second: "laberinto_dise\xF1o_20"
+  - first:
+      213: -3008776553975869868
+    second: "laberinto_dise\xF1o_21"
+  - first:
+      213: -8190932279681831884
+    second: "laberinto_dise\xF1o_22"
+  - first:
+      213: 6989920230274587148
+    second: "laberinto_dise\xF1o_23"
+  - first:
+      213: 2398236333033474842
+    second: "laberinto_dise\xF1o_24"
+  - first:
+      213: 1864322073020873667
+    second: "laberinto_dise\xF1o_25"
+  - first:
+      213: 7424797424157413194
+    second: "laberinto_dise\xF1o_26"
+  - first:
+      213: 4581873265179691126
+    second: "laberinto_dise\xF1o_27"
+  - first:
+      213: 3549472481589284001
+    second: "laberinto_dise\xF1o_28"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1351
+        width: 413
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0878c5f1beacd80800000000000000
+      internalID: -8229506849137262367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_1"
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1399
+        width: 337
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2ff770c5125cc40800000000000000
+      internalID: 5531864396441055947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_2"
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 1167
+        width: 298
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d754e1839be7e5e0800000000000000
+      internalID: -1880275300631947309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_3"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1187
+        width: 567
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b310a0b7a0d3f50800000000000000
+      internalID: 6862652930747612004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_4"
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1353
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786823ba3a9912ce0800000000000000
+      internalID: -1431694278296172921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_5"
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1159
+        width: 197
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 542a949de08c6a1e0800000000000000
+      internalID: -2186840602941218235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_6"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1045
+        width: 369
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c224338f8f769c0800000000000000
+      internalID: -3933902004589286293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_7"
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1068
+        width: 221
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74aa60a5186e3f4b0800000000000000
+      internalID: -5407725284306277817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_8"
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 990
+        width: 435
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e2f2b0d73e79830800000000000000
+      internalID: 4077978113805332045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_9"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 751
+        width: 351
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa756025cafb10fc0800000000000000
+      internalID: -3530329886050330705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_10"
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 899
+        width: 604
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efa40efbcc543030800000000000000
+      internalID: 3473503243819331556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_11"
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 805
+        width: 365
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0805bb5f5555800800000000000000
+      internalID: 600480639221792947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_12"
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 798
+        width: 306
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac28ec04e10380a0800000000000000
+      internalID: -6880653726711272273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_13"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 645
+        width: 358
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062976ad9c8ce16f0800000000000000
+      internalID: -711910921799757216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_14"
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 543
+        width: 254
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9442f08099ebda50800000000000000
+      internalID: 6547083290161071260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_15"
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 654
+        width: 676
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bba675cf4a13090800000000000000
+      internalID: -8056476854683780193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_16"
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 540
+        width: 254
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec22f33273dba560800000000000000
+      internalID: 7326181706299485409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_17"
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 534
+        width: 232
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9c7daa4ec5d7ce0800000000000000
+      internalID: -1405865371481159191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_18"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 414
+        width: 389
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de813775a8733990800000000000000
+      internalID: -7407444310029660456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_19"
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 543
+        width: 258
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67604c10832c78f30800000000000000
+      internalID: 4577841092048979574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_20"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 307
+        width: 576
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9311cc59f77b4a0800000000000000
+      internalID: -6577648449400784442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_21"
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 387
+        width: 334
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e8eb35aadae36d0800000000000000
+      internalID: -3008776553975869868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_22"
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 415
+        width: 300
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ca8423d76f35e80800000000000000
+      internalID: -8190932279681831884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_23"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 858
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a55dd4a6f210160800000000000000
+      internalID: 6989920230274587148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_24"
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 191
+        width: 338
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b45ed0d3f384120800000000000000
+      internalID: 2398236333033474842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_25"
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 300
+        width: 271
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb345d3c076fd910800000000000000
+      internalID: 1864322073020873667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_26"
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 132
+        width: 169
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f43244bed2a0760800000000000000
+      internalID: 7424797424157413194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_27"
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 8
+        width: 294
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67805e87575169f30800000000000000
+      internalID: 4581873265179691126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "laberinto_dise\xF1o_28"
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 130
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac47258a62424130800000000000000
+      internalID: 3549472481589284001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "laberinto_dise\xF1o_0": -8229506849137262367
+      "laberinto_dise\xF1o_1": 5531864396441055947
+      "laberinto_dise\xF1o_10": 3473503243819331556
+      "laberinto_dise\xF1o_11": 600480639221792947
+      "laberinto_dise\xF1o_12": -6880653726711272273
+      "laberinto_dise\xF1o_13": -711910921799757216
+      "laberinto_dise\xF1o_14": 6547083290161071260
+      "laberinto_dise\xF1o_15": -8056476854683780193
+      "laberinto_dise\xF1o_16": 7326181706299485409
+      "laberinto_dise\xF1o_17": -1405865371481159191
+      "laberinto_dise\xF1o_18": -7407444310029660456
+      "laberinto_dise\xF1o_19": 4577841092048979574
+      "laberinto_dise\xF1o_2": -1880275300631947309
+      "laberinto_dise\xF1o_20": -6577648449400784442
+      "laberinto_dise\xF1o_21": -3008776553975869868
+      "laberinto_dise\xF1o_22": -8190932279681831884
+      "laberinto_dise\xF1o_23": 6989920230274587148
+      "laberinto_dise\xF1o_24": 2398236333033474842
+      "laberinto_dise\xF1o_25": 1864322073020873667
+      "laberinto_dise\xF1o_26": 7424797424157413194
+      "laberinto_dise\xF1o_27": 4581873265179691126
+      "laberinto_dise\xF1o_28": 3549472481589284001
+      "laberinto_dise\xF1o_3": 6862652930747612004
+      "laberinto_dise\xF1o_4": -1431694278296172921
+      "laberinto_dise\xF1o_5": -2186840602941218235
+      "laberinto_dise\xF1o_6": -3933902004589286293
+      "laberinto_dise\xF1o_7": -5407725284306277817
+      "laberinto_dise\xF1o_8": 4077978113805332045
+      "laberinto_dise\xF1o_9": -3530329886050330705
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
