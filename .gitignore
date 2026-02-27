@@ -1,16 +1,1 @@
-Temp
-UserSettings
-Logs
-.vscode
-Library
-Build
-*.slnx
-*.csproj
-*.sln
-*.unityproj
-*.user
-*.pidb
-*.booproj
-*.svd
-*.pdb
-.DS_Store
+
