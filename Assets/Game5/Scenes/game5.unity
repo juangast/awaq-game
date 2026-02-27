@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 25440819}
   - component: {fileID: 25440820}
   m_Layer: 0
-  m_Name: piso2 (21)
+  m_Name: piso27
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -145,11 +145,11 @@ Transform:
   m_GameObject: {fileID: 25440818}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 493.13528, y: -4.6272497, z: 0}
+  m_LocalPosition: {x: 498.14673, y: -4.5291896, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &25440820
 SpriteRenderer:
@@ -236,11 +236,11 @@ Transform:
   m_GameObject: {fileID: 33156982}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 406.6453, y: -0.47724998, z: 0}
+  m_LocalPosition: {x: 411.65674, y: -0.37918997, z: 0}
   m_LocalScale: {x: 8.994797, y: 2.9484153, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &33156984
 SpriteRenderer:
@@ -403,7 +403,7 @@ GameObject:
   - component: {fileID: 154889160}
   - component: {fileID: 154889161}
   m_Layer: 0
-  m_Name: piso2 (16)
+  m_Name: piso22
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -418,11 +418,11 @@ Transform:
   m_GameObject: {fileID: 154889159}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 401.88528, y: -4.69725, z: 0}
+  m_LocalPosition: {x: 406.89673, y: -4.5991898, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &154889161
 SpriteRenderer:
@@ -676,7 +676,7 @@ GameObject:
   - component: {fileID: 403515322}
   - component: {fileID: 403515323}
   m_Layer: 0
-  m_Name: piso2 (6)
+  m_Name: piso12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -691,11 +691,11 @@ Transform:
   m_GameObject: {fileID: 403515321}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 219.6453, y: -4.63806, z: 0}
+  m_LocalPosition: {x: 224.65672, y: -4.54, z: 0}
   m_LocalScale: {x: 2.75853, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &403515323
 SpriteRenderer:
@@ -995,7 +995,7 @@ GameObject:
   - component: {fileID: 506815336}
   - component: {fileID: 506815337}
   m_Layer: 0
-  m_Name: piso2 (18)
+  m_Name: piso24
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1010,11 +1010,11 @@ Transform:
   m_GameObject: {fileID: 506815335}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 438.44528, y: -4.6672497, z: 0}
+  m_LocalPosition: {x: 443.45673, y: -4.5691895, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &506815337
 SpriteRenderer:
@@ -1298,7 +1298,7 @@ GameObject:
   - component: {fileID: 579285207}
   - component: {fileID: 579285208}
   m_Layer: 0
-  m_Name: piso2 (2)
+  m_Name: piso10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1313,11 +1313,11 @@ Transform:
   m_GameObject: {fileID: 579285206}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 55.56856, y: -4.69725, z: 0}
+  m_LocalPosition: {x: 60.58, y: -4.5991898, z: 0}
   m_LocalScale: {x: 2.75853, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &579285208
 SpriteRenderer:
@@ -1473,7 +1473,7 @@ GameObject:
   - component: {fileID: 638728640}
   - component: {fileID: 638728641}
   m_Layer: 0
-  m_Name: piso2 (5)
+  m_Name: piso7
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1928,7 +1928,7 @@ GameObject:
   - component: {fileID: 801968341}
   - component: {fileID: 801968342}
   m_Layer: 0
-  m_Name: piso2 (7)
+  m_Name: piso13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1943,11 +1943,11 @@ Transform:
   m_GameObject: {fileID: 801968340}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 237.9953, y: -4.65725, z: 0}
+  m_LocalPosition: {x: 243.00673, y: -4.55919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &801968342
 SpriteRenderer:
@@ -2019,7 +2019,7 @@ GameObject:
   - component: {fileID: 812390281}
   - component: {fileID: 812390282}
   m_Layer: 0
-  m_Name: piso2 (22)
+  m_Name: piso28
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2034,11 +2034,11 @@ Transform:
   m_GameObject: {fileID: 812390280}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 511.47528, y: -4.61725, z: 0}
+  m_LocalPosition: {x: 516.48676, y: -4.51919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &812390282
 SpriteRenderer:
@@ -2201,7 +2201,7 @@ GameObject:
   - component: {fileID: 839920618}
   - component: {fileID: 839920619}
   m_Layer: 0
-  m_Name: piso2 (8)
+  m_Name: piso14
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2216,11 +2216,11 @@ Transform:
   m_GameObject: {fileID: 839920617}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 256.5453, y: -4.65725, z: 0}
+  m_LocalPosition: {x: 261.55673, y: -4.55919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &839920619
 SpriteRenderer:
@@ -2292,7 +2292,7 @@ GameObject:
   - component: {fileID: 854638466}
   - component: {fileID: 854638467}
   m_Layer: 0
-  m_Name: piso2 (20)
+  m_Name: piso26
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2307,11 +2307,11 @@ Transform:
   m_GameObject: {fileID: 854638465}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 474.99527, y: -4.6672497, z: 0}
+  m_LocalPosition: {x: 480.0067, y: -4.5691895, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &854638467
 SpriteRenderer:
@@ -2576,7 +2576,7 @@ GameObject:
   - component: {fileID: 933861062}
   - component: {fileID: 933861063}
   m_Layer: 0
-  m_Name: piso2 (12)
+  m_Name: piso18
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2591,11 +2591,11 @@ Transform:
   m_GameObject: {fileID: 933861061}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 329.7653, y: -4.64725, z: 0}
+  m_LocalPosition: {x: 334.77673, y: -4.54919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &933861063
 SpriteRenderer:
@@ -2758,7 +2758,7 @@ GameObject:
   - component: {fileID: 1003553482}
   - component: {fileID: 1003553483}
   m_Layer: 0
-  m_Name: piso2 (24)
+  m_Name: piso30
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2773,11 +2773,11 @@ Transform:
   m_GameObject: {fileID: 1003553481}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 541.1353, y: -4.6672497, z: 0}
+  m_LocalPosition: {x: 546.1467, y: -4.5691895, z: 0}
   m_LocalScale: {x: 0.7814916, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1003553483
 SpriteRenderer:
@@ -2849,7 +2849,7 @@ GameObject:
   - component: {fileID: 1040242482}
   - component: {fileID: 1040242483}
   m_Layer: 0
-  m_Name: piso2 (17)
+  m_Name: piso23
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2864,11 +2864,11 @@ Transform:
   m_GameObject: {fileID: 1040242481}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 420.19528, y: -4.6672497, z: 0}
+  m_LocalPosition: {x: 425.20673, y: -4.5691895, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1040242483
 SpriteRenderer:
@@ -3383,11 +3383,11 @@ Transform:
   m_GameObject: {fileID: 1182080220}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 498.17038, y: -0.47724998, z: 0}
+  m_LocalPosition: {x: 503.18182, y: -0.37918997, z: 0}
   m_LocalScale: {x: 8.884161, y: 2.9484153, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1182080222
 SpriteRenderer:
@@ -3459,7 +3459,7 @@ GameObject:
   - component: {fileID: 1240761261}
   - component: {fileID: 1240761262}
   m_Layer: 0
-  m_Name: piso2 (9)
+  m_Name: piso15
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3474,11 +3474,11 @@ Transform:
   m_GameObject: {fileID: 1240761260}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 274.97528, y: -4.64725, z: 0}
+  m_LocalPosition: {x: 279.98672, y: -4.54919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1240761262
 SpriteRenderer:
@@ -3640,11 +3640,11 @@ Transform:
   m_GameObject: {fileID: 1291474537}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 223.1053, y: -0.4289, z: 0}
+  m_LocalPosition: {x: 228.11673, y: -0.33084, z: 0}
   m_LocalScale: {x: 8.994797, y: 3.0073836, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1291474539
 SpriteRenderer:
@@ -3716,7 +3716,7 @@ GameObject:
   - component: {fileID: 1320545647}
   - component: {fileID: 1320545648}
   m_Layer: 0
-  m_Name: piso2 (19)
+  m_Name: piso25
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3731,11 +3731,11 @@ Transform:
   m_GameObject: {fileID: 1320545646}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 456.52527, y: -4.6672497, z: 0}
+  m_LocalPosition: {x: 461.5367, y: -4.5691895, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1320545648
 SpriteRenderer:
@@ -3807,7 +3807,7 @@ GameObject:
   - component: {fileID: 1336922492}
   - component: {fileID: 1336922493}
   m_Layer: 0
-  m_Name: piso2 (4)
+  m_Name: piso6
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4090,7 +4090,7 @@ GameObject:
   - component: {fileID: 1423996261}
   - component: {fileID: 1423996262}
   m_Layer: 0
-  m_Name: piso2 (2)
+  m_Name: piso4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4300,6 +4300,32 @@ Transform:
   - {fileID: 638728640}
   - {fileID: 1807404326}
   - {fileID: 1726402857}
+  - {fileID: 1816918448}
+  - {fileID: 579285207}
+  - {fileID: 1291474538}
+  - {fileID: 1882726432}
+  - {fileID: 33156983}
+  - {fileID: 1182080221}
+  - {fileID: 1963540216}
+  - {fileID: 403515322}
+  - {fileID: 801968341}
+  - {fileID: 839920618}
+  - {fileID: 1240761261}
+  - {fileID: 1495129410}
+  - {fileID: 2116844947}
+  - {fileID: 933861062}
+  - {fileID: 1696509171}
+  - {fileID: 1570718000}
+  - {fileID: 1745103124}
+  - {fileID: 154889160}
+  - {fileID: 1040242482}
+  - {fileID: 506815336}
+  - {fileID: 1320545647}
+  - {fileID: 854638466}
+  - {fileID: 25440819}
+  - {fileID: 812390281}
+  - {fileID: 1616092493}
+  - {fileID: 1003553482}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1495129409
@@ -4313,7 +4339,7 @@ GameObject:
   - component: {fileID: 1495129410}
   - component: {fileID: 1495129411}
   m_Layer: 0
-  m_Name: piso2 (10)
+  m_Name: piso16
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4328,11 +4354,11 @@ Transform:
   m_GameObject: {fileID: 1495129409}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 293.1753, y: -4.64725, z: 0}
+  m_LocalPosition: {x: 298.18674, y: -4.54919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1495129411
 SpriteRenderer:
@@ -4586,7 +4612,7 @@ GameObject:
   - component: {fileID: 1570718000}
   - component: {fileID: 1570718001}
   m_Layer: 0
-  m_Name: piso2 (14)
+  m_Name: piso20
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4601,11 +4627,11 @@ Transform:
   m_GameObject: {fileID: 1570717999}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 366.0753, y: -4.64725, z: 0}
+  m_LocalPosition: {x: 371.08673, y: -4.54919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1570718001
 SpriteRenderer:
@@ -4768,7 +4794,7 @@ GameObject:
   - component: {fileID: 1616092493}
   - component: {fileID: 1616092494}
   m_Layer: 0
-  m_Name: piso2 (23)
+  m_Name: piso29
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4783,11 +4809,11 @@ Transform:
   m_GameObject: {fileID: 1616092492}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 529.7353, y: -4.61725, z: 0}
+  m_LocalPosition: {x: 534.7467, y: -4.51919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1616092494
 SpriteRenderer:
@@ -4950,7 +4976,7 @@ GameObject:
   - component: {fileID: 1661497735}
   - component: {fileID: 1661497736}
   m_Layer: 0
-  m_Name: piso2 (1)
+  m_Name: piso3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5132,7 +5158,7 @@ GameObject:
   - component: {fileID: 1696509171}
   - component: {fileID: 1696509172}
   m_Layer: 0
-  m_Name: piso2 (13)
+  m_Name: piso19
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5147,11 +5173,11 @@ Transform:
   m_GameObject: {fileID: 1696509170}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 347.84528, y: -4.64725, z: 0}
+  m_LocalPosition: {x: 352.85672, y: -4.54919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1696509172
 SpriteRenderer:
@@ -5314,7 +5340,7 @@ GameObject:
   - component: {fileID: 1745103124}
   - component: {fileID: 1745103125}
   m_Layer: 0
-  m_Name: piso2 (15)
+  m_Name: piso21
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5329,11 +5355,11 @@ Transform:
   m_GameObject: {fileID: 1745103123}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 384.27527, y: -4.69725, z: 0}
+  m_LocalPosition: {x: 389.2867, y: -4.5991898, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1745103125
 SpriteRenderer:
@@ -5405,7 +5431,7 @@ GameObject:
   - component: {fileID: 1762549382}
   - component: {fileID: 1762549383}
   m_Layer: 0
-  m_Name: piso2 (3)
+  m_Name: piso5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5496,7 +5522,7 @@ GameObject:
   - component: {fileID: 1807404326}
   - component: {fileID: 1807404327}
   m_Layer: 0
-  m_Name: piso2 (6)
+  m_Name: piso8
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5587,7 +5613,7 @@ GameObject:
   - component: {fileID: 1816918448}
   - component: {fileID: 1816918449}
   m_Layer: 0
-  m_Name: piso2 (1)
+  m_Name: piso9
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5602,11 +5628,11 @@ Transform:
   m_GameObject: {fileID: 1816918447}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 73.92529, y: -4.69725, z: 0}
+  m_LocalPosition: {x: 78.93674, y: -4.5991898, z: 0}
   m_LocalScale: {x: 2.75853, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1816918449
 SpriteRenderer:
@@ -5715,32 +5741,6 @@ Transform:
   - {fileID: 835455760}
   - {fileID: 1125472303}
   - {fileID: 1572996322}
-  - {fileID: 1816918448}
-  - {fileID: 579285207}
-  - {fileID: 1291474538}
-  - {fileID: 1882726432}
-  - {fileID: 33156983}
-  - {fileID: 1182080221}
-  - {fileID: 1963540216}
-  - {fileID: 403515322}
-  - {fileID: 801968341}
-  - {fileID: 839920618}
-  - {fileID: 1240761261}
-  - {fileID: 1495129410}
-  - {fileID: 2116844947}
-  - {fileID: 933861062}
-  - {fileID: 1696509171}
-  - {fileID: 1570718000}
-  - {fileID: 1745103124}
-  - {fileID: 154889160}
-  - {fileID: 1040242482}
-  - {fileID: 506815336}
-  - {fileID: 1320545647}
-  - {fileID: 854638466}
-  - {fileID: 25440819}
-  - {fileID: 812390281}
-  - {fileID: 1616092493}
-  - {fileID: 1003553482}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1855364098
@@ -5860,11 +5860,11 @@ Transform:
   m_GameObject: {fileID: 1882726431}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 314.74527, y: -0.4227, z: 0}
+  m_LocalPosition: {x: 319.7567, y: -0.32463992, z: 0}
   m_LocalScale: {x: 8.994797, y: 2.9666953, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1882726433
 SpriteRenderer:
@@ -5936,7 +5936,7 @@ GameObject:
   - component: {fileID: 1963540216}
   - component: {fileID: 1963540217}
   m_Layer: 0
-  m_Name: piso2 (5)
+  m_Name: piso11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5951,11 +5951,11 @@ Transform:
   m_GameObject: {fileID: 1963540215}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 201.2953, y: -4.63806, z: 0}
+  m_LocalPosition: {x: 206.30673, y: -4.54, z: 0}
   m_LocalScale: {x: 2.75853, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &1963540217
 SpriteRenderer:
@@ -6197,7 +6197,7 @@ GameObject:
   - component: {fileID: 2116844947}
   - component: {fileID: 2116844948}
   m_Layer: 0
-  m_Name: piso2 (11)
+  m_Name: piso17
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6212,11 +6212,11 @@ Transform:
   m_GameObject: {fileID: 2116844946}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 311.5153, y: -4.64725, z: 0}
+  m_LocalPosition: {x: 316.52673, y: -4.54919, z: 0}
   m_LocalScale: {x: 2.75853, y: 1.0142336, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1833669198}
+  m_Father: {fileID: 1485816091}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2116844948
 SpriteRenderer:
