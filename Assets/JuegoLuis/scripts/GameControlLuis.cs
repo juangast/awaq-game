@@ -45,9 +45,6 @@ public class GameControlLuis : MonoBehaviour
 
     void init()
     {
-       if(uiController != null){
-            uiController.StartTimer();
-        }
     }
 
     public int GetCurrentLives()

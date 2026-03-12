@@ -48,7 +48,8 @@ public class UIControllerLuis : MonoBehaviour
 
     public void StartTimer()
     {
-        StartCoroutine(MatchTime());
+        StopCoroutine(nameof(MatchTime));
+        StartCoroutine(nameof(MatchTime));
     }
 
     public void UpdateLives()
@@ -63,10 +64,12 @@ public class UIControllerLuis : MonoBehaviour
 
     IEnumerator MatchTime()
     {
-        yield return new WaitForSeconds(1);
-        time += 1;
-        ActiveText();
-        StartCoroutine(MatchTime());
+        while (true)
+        {
+            yield return new WaitForSeconds(1);
+            time += 1;
+            ActiveText();
+        }
     }
 
     public void UpdatePoints()
