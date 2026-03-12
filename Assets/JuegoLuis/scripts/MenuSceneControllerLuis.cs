@@ -8,12 +8,13 @@ public class MenuSceneControllerLuis : MonoBehaviour
     {
         SFXManagerLuis.Instance.PlayButtonPress();
         SceneManager.LoadScene("DifficultySceneLuis");
+        
     }
 
     public void End()
     {
         SFXManagerLuis.Instance.PlayButtonPress();
-        UnityEditor.EditorApplication.isPlaying = false;
+        SceneManager.LoadScene("MenuTresJuegos");
         //Application.Quit();
     }
 }

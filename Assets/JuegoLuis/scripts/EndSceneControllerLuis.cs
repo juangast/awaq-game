@@ -25,7 +25,7 @@ public class EndSceneControllerLuis : MonoBehaviour
     public void LeaveGame()
     {
         SFXManagerLuis.Instance.PlayButtonPress();
-        UnityEditor.EditorApplication.isPlaying = false;
+        SceneManager.LoadScene("MenuTresJuegos");
         //Application.Quit();
     }
 }
