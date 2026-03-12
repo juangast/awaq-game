@@ -43,6 +43,12 @@ public class SFXManagerLuis : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        if (scene.name == "MenuTresJuegos")
+        {
+            Instance = null;
+            Destroy(gameObject);
+            return;
+        }
         PlayMusicForScene(scene.name);
     }
 
