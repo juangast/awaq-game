@@ -56,10 +56,7 @@ public class AdministradorFinalAaron : MonoBehaviour
 
     public void SalirJuegoAaron()
     {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
+        SceneManager.LoadScene("MenuTresJuegos");
+
     }
 }
