@@ -83,20 +83,14 @@ public class PlayerBehaviorLuis : MonoBehaviour
             case PlayerAnimation.run:
                 animatorController.SetBool("isJumping", false);
                 animatorController.SetBool("isSliding", false);
-                boxCollider.size = standingSize;
-                boxCollider.offset = standingOffset;
                 break;
             case PlayerAnimation.jump:
                 animatorController.SetBool("isJumping", true);
                 animatorController.SetBool("isSliding", false);
-                boxCollider.size = standingSize;
-                boxCollider.offset = standingOffset;
                 break;
             case PlayerAnimation.slide:
                 animatorController.SetBool("isSliding", true);
                 animatorController.SetBool("isJumping", false);
-                boxCollider.size = new Vector2(standingSize.x, standingSize.y * 0.5f);
-                boxCollider.offset = new Vector2(standingOffset.x, standingOffset.y - standingSize.y * 0.25f);
                 break;
         }
     }

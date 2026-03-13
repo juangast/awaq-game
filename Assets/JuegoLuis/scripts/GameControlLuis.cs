@@ -27,6 +27,7 @@ public class GameControlLuis : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        Time.timeScale = 1f;
         uiController = FindAnyObjectByType<UIControllerLuis>();
         if (uiController != null) uiController.StartTimer();
     }

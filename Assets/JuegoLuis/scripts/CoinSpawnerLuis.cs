@@ -33,7 +33,7 @@ public class CoinSpawnerLuis : MonoBehaviour
         float checkWidth = coinSpacingX + 3f;
         float checkHeight = (groupSize >= 3 ? coinSpacingY : 0f) + 3f;
         Collider2D hit = Physics2D.OverlapBox(spawnPos, new Vector2(checkWidth, checkHeight), 0f);
-        if (hit != null && !hit.CompareTag("Player"))
+        if (hit != null)
         {
             spawnPos.x += checkWidth + 2f;
         }
