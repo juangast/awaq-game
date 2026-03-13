@@ -25,7 +25,7 @@ public class QuestionBoxSpawnerLuis : MonoBehaviour
         Vector3 spawnPos = new Vector3(spawnX, y, 0f);
 
         Collider2D hit = Physics2D.OverlapCircle(spawnPos, 3f);
-        if (hit != null && !hit.CompareTag("Player"))
+        if (hit != null)
         {
             spawnPos.x += 5f;
         }
