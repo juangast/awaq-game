@@ -10,7 +10,7 @@ public class menuControllerMainL : MonoBehaviour
 
     public void Laberinto()
     {
-        // TODO: implement
+        SceneManager.LoadScene("EntrarJuan");
     }
 
     public void CombatePorEducacion()
