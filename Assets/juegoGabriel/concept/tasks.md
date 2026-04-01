@@ -1,171 +1,201 @@
-# 📋 Plan de Desarrollo - Sinergia Agrónoma
+# ✅ Task List
 
-## 1. Núcleo del dominio (Core Logic)
+## 🧱 1. Core de dominio (Grid + Cell + Plant)
 
-### 1.1 Modelo de datos
-- [ ] Definir clase `Grid`
-  - [ ] Estructura matricial de `GridCell`
-  - [ ] Método `getCell(x, y)`
-  - [ ] Método para iterar celdas
+### Grid & GridCell
+- [ ] Implementar `Grid` con `matrix: List<List<GridCell>>`
+- [ ] Implementar inicialización de grid con tamaño configurable
+- [ ] Implementar `GetCell(x, y)`
+- [ ] Implementar validación de coordenadas
+- [ ] Implementar `tick()` base (sin lógica aún)
 
-- [ ] Definir clase `GridCell`
-  - [ ] Propiedad `waterLevel`
-  - [ ] Propiedad `nutrientLevel`
-  - [ ] Propiedad `plant: PlantEntity | null`
-  - [ ] Validar límites de valores
+### GridCell
+- [ ] Implementar propiedades:
+  - [ ] `waterLevel`
+  - [ ] `nutrientLevel`
+- [ ] Implementar referencia opcional a `PlantEntity`
+- [ ] Implementar helpers:
+  - [ ] `HasPlant()`
+  - [ ] `AddWater(int)`
+  - [ ] `AddNutrients(int)`
 
-- [ ] Definir clase `PlantEntity`
-  - [ ] Propiedad `health`
-  - [ ] Parámetros de consumo (agua/nutrientes)
-
-- [ ] Definir clase `GameState`
-  - [ ] Turno actual
-  - [ ] Ronda actual
-  - [ ] Puntos de acción
-  - [ ] Clima actual
-  - [ ] Predicción de clima
-  - [ ] Estado global del huerto
-
----
-
-### 1.2 Sistema hídrico
-- [ ] Implementar absorción de agua por planta
-- [ ] Implementar lógica de desbordamiento entre celdas vecinas
-- [ ] Definir umbral de desbordamiento
-- [ ] Implementar reglas de reducción de agua (ej. evaporación opcional)
+### PlantEntity
+- [ ] Implementar atributos:
+  - [ ] `health`
+  - [ ] `waterLevel`
+  - [ ] `nutrientLevel`
+  - [ ] `waterAbsorptionCapacity`
+  - [ ] `waterNeeded`
+  - [ ] `nutrientsNeeded`
+- [ ] Implementar:
+  - [ ] `absorb(water, nutrients)`
+  - [ ] `heal(int)`
+- [ ] Implementar degradación por falta de recursos
 
 ---
 
-### 1.3 Sistema de nutrientes
-- [ ] Implementar transporte de nutrientes junto con el agua
-- [ ] Implementar absorción de nutrientes por planta
-- [ ] Implementar lixiviación (pérdida por exceso de agua)
-- [ ] Validar límites (no negativos, no overflow)
+## 🌊 2. Sistemas de simulación
+
+### Sistema hídrico
+- [ ] Implementar propagación de agua a vecinos
+- [ ] Definir regla de overflow (threshold)
+- [ ] Implementar absorción de agua por plantas
+
+### Sistema de nutrienteshttps://accounts.google.com/SignOutOptions?hl=es&continue=https://gemini.google.com/app/fe1bfb56a3c6dc45%3Fhl%3Des&ec=GBRAkgU
+- [ ] Implementar transporte de nutrientes con agua
+- [ ] Implementar lixiviación (pérdida)
+- [ ] Integrar con absorción de planta
 
 ---
 
-### 1.4 Sistema de plantas
-- [ ] Implementar cálculo de salud por turno
-- [ ] Definir estados de planta (saludable, estresada, muriendo, muerta)
-- [ ] Implementar transición de estados
-- [ ] Implementar eliminación automática de plantas muertas
+## 🔁 3. Ciclo de turnos
 
----
-
-### 1.5 Sistema climático
-- [ ] Definir tipos de clima (Sunny, Rainy, DryHot)
-- [ ] Implementar efectos del clima sobre celdas
-- [ ] Implementar sistema de predicción con probabilidad
-
----
-
-### 1.6 Loop de simulación
-- [ ] Implementar `simulateTurn()`
+### SimulationState
+- [ ] Implementar `OnEnter()`
+  - [ ] Ejecutar `grid.tick()`
   - [ ] Aplicar clima
-  - [ ] Ejecutar sistema hídrico
-  - [ ] Ejecutar sistema de nutrientes
-  - [ ] Actualizar plantas
+- [ ] Implementar transición a `DecisionState`
 
-- [ ] Implementar `playerTurn()`
-- [ ] Controlar flujo de rondas (5, 10, 15)
-- [ ] Resetear puntos de acción por ronda
+### DecisionState
+- [ ] Implementar `actionPoints`
+- [ ] Resetear puntos al entrar
+- [ ] Reducir puntos por acción
+- [ ] Bloquear acciones si no hay puntos
 
----
+### GameState base
+- [ ] Implementar:
+  - [ ] `OnEnter()`
+  - [ ] `OnExit()`
+  - [ ] `handle(Event, data)`
 
-## 2. Sistema de acciones del jugador
-
-### 2.1 Infraestructura de acciones
-- [ ] Definir interfaz/base `Action`
-  - [ ] Método `execute(gameState)`
-  - [ ] Definir costo en puntos
-
-- [ ] Implementar validaciones
-  - [ ] Verificar puntos suficientes
-  - [ ] Verificar celda válida
-
----
-
-### 2.2 Acciones específicas
-- [ ] Implementar `WaterCellAction`
-- [ ] Implementar `FertilizeCellAction`
-- [ ] Implementar `DrainCellAction`
-- [ ] Implementar `HealPlantAction`
-- [ ] Implementar `TransplantAction`
-  - [ ] Movimiento simple
-  - [ ] Intercambio (doble costo)
-
-- [ ] Implementar `RemovePlantAction`
+### GameManager
+- [ ] Implementar singleton
+- [ ] Implementar:
+  - [ ] `Dispatch(Event, data)`
+  - [ ] `Transition(GameState)`
+- [ ] Integrar:
+  - [ ] `_grid`
+  - [ ] `_panel`
+  - [ ] `_sfx`
 
 ---
 
-### 2.3 Sistema de puntos de acción
-- [ ] Inicializar puntos por ronda
-- [ ] Reducir puntos al ejecutar acciones
-- [ ] Bloquear acciones sin puntos suficientes
+## 🎮 4. Input + interacción con grid
+
+### GridView
+- [ ] Implementar `BindGrid(Grid)`
+- [ ] Implementar `ResolveCoordinate(Vector3) → Vector2`
+- [ ] Implementar `OnPointerClick()`
+  - [ ] Convertir a celda
+  - [ ] Disparar `Event.CellClicked`
+
+### Eventos
+- [ ] Implementar enum `Event`
+- [ ] Mapear eventos:
+  - [ ] `CellClicked`
+  - [ ] `WaterClicked`
+  - [ ] `FeedClicked`
+  - [ ] `HealClicked`
+  - [ ] `MoveClicked`
 
 ---
 
-## 3. UI / Interacción
+## 🧪 5. Acciones del jugador
 
-### 3.1 Grid visual
-- [ ] Renderizar cuadrícula isométrica
-- [ ] Implementar selección de celda
-- [ ] Resaltar celda seleccionada
+### Acciones sobre celda
+- [ ] Implementar:
+  - [ ] Regar (`+water`)
+  - [ ] Abonar (`+nutrients`)
+  - [ ] Curar planta
+- [ ] Validar costo de acción
 
----
-
-### 3.2 Panel de celda
-- [ ] Mostrar información de celda
-  - [ ] Agua
-  - [ ] Nutrientes
-  - [ ] Estado de planta
-
-- [ ] Mostrar acciones disponibles dinámicamente
-
----
-
-### 3.3 Mapas de calor
-- [ ] Implementar visualización de agua
-- [ ] Implementar visualización de nutrientes
-- [ ] Definir escala de colores
+### Transplante
+- [ ] Implementar selección doble:
+  - [ ] celda origen
+  - [ ] celda destino
+- [ ] Implementar:
+  - [ ] mover planta
+  - [ ] swap (doble costo)
 
 ---
 
-### 3.4 HUD de juego
-- [ ] Mostrar turno actual
-- [ ] Mostrar ronda actual
-- [ ] Mostrar puntos de acción
-- [ ] Mostrar clima actual
-- [ ] Mostrar predicción de clima
+## 🧾 6. UI (Panel system)
+
+### PanelController
+- [ ] Implementar `DisplayPage(Page)`
+- [ ] Integrar:
+  - [ ] ActionPanel
+  - [ ] InfoPanel
+  - [ ] InspectionPanel
+
+### ActionPanel
+- [ ] Implementar triggers:
+  - [ ] `TriggerFeedAction`
+  - [ ] `TriggerWaterAction`
+  - [ ] `TriggerHealAction`
+  - [ ] `TriggerMoveAction`
+- [ ] Conectar con `GameManager.Dispatch`
+
+### InfoPanel
+- [ ] Mostrar:
+  - [ ] agua
+  - [ ] nutrientes
+  - [ ] estado de planta
+- [ ] Implementar navegación:
+  - [ ] `Next`
+  - [ ] `Prev`
+  - [ ] `Skip`
 
 ---
 
-### 3.5 Flujo de pantallas
-- [ ] Implementar menú principal
-- [ ] Implementar selección de rondas (5, 10, 15)
-- [ ] Implementar pantalla de resultado (victoria/derrota)
-- [ ] Implementar opción de reinicio o volver al menú
+## 🌦️ 7. Sistema de clima
+
+### Weather
+- [ ] Implementar enum:
+  - [ ] Cloudy
+  - [ ] Rainy
+  - [ ] Stormy
+  - [ ] Sunny
+  - [ ] DryHot
+
+### Integración
+- [ ] Aplicar efectos en `SimulationState`
+  - [ ] lluvia → +agua
+  - [ ] calor → evaporación
+  - [ ] tormenta → distribución agresiva
 
 ---
 
-## 4. Sistema de puntuación
+## 🎨 8. Visualización (Tilemap)
 
-- [ ] Definir cálculo de salud global del huerto
-- [ ] Definir umbral de victoria
-- [ ] Implementar cálculo de score final
-- [ ] Mostrar resultado al jugador
+### GridView visual
+- [ ] Implementar:
+  - [ ] `DisplayNumericMap()`
+  - [ ] `DisplayNutrientMap()`
+- [ ] Mapear valores a colores (heatmap)
 
 ---
 
-## 5. Orden sugerido de implementación
+## 🔊 9. SFX
 
-- [ ] Modelo de datos
-- [ ] Loop de simulación (sin UI)
-- [ ] Sistema hídrico
-- [ ] Sistema de nutrientes
-- [ ] Sistema de plantas
-- [ ] Sistema climático
-- [ ] Acciones del jugador
-- [ ] UI básica
-- [ ] Mapas de calor
-- [ ] Sistema de puntuación
+### SFXController
+- [ ] Implementar:
+  - [ ] `Play()`
+  - [ ] `Play(string sound)`
+- [ ] Integrar con:
+  - [ ] regar
+  - [ ] abonar
+  - [ ] error (sin puntos)
+
+---
+
+## 🧪 10. Integración final
+
+- [ ] Flujo completo:
+  - [ ] click celda → selección
+  - [ ] panel muestra info
+  - [ ] ejecutar acción
+  - [ ] consumir puntos
+- [ ] Loop:
+  - [ ] Decision → Simulation → Decision
+- [ ] Condición básica de fin (turnos)
