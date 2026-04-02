@@ -3,34 +3,31 @@
 ## 🧱 1. Core de dominio (Grid + Cell + Plant)
 
 ### Grid & GridCell
-- [ ] Implementar `Grid` con `matrix: List<List<GridCell>>`
-- [ ] Implementar inicialización de grid con tamaño configurable
-- [ ] Implementar `GetCell(x, y)`
-- [ ] Implementar validación de coordenadas
-- [ ] Implementar `tick()` base (sin lógica aún)
+- [X] Implementar `Grid` con `matrix: List<List<GridCell>>`
+- [X] Implementar inicialización de grid con tamaño configurable
+- [X] Implementar `GetCell(x, y)`
+- [X] Implementar `SimulationTurn()`
 
 ### GridCell
-- [ ] Implementar propiedades:
-  - [ ] `waterLevel`
-  - [ ] `nutrientLevel`
-- [ ] Implementar referencia opcional a `PlantEntity`
-- [ ] Implementar helpers:
-  - [ ] `HasPlant()`
-  - [ ] `AddWater(int)`
-  - [ ] `AddNutrients(int)`
+- [X] Implementar propiedades:
+  - [X] `water`
+  - [X] `nutrients`
+- [X] Implementar referencia opcional a `PlantEntity`
+- [X] Implementar helpers:
+  - [X] `HasPlant()`
 
-### PlantEntity
-- [ ] Implementar atributos:
-  - [ ] `health`
-  - [ ] `waterLevel`
-  - [ ] `nutrientLevel`
-  - [ ] `waterAbsorptionCapacity`
-  - [ ] `waterNeeded`
-  - [ ] `nutrientsNeeded`
-- [ ] Implementar:
-  - [ ] `absorb(water, nutrients)`
-  - [ ] `heal(int)`
-- [ ] Implementar degradación por falta de recursos
+### Plant
+- [X] Implementar atributos:
+  - [X] `health`
+  - [X] `water`
+  - [X] `nutrients`
+  - [X] `absorptionCapacity`
+  - [X] `waterNeeded`
+  - [X] `nutrientsNeeded`
+- [X] Implementar:
+  - [X] `absorb(water, nutrients)`
+  - [X] `heal(int)`
+- [X] Implementar degradación por falta de recursos
 
 ---
 
@@ -41,7 +38,7 @@
 - [ ] Definir regla de overflow (threshold)
 - [ ] Implementar absorción de agua por plantas
 
-### Sistema de nutrienteshttps://accounts.google.com/SignOutOptions?hl=es&continue=https://gemini.google.com/app/fe1bfb56a3c6dc45%3Fhl%3Des&ec=GBRAkgU
+### Sistema de nutrientes
 - [ ] Implementar transporte de nutrientes con agua
 - [ ] Implementar lixiviación (pérdida)
 - [ ] Integrar con absorción de planta
