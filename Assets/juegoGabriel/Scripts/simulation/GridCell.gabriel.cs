@@ -1,3 +1,6 @@
+using System;
+
+
 /// <summary>
 /// Unit that is part of the main 'Grid'. It has individual water and nutrient levels
 /// and can possess a plant that feeds from it on every turn.
@@ -5,8 +8,8 @@
 public class GridCell{
     
     // Resource constrains (constant)
-    private int maxWaterCapacity {get;init;}
-    private int maxNutrientCapacity {get;init;}
+    private int maxWaterCapacity {get;set;}
+    private int maxNutrientCapacity {get;set;}
 
     // Current state (variable)
     public int water {get;set;}
@@ -34,8 +37,8 @@ public class GridCell{
 
     // Helpers
     public void ClampResources(){
-        soil.water     = Math.Max(0, Math.Min(maxWaterCapacity, soil.water));
-        soil.nutrients = Math.Max(0, Math.Min(maxNutrientCapacity, soil.nutrients));
+        water     = Math.Max(0, Math.Min(maxWaterCapacity, water));
+        nutrients = Math.Max(0, Math.Min(maxNutrientCapacity, nutrients));
     }
 
     public bool BindPlant(Plant plant){

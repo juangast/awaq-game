@@ -1,3 +1,6 @@
+using System.Collections.Generic;
+
+
 /// <summary>
 /// Main model which contains all cells and plants to be
 /// updated on each simulation turn. Simulation rules are encapsulated on this class and its aggregates.
@@ -48,7 +51,7 @@ public class Grid {
                 var neighbors = GetNeighbors(x, y);
 
                 foreach (var (nx, ny) in neighbors){
-                    
+
                     if (available <= 0) break;
 
                     var neighbor = cells[nx, ny];
@@ -69,7 +72,6 @@ public class Grid {
             }
         }
     }
-
 
     private void UpdatePlants(){
         for (int x = 0; x < width; x++){

@@ -1,3 +1,6 @@
+using System;
+
+
 /// <summary>
 /// Entity that lives on a 'GridCell' and consumes resources from it.
 /// It contains internal health, water and nutrient levels.
@@ -5,13 +8,13 @@
 public class Plant{
 
     // Resource constrains (constant)
-    protected int maxHealth {get;init;}
-    protected int maxWaterCapacity {get;init;}
-    protected int maxNutrientCapacity {get;init;}
+    protected int maxHealth {get;set;}
+    protected int maxWaterCapacity {get;set;}
+    protected int maxNutrientCapacity {get;set;}
 
-    public int waterNeeded {get;init;}
-    public int nutrientsNeeded {get;init;}
-    public int absorptionCapacity {get;init;}
+    public int waterNeeded {get;set;}
+    public int nutrientsNeeded {get;set;}
+    public int absorptionCapacity {get;set;}
 
     // Current state (variable)
     public int health {get;set;}
@@ -28,7 +31,7 @@ public class Plant{
         nutrientsNeeded     = 8;
         absorptionCapacity  = 5;
 
-        // Initial state
+        // setial state
         health = maxHealth;
         water  = waterNeeded;
         nutrients = nutrientsNeeded;
@@ -63,10 +66,10 @@ public class Plant{
         soil.nutrients -= nutrientAbsorption;
 
         ClampResources();
-        soild.ClampResources();
+        soil.ClampResources();
     }
 
-    private void Update(){
+    public void Update(){
         
         int waterDeficit = waterNeeded - water;
         int nutrientDeficit = nutrientsNeeded - nutrients;
