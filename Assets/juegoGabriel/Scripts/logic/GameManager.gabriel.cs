@@ -1,14 +1,17 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+/// <summary>
+/// Main controller of the game. It holds the main model (Grid) and manages the current game state.
+/// </summary>
 public class GameManager : MonoBehaviour{
 
     // Hardcoded values
     private const int GRID_WIDTH  = 11;
     private const int GRID_HEIGHT = 11;
 
-    private Grid grid;
-    private Dictionary<GameStates, GameState> states;
+    public Grid grid { get; private set; }
+    private Dictionary<StateType, GameState> states;
     private GameState currentState;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -16,22 +19,40 @@ public class GameManager : MonoBehaviour{
 
         grid = new Grid(GRID_WIDTH,GRID_HEIGHT);
 
-        states = new Dictionary<GameStates, GameState>();
+        states = new Dictionary<StateType, GameState>();
 
         // TODO : Implement each individual state
-        // states[GameStates.PlayerTurn] = new PlayerTurnState(this);
-        // states[GameStates.Simulation] = new SimulationState(this);
-        // states[GameStates.GameOver]   = new GameOverState(this);
+
+        // states[StateType.PlayerTurn] = new PlayerTurnState(this);
+        // states[StateType.Simulation] = new SimulationState(this);
+        // states[StateType.GameOver]   = new GameOverState(this);
     }
 
-    public Grid GetGrid(){
-        return grid;
+    /// <summary>
+    /// Dispatches a game event to the current state.
+    /// States are responsible for handling events and performing state transitions when necessary.
+    /// </summary>
+    /// <param name="gameEvent">
+    /// Encapsulates information about a user interaction or game occurrence.
+    /// </param>
+    public void Dispatch(Event gameEvent){
+
+        if(currentState == null) return;
+
+        currentState.HandleEvent(gameEvent);
     }
 
-    public void Dispatch(Events eventType, object data){
-        currentState.HandleEvent(eventType, data);
-    }
-    public bool Transition(GameStates newState){
+    /// <summary>
+    /// Transitions the game to a new state. 
+    /// The current state is exited and the new state is entered.
+    /// </summary>
+    /// <param name="newState">
+    /// The type of the new state to transition to.
+    /// </param>
+    /// <returns>
+    /// True if the transition was successful, false otherwise.
+    /// </returns>
+    public bool Transition(StateType newState){
         
         if(!states.ContainsKey(newState)) return false;
         
