@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5709c350591002b5ab1155b695b0ded3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - debugTile: {fileID: 11400000, guid: 5d0962002fdcf4e4299a271a0a337b63, type: 2}
+  - gardenTilemap: {instanceID: 0}
+  - heatmapTilemap: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
