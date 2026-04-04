@@ -16,7 +16,7 @@ public class GridCell{
     public int nutrients {get;set;}
 
     // Aggregates
-    private Plant plant {get;set;}
+    public Plant plant {get;set;}
 
     public GridCell(){
         maxWaterCapacity    = 15;

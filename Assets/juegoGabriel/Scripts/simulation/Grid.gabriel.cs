@@ -1,11 +1,13 @@
 using System.Collections.Generic;
-
+using UnityEngine;
 
 /// <summary>
 /// Main model which contains all cells and plants to be
 /// updated on each simulation turn. Simulation rules are encapsulated on this class and its aggregates.
 /// </summary>
 public class Grid {
+
+    // TODO : Documentation and testing for this class is pending.
 
     private GridCell[,] cells;
     private int width;
@@ -22,7 +24,15 @@ public class Grid {
 
         for (int x = 0; x < width; x++){
             for (int y = 0; y < height; y++){
-                cells[x, y] = new GridCell();
+                GridCell cell = new GridCell();
+
+                float rand = Random.Range(0f, 1f);
+
+                if (rand < 0.5f){
+                    cell.BindPlant(new Plant());
+                }
+
+                cells[x,y] = cell;       
             }
         }
     }
@@ -37,6 +47,8 @@ public class Grid {
     }
 
     private void SimulateWaterFlow(){
+
+        // TODO: This method needs testing and refinement.
 
         int[,] delta = new int[width, height];
 
@@ -80,7 +92,7 @@ public class Grid {
             }
         }
     }
-
+    
     private List<(int, int)> GetNeighbors(int x, int y){
 
         var neighbors = new List<(int, int)>();
