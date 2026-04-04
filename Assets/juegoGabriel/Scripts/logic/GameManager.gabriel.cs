@@ -4,8 +4,8 @@ using UnityEngine;
 public class GameManager : MonoBehaviour{
 
     // Hardcoded values
-    private const int GRID_WIDTH  = 10;
-    private const int GRID_HEIGHT = 10;
+    private const int GRID_WIDTH  = 11;
+    private const int GRID_HEIGHT = 11;
 
     private Grid grid;
     private Dictionary<GameStates, GameState> states;
@@ -22,6 +22,10 @@ public class GameManager : MonoBehaviour{
         // states[GameStates.PlayerTurn] = new PlayerTurnState(this);
         // states[GameStates.Simulation] = new SimulationState(this);
         // states[GameStates.GameOver]   = new GameOverState(this);
+    }
+
+    public Grid GetGrid(){
+        return grid;
     }
 
     public void Dispatch(Events eventType, object data){
