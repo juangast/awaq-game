@@ -1,3 +1,55 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2c955eebf8ceebbd380cb2a9ae1f1a6f53c33a1c6954c50b732997d0ea2aa21c
-size 1962
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/JuegoLuis/Scenes/FugaSalvajeLuis.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/JuegoLuis/Scenes/StartSceneLuis.unity
+    guid: 0f2b70731724c4b45ac8b1c460da7d11
+  - enabled: 1
+    path: Assets/JuegoLuis/Scenes/EndSceneLuis.unity
+    guid: 99ab56f2325304bdcaee64782211e53c
+  - enabled: 1
+    path: Assets/JuegoLuis/Scenes/DifficultySceneLuis.unity
+    guid: 1100327f32c204d2b99624acac082139
+  - enabled: 1
+    path: Assets/menu/Scenes/MenuTresJuegos.unity
+    guid: db0d9ca045ee0497d861c223fbf12279
+  - enabled: 1
+    path: Assets/juegoAaron/Scenes/MenuAaron.unity
+    guid: 084af21e074e14d77b86693d43a7d251
+  - enabled: 1
+    path: Assets/juegoAaron/Scenes/Combate.unity
+    guid: 549205b11f824468fbcd4d6ba8dc8bcd
+  - enabled: 1
+    path: Assets/juegoAaron/Scenes/FinDelJuego.unity
+    guid: eb378ec7e24be441fa93a33a9e18c09e
+  - enabled: 1
+    path: Assets/menu/Scenes/MenuTresJuegos.unity
+    guid: db0d9ca045ee0497d861c223fbf12279
+  - enabled: 1
+    path: Assets/juegoJuan/Scenes/EntrarJuan.unity
+    guid: 2b7ee2d7d7be058439179399a307845e
+  - enabled: 1
+    path: Assets/juegoJuan/Scenes/EndSceneJuan.unity
+    guid: 6e3294564bf1d814089a44558bdaf7cb
+  - enabled: 1
+    path: Assets/juegoJuan/Scenes/JuegoJuan.unity
+    guid: 5e8edc9f796e34de0b60c1b8c01535fe
+  - enabled: 1
+    path: Assets/juegoJuan/Scenes/MenuJuan.unity
+    guid: 08a721ffb07c1334ab490407a21eb6bf
+  - enabled: 1
+    path: Assets/juegoJuan/Scenes/TutorialJuan.unity
+    guid: 282b0f2b574744ad0a35658f16d755fb
+  - enabled: 1
+    path: Assets/juegoJuan/Scenes/VictoriaSceneJuan.unity
+    guid: 17e4925b54c364828864d50c9315403b
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
