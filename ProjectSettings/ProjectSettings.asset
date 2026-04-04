@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
 --- !u!129 &1
@@ -887,3 +888,8 @@ PlayerSettings:
   androidVulkanDeviceFilterListAsset: {fileID: 0}
   d3d12DeviceFilterListAsset: {fileID: 0}
   allowedHttpConnections: 3
+=======
+version https://git-lfs.github.com/spec/v1
+oid sha256:a4cd093213aacace3ed340c8c9918ff8af33a1d1381426e4a25adb20b6a4c33a
+size 22511
+>>>>>>> d9178a1 (fix(all): Recovered entire project after experiencing severe corruptions caused by 'TextMesh Pro' folders at 'Assets' (which where deleted). All assets were copied 1:1 from the original repository, and dependancies were regenerated. TMP files will only exist at the root folder to avoid inconsistencies.)
