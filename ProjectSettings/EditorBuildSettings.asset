@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
 --- !u!1045 &1
@@ -7,29 +6,26 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/JuegoLuis/Scenes/FugaSalvajeLuis.unity
+    path: Assets/juegoAaron/Scenes/Combate.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/JuegoLuis/Scenes/StartSceneLuis.unity
-    guid: 0f2b70731724c4b45ac8b1c460da7d11
-  - enabled: 1
-    path: Assets/JuegoLuis/Scenes/EndSceneLuis.unity
-    guid: 99ab56f2325304bdcaee64782211e53c
-  - enabled: 1
-    path: Assets/JuegoLuis/Scenes/DifficultySceneLuis.unity
-    guid: 1100327f32c204d2b99624acac082139
-  - enabled: 1
-    path: Assets/menu/Scenes/MenuTresJuegos.unity
-    guid: db0d9ca045ee0497d861c223fbf12279
+    path: Assets/juegoAaron/Scenes/FinDelJuego.unity
+    guid: eb378ec7e24be441fa93a33a9e18c09e
   - enabled: 1
     path: Assets/juegoAaron/Scenes/MenuAaron.unity
     guid: 084af21e074e14d77b86693d43a7d251
   - enabled: 1
-    path: Assets/juegoAaron/Scenes/Combate.unity
-    guid: 549205b11f824468fbcd4d6ba8dc8bcd
+    path: Assets/JuegoLuis/Scenes/StartSceneLuis.unity
+    guid: 0f2b70731724c4b45ac8b1c460da7d11
   - enabled: 1
-    path: Assets/juegoAaron/Scenes/FinDelJuego.unity
-    guid: eb378ec7e24be441fa93a33a9e18c09e
+    path: Assets/JuegoLuis/Scenes/DifficultySceneLuis.unity
+    guid: 1100327f32c204d2b99624acac082139
+  - enabled: 1
+    path: Assets/JuegoLuis/Scenes/FugaSalvajeLuis.unity
+    guid: ff777bfd117f2fc879d5535e34fefed7
+  - enabled: 1
+    path: Assets/JuegoLuis/Scenes/EndSceneLuis.unity
+    guid: 99ab56f2325304bdcaee64782211e53c
   - enabled: 1
     path: Assets/menu/Scenes/MenuTresJuegos.unity
     guid: db0d9ca045ee0497d861c223fbf12279
@@ -54,8 +50,3 @@ EditorBuildSettings:
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
-=======
-version https://git-lfs.github.com/spec/v1
-oid sha256:4c6c1edeb57736631c82ce2196c5ae595a2e5deda2be55035f5796c859b4d7a1
-size 628
->>>>>>> d9178a1 (fix(all): Recovered entire project after experiencing severe corruptions caused by 'TextMesh Pro' folders at 'Assets' (which where deleted). All assets were copied 1:1 from the original repository, and dependancies were regenerated. TMP files will only exist at the root folder to avoid inconsistencies.)
