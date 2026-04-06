@@ -16,11 +16,17 @@ public class GridCell{
     public int nutrients {get;set;}
 
     // Aggregates
+
     public Plant plant {get;set;}
 
     public GridCell(){
         maxWaterCapacity    = 15;
         maxNutrientCapacity = 15;
+
+        int value = UnityEngine.Random.Range(0, 16);
+
+        water = value;
+        nutrients = value;
     }
 
     public void UpdatePlant(){

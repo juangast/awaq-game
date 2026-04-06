@@ -3,14 +3,22 @@ using UnityEngine.Tilemaps;
 using UnityEngine.InputSystem;
 using UnityEngine.EventSystems;
 
-
 /// <summary>
 /// This class is responsible for rendering the grid and handling user interactions with it.
 /// It decouples the game logic from the UI and serves as a bridge between them.
 /// </summary>
 public class GridView : MonoBehaviour {
 
+    private enum RenderMode {
+        Garden,
+        WaterLevels,
+        NutrientLevels
+    }
+
+    private RenderMode currentRenderMode = RenderMode.Garden;
+
     // TODO: Remove these hardcoded references to tiles and use a dedicated TileLocator class.
+    public Tile whiteTile;
     public Tile debugTile;
     public Tile debugTile2;
 
@@ -67,6 +75,8 @@ public class GridView : MonoBehaviour {
             CellHoveredEvent hoverEvent = new CellHoveredEvent(new Vector3Int(selectedX, selectedY, 0));
             
             gameManager.Dispatch(hoverEvent);
+
+            RenderGarden();
         }
 
         if (Mouse.current.leftButton.wasPressedThisFrame){
@@ -74,6 +84,8 @@ public class GridView : MonoBehaviour {
             CellClickedEvent clickEvent = new CellClickedEvent(new Vector3Int(selectedX, selectedY, 0));
 
             gameManager.Dispatch(clickEvent);
+
+            RenderGarden();
         }
     }
 
@@ -90,13 +102,24 @@ public class GridView : MonoBehaviour {
 
         Vector3Int position = new Vector3Int(x + offsetX, y + offsetY, 0);
 
-        if (plant != null){
-            gardenTilemap.SetTile(new Vector3Int(x + offsetX, y + offsetY, 0), debugTile2);
-            gardenTilemap.SetColor(position, Color.skyBlue);
-        } else {
-            gardenTilemap.SetTile(position, debugTile);
-            gardenTilemap.SetColor(position, Color.skyBlue);
-        }
+        Tile tileToRender = plant != null ? debugTile2 : debugTile;
+
+        gardenTilemap.SetTile(position, tileToRender);
+
+        // Render water/nutrient levels on top of cell (if are enabled)
+
+        if(currentRenderMode == RenderMode.Garden) return;
+
+        Color valueColor = currentRenderMode == RenderMode.WaterLevels ? Color.blue : Color.orange;        
+        float value      = currentRenderMode == RenderMode.WaterLevels ? cell.water : cell.nutrients;
+
+        float t = Mathf.Clamp01(value / 15f);
+        Color color = Color.Lerp(Color.white, valueColor, t);
+        color.a = 0.6f; 
+
+        heatmapTilemap.SetTile(position, whiteTile);
+        heatmapTilemap.SetTileFlags(position, TileFlags.None);
+        heatmapTilemap.SetColor(position, color);
     }
 
     private void RenderGarden(){
@@ -108,7 +131,7 @@ public class GridView : MonoBehaviour {
     /// <summary>
     /// Map cursor position to absolute tile coordinates.
     /// </summary>
-    Vector3Int ResolveTileCoords(){
+    private Vector3Int ResolveTileCoords(){
         
         Vector2 mousePos = Mouse.current.position.ReadValue();
         Vector3 worldPos = Camera.main.ScreenToWorldPoint(mousePos);
@@ -122,7 +145,18 @@ public class GridView : MonoBehaviour {
     /// <summary>
     /// Map absolute tile coordinates to grid coordinates.
     /// </summary>
-    Vector3Int ResolveGridCoords(Vector3Int tileCoords){
+    private Vector3Int ResolveGridCoords(Vector3Int tileCoords){
         return new Vector3Int(tileCoords.x - offsetX, tileCoords.y - offsetY, 0);
+    }
+
+    public void VisualizeWaterLevels(){
+        currentRenderMode = RenderMode.WaterLevels;        
+    }
+    public void VisualizeNutrientLevels(){
+        currentRenderMode = RenderMode.NutrientLevels;        
+    }
+
+    public void VisualizeGarden(){
+        currentRenderMode = RenderMode.Garden;        
     }
 }
