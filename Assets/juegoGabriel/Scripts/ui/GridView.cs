@@ -149,14 +149,14 @@ public class GridView : MonoBehaviour {
         return new Vector3Int(tileCoords.x - offsetX, tileCoords.y - offsetY, 0);
     }
 
-    public void VisualiseWaterLevels(){
+    public void VisualizeWaterLevels(){
         currentRenderMode = RenderMode.WaterLevels;        
     }
-    public void VisualiseNutrientLevels(){
+    public void VisualizeNutrientLevels(){
         currentRenderMode = RenderMode.NutrientLevels;        
     }
 
-    public void VisualiseGarden(){
+    public void VisualizeGarden(){
         currentRenderMode = RenderMode.Garden;        
     }
 }
