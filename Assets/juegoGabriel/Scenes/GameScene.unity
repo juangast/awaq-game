@@ -840,7 +840,7 @@ TilemapRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0.3, y: 0.050000012, z: 0}
@@ -12711,6 +12711,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5709c350591002b5ab1155b695b0ded3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GridView
+  whiteTile: {fileID: 11400000, guid: d84ca84b16ecbed3abdeb7e44f191c58, type: 2}
   debugTile: {fileID: 11400000, guid: 5d0962002fdcf4e4299a271a0a337b63, type: 2}
   debugTile2: {fileID: 11400000, guid: 1e63cb7aedd6c9b3e8fbc1d25c01baac, type: 2}
   gardenTilemap: {fileID: 1452435691}
