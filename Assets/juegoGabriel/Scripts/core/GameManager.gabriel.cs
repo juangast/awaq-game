@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -9,6 +10,13 @@ public class GameManager : MonoBehaviour{
     // Hardcoded values
     private const int GRID_WIDTH  = 11;
     private const int GRID_HEIGHT = 11;
+
+    // UI elements
+
+    [SerializeField] private ToolPanel toolPanel;
+    [SerializeField] private GridView gridView;
+
+    // Game State
 
     public Grid grid { get; private set; }
     private Dictionary<StateType, GameState> states;
@@ -36,6 +44,33 @@ public class GameManager : MonoBehaviour{
     /// Encapsulates information about a user interaction or game occurrence.
     /// </param>
     public void Dispatch(Event gameEvent){
+
+        // TODO: Extract event handling logic to individual states. This is just a temporary implementation.
+
+        switch(gameEvent.type){
+            case EventType.CellHovered:
+                CellHoveredEvent cellHoveredEvent = (CellHoveredEvent)gameEvent;
+                Debug.Log($"Cell hovered at position: {cellHoveredEvent.cellPosition}");
+                break;
+            case EventType.CellClicked:
+                CellClickedEvent cellClickedEvent = (CellClickedEvent)gameEvent;
+                Debug.Log($"Cell clicked at position: {cellClickedEvent.cellCoords}");
+                break;
+            case EventType.WaterClicked:
+                Debug.Log("Water tool selected");
+                gridView.VisualizeWaterLevels();
+                break;
+            case EventType.NutrientClicked:
+                Debug.Log("Nutrient tool selected");
+                gridView.VisualizeNutrientLevels();
+                break;
+            case EventType.HealClicked:
+                Debug.Log("Heal tool selected");
+                break;
+            default:
+                Debug.LogWarning($"Unhandled event type: {gameEvent.type}");
+                break;
+        }
 
         if(currentState == null) return;
 
