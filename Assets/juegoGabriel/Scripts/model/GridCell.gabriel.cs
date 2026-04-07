@@ -22,11 +22,9 @@ public class GridCell{
     public GridCell(){
         maxWaterCapacity    = 15;
         maxNutrientCapacity = 15;
-
-        int value = UnityEngine.Random.Range(0, 16);
-
-        water = value;
-        nutrients = value;
+        
+        water = UnityEngine.Random.Range(0, 16);
+        nutrients = UnityEngine.Random.Range(0, 16);
     }
 
     public void UpdatePlant(){
