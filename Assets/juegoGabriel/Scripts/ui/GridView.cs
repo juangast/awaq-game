@@ -150,13 +150,16 @@ public class GridView : MonoBehaviour {
     }
 
     public void VisualizeWaterLevels(){
-        currentRenderMode = RenderMode.WaterLevels;        
+        currentRenderMode = RenderMode.WaterLevels;   
+        RenderGarden();     
     }
     public void VisualizeNutrientLevels(){
         currentRenderMode = RenderMode.NutrientLevels;        
+        RenderGarden();
     }
 
     public void VisualizeGarden(){
         currentRenderMode = RenderMode.Garden;        
+        RenderGarden();
     }
 }
