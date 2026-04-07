@@ -148,6 +148,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8dfc28f722e6a81d8b036e74d5167597, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  toolPanel: {fileID: 2116140077}
+  gridView: {fileID: 1760125465}
 --- !u!4 &6683421
 Transform:
   m_ObjectHideFlags: 0
@@ -327,7 +329,7 @@ GameObject:
   - component: {fileID: 497036800}
   - component: {fileID: 497036799}
   m_Layer: 5
-  m_Name: Button (1)
+  m_Name: NutrientButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11989,7 +11991,7 @@ GameObject:
   - component: {fileID: 1444825589}
   - component: {fileID: 1444825588}
   m_Layer: 5
-  m_Name: Button (2)
+  m_Name: HealButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14304,7 +14306,7 @@ GameObject:
   - component: {fileID: 2092571636}
   - component: {fileID: 2092571635}
   m_Layer: 5
-  m_Name: Button
+  m_Name: WaterButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14423,6 +14425,7 @@ GameObject:
   - component: {fileID: 2116140074}
   - component: {fileID: 2116140076}
   - component: {fileID: 2116140075}
+  - component: {fileID: 2116140077}
   m_Layer: 5
   m_Name: ToolBar
   m_TagString: Untagged
@@ -14490,6 +14493,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2116140073}
   m_CullTransparentMesh: 1
+--- !u!114 &2116140077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2116140073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b63a79652cad7d13bcb04d83d33b233, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ToolPanel
+  panel: {fileID: 2116140076}
+  waterButton: {fileID: 2092571635}
+  nutrientButton: {fileID: 497036799}
+  healButton: {fileID: 1444825588}
 --- !u!1 &2134563002
 GameObject:
   m_ObjectHideFlags: 0
