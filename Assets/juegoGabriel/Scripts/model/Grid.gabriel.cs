@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Unity.Collections;
 using UnityEngine;
 
 /// <summary>
@@ -10,10 +11,23 @@ public class Grid {
     // TODO : Documentation and testing for this class is pending.
 
     private GridCell[,] cells;
+
+    // External input parameters
+
+    private Vector2Int selectedCell;
+    private int waterInput;
+    private int nutrientInput;
+
+    // Double buffering for simulation and pre-visualization.
+
+    public int[,] waterFlowDelta { get; private set; }
+    public int[,] nutrientFlowDelta { get; private set; }
+
+    // Grid dimensions (defined by GameManager).
     private int width;
     private int height;
 
-    private const int PROPAGATION_THRESHOLD = 5;
+    private const int PROPAGATION_THRESHOLD = 8;
 
     public Grid(int width, int height){
 
@@ -21,6 +35,8 @@ public class Grid {
         this.height = height;
 
         cells = new GridCell[width, height];
+        waterFlowDelta = new int[width, height];
+        nutrientFlowDelta = new int[width, height];
 
         for (int x = 0; x < width; x++){
             for (int y = 0; y < height; y++){
@@ -42,23 +58,42 @@ public class Grid {
     }
 
     public void SimulateTurn(){
-        SimulateWaterFlow();
+        Preview();
         UpdatePlants();
+        ApplyDeltas();
     }
 
-    private void SimulateWaterFlow(){
+    /// <summary>
+    /// Simulates water flow between adjacent cells based on their current water levels.
+    /// This method does not mutate the grid directly but instead calculates deltas to be applied after the simulation step to avoid order dependencies.
+    /// </summary>
+    public void Preview(){
 
         // TODO: This method needs testing and refinement.
 
-        int[,] delta = new int[width, height];
+        waterFlowDelta = new int[width, height];
+        nutrientFlowDelta = new int[width, height];
+
+        ApplyInputs();
 
         for (int x = 0; x < width; x++){
             for (int y = 0; y < height; y++){
                 var cell = cells[x, y];
 
-                if (cell.water < PROPAGATION_THRESHOLD) continue;
-
                 int available = cell.water;
+
+                if(selectedCell != null && selectedCell.x == x && selectedCell.y == y){
+                    available += waterInput;
+
+                    Debug.Log($"Applying water input of {waterInput} to selected cell ({x}, {y}). New available water: {available}");
+                }
+
+                available += waterFlowDelta[x, y]; // Include incoming flow from previous iterations.
+
+                if (available < PROPAGATION_THRESHOLD) continue;
+
+                Debug.Log($"Simulating flow for cell ({x}, {y}) with water level {cell.water}");
+
 
                 var neighbors = GetNeighbors(x, y);
 
@@ -68,23 +103,33 @@ public class Grid {
 
                     var neighbor = cells[nx, ny];
 
-                    if (cell.water > neighbor.water){
-                        delta[x, y]   -= 1;
-                        delta[nx, ny] += 1;
-                        available--;
-                    }
-                }
-            }
-        }
+                    if (available < neighbor.water) continue;
 
-        for (int x = 0; x < width; x++){
-            for (int y = 0; y < height; y++){
-                cells[x, y].water += delta[x, y];
-                cells[x, y].ClampResources();
+                    waterFlowDelta[x, y]   -= 2;
+                    waterFlowDelta[nx, ny] += 3;
+                    available--;
+                }
             }
         }
     }
 
+    /// <summary>
+    /// Applies the calculated water and nutrient flow deltas to the grid cells. 
+    /// This should be called after calling SimulateWaterFlow().
+    /// </summary>
+    private void ApplyDeltas(){
+        for (int x = 0; x < width; x++){
+            for (int y = 0; y < height; y++){
+                cells[x, y].water += waterFlowDelta[x, y];
+                cells[x, y].nutrients += nutrientFlowDelta[x, y];
+                cells[x, y].ClampResources();
+
+                // Reset deltas after applying
+                waterFlowDelta[x, y] = 0;
+                nutrientFlowDelta[x, y] = 0;
+            }
+        }
+    }
     private void UpdatePlants(){
         for (int x = 0; x < width; x++){
             for (int y = 0; y < height; y++){
@@ -103,5 +148,30 @@ public class Grid {
         if (y < height - 1) neighbors.Add((x, y + 1));
 
         return neighbors;
+    }
+
+    public void SetSelectedCell(int x, int y){
+        selectedCell = new Vector2Int(x, y);
+    }
+
+    public void SetWaterInput(int amount){
+        waterInput = amount;
+    }
+
+    public void SetNutrientInput(int amount){
+        nutrientInput = amount;
+    }
+
+    private void ApplyInputs(){
+        if (selectedCell == null) return;
+
+        int x = selectedCell.x;
+        int y = selectedCell.y;
+
+        waterFlowDelta[x, y]    += waterInput;
+        nutrientFlowDelta[x, y] += nutrientInput;
+
+        waterInput = 0;
+        nutrientInput = 0;
     }
 }
