@@ -1,6 +1,6 @@
 public enum StateType
 {
     Information,
-    PlayerTurn,
+    Decision,
     Simulation
 }
