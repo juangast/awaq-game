@@ -60,7 +60,7 @@ public class Grid {
     public void SimulateTurn(){
         Preview();
         UpdatePlants();
-        ApplyDeltas();
+        Commit();
     }
 
     /// <summary>
@@ -117,7 +117,7 @@ public class Grid {
     /// Applies the calculated water and nutrient flow deltas to the grid cells. 
     /// This should be called after calling SimulateWaterFlow().
     /// </summary>
-    private void ApplyDeltas(){
+    public void Commit(){
         for (int x = 0; x < width; x++){
             for (int y = 0; y < height; y++){
                 cells[x, y].water += waterFlowDelta[x, y];

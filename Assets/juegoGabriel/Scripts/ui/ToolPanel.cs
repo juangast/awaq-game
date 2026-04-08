@@ -29,7 +29,7 @@ public class ToolPanel : MonoBehaviour{
         healButton.onClick.RemoveListener(OnHealClicked);
     }
 
-    private void ResetButtonColors(){
+    public void ResetButtonColors(){
         waterButton.GetComponent<Image>().color = Color.white;
         nutrientButton.GetComponent<Image>().color = Color.white;
         healButton.GetComponent<Image>().color = Color.white;

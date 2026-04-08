@@ -108,10 +108,15 @@ public class GridView : MonoBehaviour {
 
         // Render water/nutrient levels on top of cell (if are enabled)
 
+        // Clear heatmap tile
+        heatmapTilemap.SetTile(position, null);
+    
         if(currentRenderMode == RenderMode.Garden) return;
 
         Color valueColor = currentRenderMode == RenderMode.WaterLevels ? Color.blue : Color.orange;        
         float value      = currentRenderMode == RenderMode.WaterLevels ? cell.water : cell.nutrients;
+
+        value += grid.waterFlowDelta[x, y]; // TODO: This is a temporary solution to visualize the effect of inputs and flows on the heatmap. We should extract this logic to a dedicated HeatmapRenderer class that can access the deltas without coupling them to the GridView.
 
         float t = Mathf.Clamp01(value / 15f);
         Color color = Color.Lerp(Color.white, valueColor, t);
@@ -122,7 +127,7 @@ public class GridView : MonoBehaviour {
         heatmapTilemap.SetColor(position, color);
     }
 
-    private void RenderGarden(){
+    public void RenderGarden(){
         for (int x = 0; x < 11; x++){
             for (int y = 0; y < 11; y++) RenderCellTile(x, y);
         }
