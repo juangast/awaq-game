@@ -16,6 +16,7 @@ public class GameManager : MonoBehaviour{
 
     [SerializeField] public ToolPanel toolPanel;
     [SerializeField] public GridView gridView;
+    [SerializeField] public ConfirmationPanel confirmationPanel;
 
     // Game State
 
@@ -33,6 +34,8 @@ public class GameManager : MonoBehaviour{
         // TODO : Implement each individual state
 
         states[StateType.Decision] = new DecisionState(this);
+        states[StateType.Confirmation] = new ConfirmationState(this);
+
         // states[StateType.Simulation] = new SimulationState(this);
         // states[StateType.GameOver]   = new GameOverState(this);
 

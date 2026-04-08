@@ -49,17 +49,42 @@ public class DecisionState : GameState {
     }
 
     private void OnCellClicked(CellClickedEvent cellEvent){
-
         
+        if(selectedTool == SelectedTool.None) return;
 
+        int x = cellEvent.cellCoords.x;
+        int y = cellEvent.cellCoords.y;
+
+        int deltaWater = gameManager.grid.waterFlowDelta[x,y];
+        int deltaNutrient = gameManager.grid.nutrientFlowDelta[x,y];
+
+        gameManager.confirmationPanel.Show($"Puntos de accion: -2\nAgua: {deltaWater}\nNutrientes: {deltaNutrient}");
+    
+        gameManager.Transition(StateType.Confirmation);
     }
 
     private void OnWaterClicked(WaterClickedEvent waterClickedEvent){
+        
+        if(selectedTool == SelectedTool.Water){
+            selectedTool = SelectedTool.None;
+            gameManager.gridView.VisualizeGarden();
+            gameManager.toolPanel.ResetButtonColors();
+            return;
+        }
+
         selectedTool = SelectedTool.Water;
         gameManager.gridView.VisualizeWaterLevels();
     }
 
     private void OnNutrientClicked(NutrientClickedEvent nutrientClickedEvent){
+        
+        if(selectedTool == SelectedTool.Nutrient){
+            selectedTool = SelectedTool.None;
+            gameManager.gridView.VisualizeGarden();
+            gameManager.toolPanel.ResetButtonColors();
+            return;
+        }
+        
         selectedTool = SelectedTool.Nutrient;
         gameManager.gridView.VisualizeNutrientLevels();
     }
