@@ -4,5 +4,7 @@ public enum EventType{
     WaterClicked,
     NutrientClicked,
     HealClicked,
+    Confirmed,
+    Cancelled
     // TODO: Implement events as needed
 }

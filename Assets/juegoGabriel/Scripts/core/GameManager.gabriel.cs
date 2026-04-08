@@ -11,10 +11,12 @@ public class GameManager : MonoBehaviour{
     private const int GRID_WIDTH  = 11;
     private const int GRID_HEIGHT = 11;
 
+
     // UI elements
 
-    [SerializeField] private ToolPanel toolPanel;
-    [SerializeField] private GridView gridView;
+    [SerializeField] public ToolPanel toolPanel;
+    [SerializeField] public GridView gridView;
+    [SerializeField] public ConfirmationPanel confirmationPanel;
 
     // Game State
 
@@ -31,9 +33,14 @@ public class GameManager : MonoBehaviour{
 
         // TODO : Implement each individual state
 
-        // states[StateType.PlayerTurn] = new PlayerTurnState(this);
+        states[StateType.Decision] = new DecisionState(this);
+        states[StateType.Confirmation] = new ConfirmationState(this);
+
         // states[StateType.Simulation] = new SimulationState(this);
         // states[StateType.GameOver]   = new GameOverState(this);
+
+        currentState = states[StateType.Decision];
+        currentState.OnEnter();
     }
 
     /// <summary>
@@ -46,31 +53,6 @@ public class GameManager : MonoBehaviour{
     public void Dispatch(Event gameEvent){
 
         // TODO: Extract event handling logic to individual states. This is just a temporary implementation.
-
-        switch(gameEvent.type){
-            case EventType.CellHovered:
-                CellHoveredEvent cellHoveredEvent = (CellHoveredEvent)gameEvent;
-                Debug.Log($"Cell hovered at position: {cellHoveredEvent.cellPosition}");
-                break;
-            case EventType.CellClicked:
-                CellClickedEvent cellClickedEvent = (CellClickedEvent)gameEvent;
-                Debug.Log($"Cell clicked at position: {cellClickedEvent.cellCoords}");
-                break;
-            case EventType.WaterClicked:
-                Debug.Log("Water tool selected");
-                gridView.VisualizeWaterLevels();
-                break;
-            case EventType.NutrientClicked:
-                Debug.Log("Nutrient tool selected");
-                gridView.VisualizeNutrientLevels();
-                break;
-            case EventType.HealClicked:
-                Debug.Log("Heal tool selected");
-                break;
-            default:
-                Debug.LogWarning($"Unhandled event type: {gameEvent.type}");
-                break;
-        }
 
         if(currentState == null) return;
 
