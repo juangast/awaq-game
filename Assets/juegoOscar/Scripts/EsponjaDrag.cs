@@ -40,6 +40,7 @@ public class EsponjaDrag : MonoBehaviour
         if (other.CompareTag("Mancha"))
         {
             Destroy(other.gameObject);
+            SpongeGameController.instance.ParticulaLimpiada(10);
         }
     }
 }
