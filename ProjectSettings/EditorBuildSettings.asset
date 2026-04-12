@@ -47,6 +47,21 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/juegoJuan/Scenes/VictoriaSceneJuan.unity
     guid: 17e4925b54c364828864d50c9315403b
+  - enabled: 1
+    path: Assets/juegoOscar/Scenes/RescateAnimalEscena.unity
+    guid: 6601a0e2a4158e340ac42aaf1716511f
+  - enabled: 1
+    path: Assets/juegoOscar/Scenes/EsponjaEscena.unity
+    guid: 1feecbea851144f46b9be98dce030250
+  - enabled: 1
+    path: Assets/juegoOscar/Scenes/MedicinaEscena.unity
+    guid: 717037652b9c5284d933f928f8caf940
+  - enabled: 1
+    path: Assets/juegoOscar/Scenes/RociadorEscena.unity
+    guid: 188ef7a3d43d5ed4a8cb3a25b449d06a
+  - enabled: 1
+    path: Assets/juegoOscar/Scenes/VendaEscena.unity
+    guid: ccdbc9b6177f4624a831e4ae81030a4f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
