@@ -4,17 +4,26 @@ using System.Collections.Generic;
 public class SpawnerTierra : MonoBehaviour
 {
     public GameObject tierraPrefab;
-    public int cantidad = 15;
+    private int cantidad;
     public float radioMinimo = 0.5f; // distancia mínima entre tierras
+
+    public Transform esponja;
+    public float distanciaMinimaEsponja = 1.5f;
+
+    public float uiMinY = 3.5f;
 
     private List<Vector2> posicionesUsadas = new List<Vector2>();
 
     void Start()
     {
-        GenerarTierra();
+        if (SpongeGameController.instance != null)
+        {
+            cantidad = SpongeGameController.instance.totalParticulas;
+            GenerarTierra(cantidad);
+        }
     }
 
-    void GenerarTierra()
+    void GenerarTierra(int cantidad)
     {
         Camera cam = Camera.main;
 
@@ -39,7 +48,19 @@ public class SpawnerTierra : MonoBehaviour
 
                 posicionValida = true;
 
-                // Verificar que no se encime con otras
+                // Evitar esponja
+                if (Vector2.Distance(nuevaPos, esponja.position) < distanciaMinimaEsponja)
+                {
+                    posicionValida = false;
+                }
+
+                // Evitar UI
+                if (nuevaPos.y > uiMinY)
+                {
+                    posicionValida = false;
+                }
+
+                // Evitar encimarse
                 foreach (Vector2 pos in posicionesUsadas)
                 {
                     if (Vector2.Distance(nuevaPos, pos) < radioMinimo)
