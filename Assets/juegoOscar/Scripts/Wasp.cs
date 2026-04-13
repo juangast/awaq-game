@@ -11,8 +11,12 @@ public class Wasp : MonoBehaviour
 
     private Vector2 direccion;
 
+    SpriteRenderer sr;
+
     void Start()
     {
+        sr = GetComponent<SpriteRenderer>();
+
         NuevaDireccion();
         InvokeRepeating(nameof(NuevaDireccion), 1f, 2f);
     }
@@ -21,14 +25,26 @@ public class Wasp : MonoBehaviour
     {
         transform.Translate(direccion * velocidad * Time.deltaTime);
 
-        // Limitar dentro de pantalla
-        Vector3 pos = Camera.main.WorldToViewportPoint(transform.position);
-        pos.x = Mathf.Clamp01(pos.x);
-        pos.y = Mathf.Clamp01(pos.y);
-        transform.position = Camera.main.ViewportToWorldPoint(pos);
+        // ROTACIÓN / FLIP
+        if (direccion.x != 0)
+        {
+            sr.flipX = direccion.x < 0;
+        }
 
-        
+        // REBOTE EN BORDES
+        Vector3 pos = Camera.main.WorldToViewportPoint(transform.position);
+
+        if (pos.x <= 0f || pos.x >= 1f)
+        {
+            direccion.x *= -1;
+        }
+
+        if (pos.y <= 0f || pos.y >= 1f)
+        {
+            direccion.y *= -1;
+        }
     }
+
 
     void NuevaDireccion()
     {
