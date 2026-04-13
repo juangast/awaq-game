@@ -36,7 +36,7 @@ public class QuestionsAPIClientLuis : MonoBehaviour
 
         if (web.result != UnityWebRequest.Result.Success)
         {
-            UnityEngine.Debug.Log("Error fetching questions: " + web.error);
+            UnityEngine.Debug.Log("Error fetching questions: " + web.error + " | " + web.downloadHandler.text);
             yield break;
         }
 

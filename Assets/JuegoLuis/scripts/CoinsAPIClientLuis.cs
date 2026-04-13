@@ -40,15 +40,16 @@ public class CoinsAPIClientLuis : MonoBehaviour
         yield return web.SendWebRequest();
 
         if (web.result != UnityWebRequest.Result.Success)
-            UnityEngine.Debug.Log("Error API: " + web.error);
+        {
+            UnityEngine.Debug.Log("Error API: " + web.error + " | " + web.downloadHandler.text);
+            yield break;
+        }
+
+        CoinsResponse response = JsonConvert.DeserializeObject<CoinsResponse>(web.downloadHandler.text);
+        if (response.success != 1)
+            UnityEngine.Debug.Log("Coins not added: " + response.error);
         else
-            UnityEngine.Debug.Log("Coins added: " + web.downloadHandler.text);
+            UnityEngine.Debug.Log("Coins added. Total: " + response.total_coins);
     }
 }
 
-public class CoinsPayload
-{
-    public int postulant_id { get; set; }
-    public int coins { get; set; }
-    public string reason { get; set; }
-}
