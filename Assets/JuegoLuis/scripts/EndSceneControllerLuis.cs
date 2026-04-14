@@ -14,6 +14,9 @@ public class EndSceneControllerLuis : MonoBehaviour
         int total = Mathf.RoundToInt(basePoints * multiplier);
 
         pointsText.text = "Puntos: " + basePoints + " x " + multiplier + " (" + difficultyName + ") = " + total;
+
+        int postulantId = PlayerPrefs.GetInt("PostulantId", 1);
+        CoinsAPIClientLuis.Instance.SendCoins(postulantId, total);
     }
 
     public void RestartGame()
