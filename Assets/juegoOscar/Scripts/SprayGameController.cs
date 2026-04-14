@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using TMPro;
 
 public class SprayGameController : MonoBehaviour
@@ -14,9 +15,21 @@ public class SprayGameController : MonoBehaviour
     private int eliminadas = 0;
     private bool juegoTerminado = false;
 
+    public int puntos = 0;
+    public int puntosPorWasp = 10;
+    public TextMeshProUGUI textoPuntos;
+
+    public GameObject panelResultado;
+    public TextMeshProUGUI textoResultado;
+
     void Awake()
     {
         instance = this;
+    }
+
+    void Start()
+    {
+        ActualizarPuntos();
     }
 
     void Update()
@@ -40,23 +53,41 @@ public class SprayGameController : MonoBehaviour
 
         eliminadas++;
 
+        puntos += puntosPorWasp;
+        ActualizarPuntos();
+
         if (eliminadas >= waspsParaGanar)
         {
             Ganar();
         }
     }
 
+    void ActualizarPuntos()
+    {
+        textoPuntos.text = $"Puntos: {puntos}";
+    }
+
     void Ganar()
     {
         juegoTerminado = true;
+
         Debug.Log("GANASTE");
+
+        textoResultado.text = "¡GANASTE!\nPuntos: " + puntos;
+        panelResultado.SetActive(true);
+
         Time.timeScale = 0f;
     }
 
     void Perder()
     {
         juegoTerminado = true;
+
         Debug.Log("PERDISTE");
+
+        textoResultado.text = "PERDISTE\nPuntos: " + puntos;
+        panelResultado.SetActive(true);
+
         Time.timeScale = 0f;
     }
 
@@ -78,5 +109,10 @@ public class SprayGameController : MonoBehaviour
             }
         }
     }
-}
 
+    public void RegresarAEscena()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("RescateAnimalEscena");
+    }
+}
