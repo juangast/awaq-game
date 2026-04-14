@@ -1,47 +1,51 @@
 using UnityEngine;
-using UnityEngine.UI;
+using TMPro;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
-using TMPro;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class MedicineGameControler : MonoBehaviour
 {
-    public TextMeshProUGUI textoLetra;
+    [Header("UI")]
     public TextMeshProUGUI textoPuntos;
-
-    private string letraActual;
-    private int puntos = 0;
-
-    public Sprite vidaPerdida;
     public Image[] livesImage;
+    public Sprite vidaPerdida;
 
+    [Header("Gameplay")]
     public int vidas = 3;
 
-    public float tiempoLimite = 2f;
-    private float tiempoRestante;
+    private int vidasActuales;
+    private int puntos = 0;
 
     private Keyboard keyboard;
+
+    private LetraUI letraActual;
+
+    [Header("Victoria")]
+    public int puntosParaGanar = 10;
+    public GameObject panelResultado;
+    public TextMeshProUGUI textoResultado;
+
 
     void Start()
     {
         keyboard = Keyboard.current;
+        vidasActuales = vidas;
 
-        GenerarNuevaLetra();
         ActualizarUI();
     }
 
     void Update()
     {
-        if (keyboard == null) return;
-
-        tiempoRestante -= Time.deltaTime;
-
-        if (tiempoRestante <= 0)
-        {
-            Fallo();
-        }
+        if (keyboard == null || letraActual == null) return;
 
         DetectarTecla();
+    }
+
+    public void RegistrarLetra(LetraUI letra)
+    {
+        letraActual = letra;
     }
 
     void DetectarTecla()
@@ -54,52 +58,49 @@ public class MedicineGameControler : MonoBehaviour
 
                 if (tecla.Length == 1 && char.IsLetter(tecla[0]))
                 {
-                    if (tecla == letraActual)
+                    if (tecla == letraActual.GetLetra())
                     {
-                        Acierto();
+                        letraActual.Acierto();
+                        puntos++;
+                        ActualizarUI();
+
+                        if (puntos >= puntosParaGanar)
+                        {
+                            GanarJuego();
+                        }
                     }
                     else
                     {
-                        Fallo();
+                        letraActual.Fallo();
+                        FalloGeneral();
                     }
 
+                    letraActual = null; // importante
                     break;
                 }
             }
         }
     }
 
-    void Acierto()
+    public void FalloLetra(LetraUI letra)
     {
-        puntos++;
-        Debug.Log("Correcto");
+        if (letra != letraActual) return;
 
-        GenerarNuevaLetra();
+        letra.Fallo();
+        letraActual = null;
 
-        ActualizarUI();
+        FalloGeneral();
     }
 
-    void Fallo()
+    void FalloGeneral()
     {
-        vidas--;
-        Debug.Log("Fallaste");
-
+        vidasActuales--;
         ActualizarVidasVisual();
 
-        if (vidas <= 0)
+        if (vidasActuales <= 0)
         {
             GameOver();
-            return;
         }
-
-        GenerarNuevaLetra();
-    }
-
-    void GenerarNuevaLetra()
-    {
-        letraActual = ((char)Random.Range(65, 91)).ToString();
-        textoLetra.text = letraActual;
-        tiempoRestante = tiempoLimite;
     }
 
     void ActualizarUI()
@@ -107,18 +108,39 @@ public class MedicineGameControler : MonoBehaviour
         textoPuntos.text = "Puntos: " + puntos;
     }
 
-    void GameOver()
-    {
-        Debug.Log("GAME OVER");
-        Time.timeScale = 0;
-    }
-
     void ActualizarVidasVisual()
     {
-        if (vidas >= 0 && vidas < livesImage.Length)
+        if (vidasActuales >= 0 && vidasActuales < livesImage.Length)
         {
-            livesImage[vidas].sprite = vidaPerdida;
+            livesImage[vidasActuales].sprite = vidaPerdida;
         }
     }
-}
 
+    void GameOver()
+    {
+        Time.timeScale = 0;
+
+        if (panelResultado != null)
+            panelResultado.SetActive(true);
+
+        if (textoResultado != null)
+            textoResultado.text = "PERDISTE";
+    }
+
+    void GanarJuego()
+    {
+        Time.timeScale = 0;
+
+        if (panelResultado != null)
+            panelResultado.SetActive(true);
+
+        if (textoResultado != null)
+            textoResultado.text = "¡GANASTE!";
+    }
+
+    public void RegresarAEscena()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("RescateAnimalEscena");
+    }
+}
