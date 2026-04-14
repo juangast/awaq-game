@@ -46,7 +46,6 @@ public class SpongeGameController : MonoBehaviour
         }
     }
 
-    // 🧽 Cuando limpias una partícula
     public void ParticulaLimpiada(int puntosGanados)
     {
         puntos += puntosGanados;

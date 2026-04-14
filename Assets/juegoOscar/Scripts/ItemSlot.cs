@@ -11,7 +11,7 @@ public class ItemSlot : MonoBehaviour, IDropHandler
         public string sceneName;
     }
 
-    // 🔥 Lista de relaciones objeto → escena
+    //Lista de relaciones objeto → escena
     public ItemScenePair[] mappings;
 
     public void OnDrop(PointerEventData eventData)
@@ -32,7 +32,7 @@ public class ItemSlot : MonoBehaviour, IDropHandler
 
                 drag.SetDroppedOnSlot();
 
-                // 🔥 Buscar qué escena corresponde
+                //Buscar qué escena corresponde
                 foreach (ItemScenePair pair in mappings)
                 {
                     if (pair.item == drag.itemType)

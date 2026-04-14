@@ -75,7 +75,7 @@ public class MedicineGameControler : MonoBehaviour
                         FalloGeneral();
                     }
 
-                    letraActual = null; // importante
+                    letraActual = null;
                     break;
                 }
             }
