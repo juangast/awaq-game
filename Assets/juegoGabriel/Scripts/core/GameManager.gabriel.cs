@@ -16,6 +16,7 @@ public class GameManager : MonoBehaviour{
 
     [SerializeField] public ToolPanel toolPanel;
     [SerializeField] public GridView gridView;
+    [SerializeField] public TransitionPanel transitionPanel;
     [SerializeField] public ConfirmationPanel confirmationPanel;
 
     // Game State
@@ -23,10 +24,12 @@ public class GameManager : MonoBehaviour{
     public Grid grid { get; private set; }
     private Dictionary<StateType, GameState> states;
     private GameState currentState;
+    public int round {get; private set;}
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start(){
 
+        round = 1;
         grid = new Grid(GRID_WIDTH,GRID_HEIGHT);
 
         states = new Dictionary<StateType, GameState>();
