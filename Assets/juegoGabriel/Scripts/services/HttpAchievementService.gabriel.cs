@@ -8,9 +8,34 @@ using System.Threading.Tasks;
 
 public class HttpAchievementService : IAchievementService {
 
+    public async Task<Sprite> DownloadImage(string path){
+    
+        string imageUrl = $"http://127.0.0.1:5001/img/{path}";
+
+        UnityWebRequest request = UnityWebRequestTexture.GetTexture(imageUrl);
+
+        request.certificateHandler = new ForceAcceptAll();
+        await request.SendWebRequest();
+
+        if(request.result == UnityWebRequest.Result.Success){
+           Texture2D texture = DownloadHandlerTexture.GetContent(request);
+            Sprite sprite = Sprite.Create(
+                texture,
+                new Rect(0, 0, texture.width, texture.height),
+                new Vector2(0.5f, 0.5f)
+            );
+            
+            return sprite;
+        }
+        else{
+            Debug.LogError("Error downloading image: " + request.error);
+            return null;
+        }
+    }
+
     public async Task<List<Achievement>> GetAchievementList(){
         
-        string JSONurl = "http://127.0.0.1:5001/achievements/list/2";
+        string JSONurl = "http://127.0.0.1:5001/achievement/list/2";
         UnityWebRequest request = UnityWebRequest.Get(JSONurl);
         request.certificateHandler = new ForceAcceptAll();
         await request.SendWebRequest();
@@ -26,7 +51,7 @@ public class HttpAchievementService : IAchievementService {
     }
     public async Task<List<Achievement>> GetPlayerAchievements(int playerId){
         
-        string JSONurl = $"http://127.0.0.1:5001/achievements/{playerId}/2";
+        string JSONurl = $"http://127.0.0.1:5001/achievement/{playerId}/2";
         UnityWebRequest request = UnityWebRequest.Get(JSONurl);
         request.certificateHandler = new ForceAcceptAll();
         await request.SendWebRequest();
