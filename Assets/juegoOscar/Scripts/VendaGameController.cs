@@ -1,161 +1,50 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using TMPro;
-using UnityEngine.InputSystem;
 
 public class VendaGameController : MonoBehaviour
 {
-    [Header("Generación del camino")]
-    public int numeroPuntos = 12;
-    public float distanciaEntrePuntos = 1.2f;
-    public float variacion = 0.5f;
-
-    public GameObject puntoPrefab;
-    public Transform contenedorPuntos;
-
-    [Header("Límites de pantalla")]
-    public float minX = -7f;
-    public float maxX = 7f;
-    public float minY = -4f;
-    public float maxY = 4f;
-
-    [Header("Gameplay")]
-    public float distanciaMaxima = 1.0f;
-    public int puntoActual = 0;
-    public bool juegoActivo = false;
+    public static VendaGameController instance;
 
     [Header("UI")]
-    public TextMeshProUGUI textoEstado;
+    public GameObject panelResultado;
+    public TextMeshProUGUI textoResultado;
+    public TextMeshProUGUI textoPuntos;
 
-    private Transform[] puntos;
-    private bool empezo = false;
+    private int puntos = 0;
+
+    void Awake()
+    {
+        instance = this;
+    }
 
     void Start()
     {
-        GenerarCamino();
-        juegoActivo = true;
+        panelResultado.SetActive(false);
     }
 
-    void Update()
+    public void SumarPunto()
     {
-        if (!juegoActivo) return;
-        if (Mouse.current == null) return;
-
-        Vector2 mousePos = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
-
-        // Seguridad
-        if (puntoActual >= puntos.Length) return;
-
-        Transform objetivo = puntos[puntoActual];
-        float distancia = Vector2.Distance(mousePos, objetivo.position);
-
-        //Espera a que el jugador toque el primer punto
-        if (!empezo)
-        {
-            if (distancia < distanciaMaxima)
-            {
-                empezo = true;
-            }
-            return;
-        }
-
-        //Gameplay normal
-        if (distancia < distanciaMaxima)
-        {
-            SiguientePunto();
-        }
-        else
-        {
-            if (distancia > distanciaMaxima * 2f)
-            {
-                Perder();
-                return;
-            }
-
-            // Evitar saltarse puntos
-            for (int i = puntoActual + 1; i < puntos.Length; i++)
-            {
-                float dist = Vector2.Distance(mousePos, puntos[i].position);
-
-                if (dist < distanciaMaxima)
-                {
-                    Perder();
-                    return;
-                }
-            }
-        }
+        puntos += 10;
     }
 
-    void GenerarCamino()
+    public void Ganar()
     {
-        puntos = new Transform[numeroPuntos];
-
-        Vector3 posicionActual = new Vector3(minX + 1f, 0f, 0f);
-
-        for (int i = 0; i < numeroPuntos; i++)
-        {
-            Vector3 nuevaPos = posicionActual;
-            int intentos = 0;
-
-            do
-            {
-                Vector3 direccionBase = Vector3.right;
-
-                Vector3 direccionFinal = new Vector3(
-                    direccionBase.x,
-                    direccionBase.y + Random.Range(-variacion, variacion),
-                    0
-                ).normalized;
-
-                nuevaPos = posicionActual + direccionFinal * distanciaEntrePuntos;
-
-                intentos++;
-
-            } while (
-                (nuevaPos.x < minX || nuevaPos.x > maxX || nuevaPos.y < minY || nuevaPos.y > maxY)
-                && intentos < 10
-            );
-
-            GameObject punto = Instantiate(puntoPrefab, nuevaPos, Quaternion.identity, contenedorPuntos);
-
-            puntos[i] = punto.transform;
-            posicionActual = nuevaPos;
-        }
+        panelResultado.SetActive(true);
+        textoResultado.text = "¡Vendaje completado!";
+        textoPuntos.text = "Puntos: " + puntos;
     }
 
-    void SiguientePunto()
+    public void Perder()
     {
-        puntoActual++;
-
-        if (puntoActual >= puntos.Length)
-        {
-            Ganar();
-        }
+        panelResultado.SetActive(true);
+        textoResultado.text = "Fallaste el vendaje";
+        textoPuntos.text = "Puntos: " + puntos;
     }
 
-    void Ganar()
+        public void RegresarAEscena()
     {
-        juegoActivo = false;
-
-        if (textoEstado != null)
-            textoEstado.text = "¡Vendaje completado!";
-    }
-
-    void Perder()
-    {
-        juegoActivo = false;
-
-        if (textoEstado != null)
-            textoEstado.text = "Fallaste el vendaje";
-    }
-
-    //Debug visual en escena
-    void OnDrawGizmos()
-    {
-        Gizmos.color = Color.red;
-
-        Vector3 centro = new Vector3((minX + maxX) / 2, (minY + maxY) / 2, 0);
-        Vector3 tamaño = new Vector3(maxX - minX, maxY - minY, 0);
-
-        Gizmos.DrawWireCube(centro, tamaño);
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("RescateAnimalEscena");
     }
 }
