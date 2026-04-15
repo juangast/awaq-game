@@ -1,8 +1,7 @@
+using System;
 using UnityEngine;
 
 public class DecisionState : GameState {
-
-
 
     private enum SelectedTool{
         None,
@@ -17,7 +16,7 @@ public class DecisionState : GameState {
 
     public DecisionState(GameManager gameManager) : base(gameManager){}
 
-    public override void OnEnter(){
+    public override void OnEnter(Action callback = null){
         Debug.Log("Entering decision state");
     }
 
@@ -60,7 +59,9 @@ public class DecisionState : GameState {
 
         gameManager.confirmationPanel.Show($"Puntos de accion: -2\nAgua: {deltaWater}\nNutrientes: {deltaNutrient}");
     
-        gameManager.Transition(StateType.Confirmation);
+        gameManager.Transition(StateType.Confirmation, () => {
+            gameManager.grid.Commit();
+        });
     }
 
     private void OnWaterClicked(WaterClickedEvent waterClickedEvent){
@@ -89,6 +90,15 @@ public class DecisionState : GameState {
         gameManager.gridView.VisualizeNutrientLevels();
     }
 
+    private void OnRequestedMenu(){
+
+        gameManager.confirmationPanel.Show($"Se perderá el progreso actual. Presiona 'Confirmar' para volver al menú.");
+
+        gameManager.Transition(StateType.Confirmation, () => {
+            gameManager.BackToMenu();
+        });
+    }
+
     // private void OnHealClicked(HealClickedEvent healClickedEvent){
     //     selectedTool = SelectedTool.Heal;
     //     gameManager.gridView.VisualizeHealLevels();
@@ -96,6 +106,9 @@ public class DecisionState : GameState {
 
     public override void HandleEvent(Event gameEvent){
         
+        Debug.Log("Received event");
+        Debug.Log(gameEvent);
+
         switch(gameEvent.type){
             case EventType.CellHovered: OnCellHovered((CellHoveredEvent)gameEvent);
                 break;
@@ -106,6 +119,8 @@ public class DecisionState : GameState {
             case EventType.NutrientClicked: OnNutrientClicked((NutrientClickedEvent)gameEvent);
                 break;
             case EventType.HealClicked:
+                break;
+            case EventType.RequestedMenu: OnRequestedMenu();
                 break;
             default:
                 break;

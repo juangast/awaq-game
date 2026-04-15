@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class TransitionState : GameState {
@@ -8,7 +9,7 @@ public class TransitionState : GameState {
         panel = gameManager.transitionPanel;
     }
 
-    public override void OnEnter(){
+    public override void OnEnter(Action callback = null){
         Debug.Log("Entering Transition state");
         int round = gameManager.round;
         panel.text = $"Ronda {round}";

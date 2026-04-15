@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Main controller of the game. It holds the main model (Grid) and manages the current game state.
@@ -18,6 +19,7 @@ public class GameManager : MonoBehaviour{
     [SerializeField] public GridView gridView;
     [SerializeField] public TransitionPanel transitionPanel;
     [SerializeField] public ConfirmationPanel confirmationPanel;
+    [SerializeField] public ProgressBar progress;
 
     // Game State
 
@@ -72,19 +74,24 @@ public class GameManager : MonoBehaviour{
     /// <returns>
     /// True if the transition was successful, false otherwise.
     /// </returns>
-    public bool Transition(StateType newState){
+    public bool Transition(StateType newState, Action callback = null){
         
         if(!states.ContainsKey(newState)) return false;
         
             currentState.OnExit();
             currentState = states[newState];
-            currentState.OnEnter();
-
+            currentState.OnEnter(callback);
             return true;
         }
 
+    public void BackToMenu(){
+        SceneManager.LoadScene("MenuGabriel");
+    }
+
     // Update is called once per frame
     void Update(){
+
+        progress.SetRound(round);
 
         if(currentState == null) return;
 

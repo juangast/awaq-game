@@ -1,3 +1,5 @@
+using System;
+
 public abstract class GameState {
     protected GameManager gameManager;
 
@@ -9,7 +11,7 @@ public abstract class GameState {
     /// <summary>
     /// Called when the state is entered. Used for initialization and setup.
     /// </summary>
-    public abstract void OnEnter();
+    public abstract void OnEnter(Action callback = null);
 
     /// <summary>
     /// Called when the state is exited. Used for cleanup and teardown.

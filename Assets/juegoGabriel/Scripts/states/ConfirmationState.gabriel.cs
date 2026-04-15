@@ -1,13 +1,16 @@
+using System;
 using UnityEngine;
 
 public class ConfirmationState : GameState {
 
     public override StateType type => StateType.Confirmation;
+    public Action _callback;
 
     public ConfirmationState(GameManager gameManager) : base(gameManager){}
 
-    public override void OnEnter(){
+    public override void OnEnter(Action callback = null){
         Debug.Log("Entering Confirmation state");
+        _callback = callback;
     }
 
     public override void OnExit(){
@@ -17,7 +20,7 @@ public class ConfirmationState : GameState {
     public override void Update(){}
 
     public void OnConfirmed(){
-        gameManager.grid.Commit();
+        if(_callback != null) _callback();
         gameManager.Transition(StateType.Decision);
     }    
 
