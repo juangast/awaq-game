@@ -5,5 +5,8 @@ public enum StateType
     Confirmation,
     Transition,
     Initial,
-    Simulation
+    Simulation,
+    Water,
+    Nutrient,
+    Heal
 }

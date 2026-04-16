@@ -28,6 +28,8 @@ public class GameManager : MonoBehaviour{
     public Grid grid { get; private set; }
     private Dictionary<StateType, GameState> states;
     private GameState currentState;
+    private StateType prev;
+    public int actionPoints { get; set; }
     public int round {get; private set;}
 
     /// <summary>
@@ -60,15 +62,23 @@ public class GameManager : MonoBehaviour{
         
         if(!states.ContainsKey(newState)) return false;
         
+        prev = currentState.type;
+
         currentState.OnExit();
         currentState = states[newState];
         currentState.OnEnter(callback);
         return true;
     }
     
+    public void BackToPrev(Action callback = null){
+        Transition(prev, callback);
+    }
+
     public bool NextRound(){
 
         int totalRounds = PlayerPrefs.GetInt("RoundLimit");
+
+        actionPoints = 15;
 
         if(round >= totalRounds){
             // Victory condition
@@ -112,15 +122,18 @@ public class GameManager : MonoBehaviour{
 
         states = new Dictionary<StateType, GameState>();
 
-        // TODO : Implement each individual state
-
         states[StateType.Decision]     = new DecisionState(this);
         states[StateType.Confirmation] = new ConfirmationState(this);
         states[StateType.Transition]   = new TransitionState(this);
         states[StateType.Initial]      = new InitialState(this);
         states[StateType.Simulation]   = new SimulationState(this);
+        states[StateType.Water]        = new WaterActionState(this);
+        states[StateType.Nutrient]     = new NutrientActionState(this);
+        states[StateType.Heal]         = new HealActionState(this);
+
 
         currentState = states[StateType.Initial];
+        prev = currentState.type;
 
         NextRound();
     }

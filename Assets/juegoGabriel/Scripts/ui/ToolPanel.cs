@@ -35,32 +35,36 @@ public class ToolPanel : MonoBehaviour{
         healButton.GetComponent<Image>().color = Color.white;
     }
 
-    private void MarkSelectedButton(Button selectedButton){
+    public void MarkWater(){
         ResetButtonColors();
-        selectedButton.GetComponent<Image>().color = Color.green;
+        waterButton.GetComponent<Image>().color = Color.green;
     }
 
-    public void OnWaterClicked(){
-        MarkSelectedButton(waterButton);
+    public void MarkNutrient(){
+        ResetButtonColors();
+        nutrientButton.GetComponent<Image>().color = Color.green;
+    }
 
+    public void MarkHeal(){
+        ResetButtonColors();
+        healButton.GetComponent<Image>().color = Color.green;
+    }
+
+
+    public void OnWaterClicked(){
         WaterClickedEvent waterClickedEvent = new WaterClickedEvent();
         gameManager.Dispatch(waterClickedEvent);
     }
 
-    public void OnNutrientClicked(){
-        MarkSelectedButton(nutrientButton);
-
+    public void OnNutrientClicked(){        
         NutrientClickedEvent nutrientClickedEvent = new NutrientClickedEvent();
         gameManager.Dispatch(nutrientClickedEvent);
     }
 
     public void OnHealClicked(){
-        MarkSelectedButton(healButton);
-
         HealClickedEvent healClickedEvent = new HealClickedEvent();
         gameManager.Dispatch(healClickedEvent);
     }
-
 
     public void Hide(){
         panel.gameObject.SetActive(false);
