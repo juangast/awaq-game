@@ -1435,7 +1435,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AnimalProgress
   vidaMaxima: 5
-  VidaStart: 4
+  VidaStart: 1
 --- !u!4 &2070180680
 Transform:
   m_ObjectHideFlags: 0
