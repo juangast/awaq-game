@@ -22,6 +22,7 @@ public class GameManager : MonoBehaviour{
     [SerializeField] public ConfirmationPanel confirmationPanel;
     [SerializeField] public ProgressBar progress;
     [SerializeField] public ActionPointCounter pointCounter;
+    [SerializeField] public WeatherPanel weatherPanel;
     // Game State
 
     public Grid grid { get; private set; }
@@ -78,7 +79,14 @@ public class GameManager : MonoBehaviour{
 
         return 
             Transition(StateType.Transition, () => {
-                Transition(StateType.Decision, () => {});
+                Transition(StateType.Simulation, () => {
+
+                    transitionPanel.text = "¡Tu turno!";
+
+                    Transition(StateType.Transition, () => {
+                        Transition(StateType.Decision);
+                    });
+                });
             });
     }
 
@@ -106,12 +114,11 @@ public class GameManager : MonoBehaviour{
 
         // TODO : Implement each individual state
 
-        states[StateType.Decision] = new DecisionState(this);
+        states[StateType.Decision]     = new DecisionState(this);
         states[StateType.Confirmation] = new ConfirmationState(this);
-        states[StateType.Transition] = new TransitionState(this);
-        states[StateType.Initial] = new InitialState(this);
-        // states[StateType.Simulation] = new SimulationState(this);
-        // states[StateType.GameOver]   = new GameOverState(this);
+        states[StateType.Transition]   = new TransitionState(this);
+        states[StateType.Initial]      = new InitialState(this);
+        states[StateType.Simulation]   = new SimulationState(this);
 
         currentState = states[StateType.Initial];
 

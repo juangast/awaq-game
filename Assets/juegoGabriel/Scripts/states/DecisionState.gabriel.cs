@@ -20,6 +20,9 @@ public class DecisionState : GameState {
     public DecisionState(GameManager gameManager) : base(gameManager){}
 
     public override void OnEnter(Action callback = null){
+
+        Debug.Log("Entering decision state");
+
         actionPoints = 15;
 
         gameManager.pointCounter.Show();
@@ -27,8 +30,6 @@ public class DecisionState : GameState {
         gameManager.progress.Show();
 
         if(callback != null) callback();
-
-        Debug.Log("Entering decision state");
     }
 
     public override void OnExit(){
