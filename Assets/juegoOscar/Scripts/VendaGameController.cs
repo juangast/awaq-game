@@ -33,6 +33,11 @@ public class VendaGameController : MonoBehaviour
         panelResultado.SetActive(true);
         textoResultado.text = "¡Vendaje completado!";
         textoPuntos.text = "Puntos: " + puntos;
+
+        if (AnimalProgress.instance != null)
+        {
+            AnimalProgress.instance.SumarVida(1);
+        }
     }
 
     public void Perder()

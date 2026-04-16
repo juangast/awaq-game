@@ -53,7 +53,7 @@ public class PathFollower : MonoBehaviour
 
                 puntoActual++;
 
-                VendaGameController.instance.SumarPunto(); // 👈
+                VendaGameController.instance.SumarPunto();
             }
             return;
         }
@@ -68,12 +68,12 @@ public class PathFollower : MonoBehaviour
 
             puntoActual++;
 
-            VendaGameController.instance.SumarPunto(); // 👈
+            VendaGameController.instance.SumarPunto();
 
             if (puntoActual >= puntos.Length)
             {
                 juegoActivo = false;
-                VendaGameController.instance.Ganar(); // 👈
+                VendaGameController.instance.Ganar();
             }
         }
         else
@@ -81,7 +81,7 @@ public class PathFollower : MonoBehaviour
             if (distancia > distanciaMaxima * 2f)
             {
                 juegoActivo = false;
-                VendaGameController.instance.Perder(); // 👈
+                VendaGameController.instance.Perder();
             }
         }
     }

@@ -16,10 +16,9 @@ public class PathGenerator : MonoBehaviour
     {
         Transform[] puntos = new Transform[cantidadPuntos];
 
-        // 📍 Centro de pantalla
         Vector2 posicionActual = Vector2.zero;
 
-        // dirección inicial hacia la derecha
+        //dirección inicial hacia la derecha
         Vector2 direccion = Vector2.right;
 
         for (int i = 0; i < cantidadPuntos; i++)
@@ -27,7 +26,7 @@ public class PathGenerator : MonoBehaviour
             GameObject obj = Instantiate(prefabPunto, posicionActual, Quaternion.identity, contenedor);
             puntos[i] = obj.transform;
 
-            // 🔥 dirección con ruido suave (tipo herida)
+            //dirección con ruido suave (tipo herida)
             direccion += new Vector2(
                 Random.Range(-variacion, variacion),
                 Random.Range(-variacion, variacion)
@@ -37,7 +36,7 @@ public class PathGenerator : MonoBehaviour
 
             Vector2 siguientePos = posicionActual + direccion * distanciaEntrePuntos;
 
-            // 🔒 mantener dentro de pantalla
+            //mantener dentro de pantalla
             siguientePos.x = Mathf.Clamp(siguientePos.x, -margenX, margenX);
             siguientePos.y = Mathf.Clamp(siguientePos.y, -margenY, margenY);
 

@@ -136,6 +136,11 @@ public class MedicineGameControler : MonoBehaviour
 
         if (textoResultado != null)
             textoResultado.text = "¡GANASTE!";
+
+        if (AnimalProgress.instance != null)
+        {
+            AnimalProgress.instance.SumarVida(1);
+        }
     }
 
     public void RegresarAEscena()
