@@ -77,6 +77,11 @@ public class SprayGameController : MonoBehaviour
         panelResultado.SetActive(true);
 
         Time.timeScale = 0f;
+
+        if (AnimalProgress.instance != null)
+        {
+            AnimalProgress.instance.SumarVida(1);
+        }
     }
 
     void Perder()

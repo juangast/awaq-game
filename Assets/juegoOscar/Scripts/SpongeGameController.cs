@@ -65,14 +65,14 @@ public class SpongeGameController : MonoBehaviour
 
         Debug.Log("¡Ganaste!");
 
-        int puntosGlobales = PlayerPrefs.GetInt("PuntosRescateAnimal",0);
-        puntosGlobales += puntos;
-        PlayerPrefs.SetInt("PuntosRescateAnimal",puntosGlobales);
-        PlayerPrefs.Save();
-
         Time.timeScale = 0f;
 
         MostrarResultado(true);
+
+        if (AnimalProgress.instance != null)
+        {
+            AnimalProgress.instance.SumarVida(1);
+        }
     }
 
     void Perder()

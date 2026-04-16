@@ -45,7 +45,6 @@ public class Wasp : MonoBehaviour
         }
     }
 
-
     void NuevaDireccion()
     {
         direccion = UnityEngine.Random.insideUnitCircle.normalized;
