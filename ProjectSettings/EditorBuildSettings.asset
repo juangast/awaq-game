@@ -74,6 +74,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/juegoOscar/Scenes/VendaEscena.unity
     guid: ccdbc9b6177f4624a831e4ae81030a4f
+  - enabled: 1
+    path: Assets/juegoOscar/Scenes/VictoriaRescateAnimal.unity
+    guid: 771e75c24c6628c4689a8f822e63f355
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
