@@ -16,4 +16,11 @@ public class ProgressBar : MonoBehaviour{
         roundScrollBar.size = percentage;
     }   
 
+    public void Hide(){
+        gameObject.SetActive(false);
+    }
+
+    public void Show(){
+        gameObject.SetActive(true);
+    }
 }

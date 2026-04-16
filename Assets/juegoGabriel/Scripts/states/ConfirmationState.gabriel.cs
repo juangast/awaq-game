@@ -20,8 +20,7 @@ public class ConfirmationState : GameState {
     public override void Update(){}
 
     public void OnConfirmed(){
-        if(_callback != null) _callback();
-        gameManager.Transition(StateType.Decision);
+        gameManager.Transition(StateType.Decision, _callback);
     }    
 
     public void OnCancelled(){

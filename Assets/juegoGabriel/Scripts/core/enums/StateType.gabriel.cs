@@ -4,5 +4,6 @@ public enum StateType
     Decision,
     Confirmation,
     Transition,
+    Initial,
     Simulation
 }

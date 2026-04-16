@@ -88,7 +88,7 @@ public class Grid {
                     Debug.Log($"Applying water input of {waterInput} to selected cell ({x}, {y}). New available water: {available}");
                 }
 
-                available += waterFlowDelta[x, y]; // Include incoming flow from previous iterations.
+                available += waterFlowDelta[x, y];
 
                 if (available < PROPAGATION_THRESHOLD) continue;
 
@@ -105,8 +105,10 @@ public class Grid {
 
                     if (available < neighbor.water) continue;
 
-                    waterFlowDelta[x, y]   -= 2;
-                    waterFlowDelta[nx, ny] += 3;
+                    waterFlowDelta[x, y]   -= 1;
+                    waterFlowDelta[nx, ny] += 1;
+
+
                     available--;
                 }
             }
