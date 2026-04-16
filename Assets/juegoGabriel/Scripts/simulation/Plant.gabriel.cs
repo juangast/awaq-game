@@ -24,7 +24,7 @@ public class Plant{
     public Plant(){
 
         // Constrains
-        maxHealth           = 15;
+        maxHealth           = 10;
         maxWaterCapacity    = 15;
         maxNutrientCapacity = 15;
         waterNeeded         = 8;
@@ -32,7 +32,7 @@ public class Plant{
         absorptionCapacity  = 5;
 
         // setial state
-        health = maxHealth;
+        health =  UnityEngine.Random.Range(0, 10);
         water  = waterNeeded;
         nutrients = nutrientsNeeded;
     }
