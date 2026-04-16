@@ -72,17 +72,63 @@ public class DecisionState : GameState {
         int x = cellEvent.cellCoords.x;
         int y = cellEvent.cellCoords.y;
 
-        int deltaWater = gameManager.grid.waterFlowDelta[x,y];
-        int deltaNutrient = gameManager.grid.nutrientFlowDelta[x,y];
+        gameManager.grid.SetSelectedCell(x, y);
 
-        gameManager.confirmationPanel.Show($"Puntos de accion: -2\nAgua: {deltaWater}\nNutrientes: {deltaNutrient}");
-    
-        int points = actionPoints;
+        if (selectedTool == SelectedTool.Water){
+            int deltaWater = gameManager.grid.waterFlowDelta[x,y];
+            int deltaNutrient = gameManager.grid.nutrientFlowDelta[x,y];
 
-        gameManager.Transition(StateType.Confirmation, () => {
-            actionPoints = points - 2;
-            gameManager.grid.Commit();
-        });
+            gameManager.confirmationPanel.Show($"Puntos de accion: -2\nAgua: {deltaWater}\nNutrientes: {deltaNutrient}");
+
+            int points = actionPoints;
+            gameManager.Transition(StateType.Confirmation, () => {
+                actionPoints = points - 2;
+                gameManager.grid.Commit();
+            });
+
+            return;
+        }
+
+        if (selectedTool == SelectedTool.Nutrient){
+            int deltaWater = gameManager.grid.waterFlowDelta[x,y];
+            int deltaNutrient = gameManager.grid.nutrientFlowDelta[x,y];
+
+            gameManager.confirmationPanel.Show($"Puntos de accion: -2\nAgua: {deltaWater}\nNutrientes: {deltaNutrient}");
+
+            int points = actionPoints;
+            gameManager.Transition(StateType.Confirmation, () => {
+                actionPoints = points - 2;
+                gameManager.grid.Commit();
+            });
+
+            return;
+        }
+
+        if (selectedTool == SelectedTool.Heal){
+            var cell = gameManager.grid.GetCell(x, y);
+
+            if (cell == null || !cell.HasPlant() || cell.plant.health <= 0){
+                Debug.Log("Heal tool requires a live plant cell.");
+                return;
+            }
+
+            int healPower = 2;
+            int currentHealth = cell.plant.health;
+            int healedHealth = Math.Min(10, currentHealth + healPower);
+
+            gameManager.confirmationPanel.Show($"Puntos de accion: -2\nCurar planta: {currentHealth} → {healedHealth}");
+
+            int selectedX = x;
+            int selectedY = y;
+            int points = actionPoints;
+
+            gameManager.Transition(StateType.Confirmation, () => {
+                gameManager.grid.GetCell(selectedX, selectedY).plant.Heal(healPower);
+                actionPoints = points - 2;
+            });
+
+            return;
+        }
     }
 
     private void OnWaterClicked(WaterClickedEvent waterClickedEvent){
@@ -120,10 +166,17 @@ public class DecisionState : GameState {
         });
     }
 
-    // private void OnHealClicked(HealClickedEvent healClickedEvent){
-    //     selectedTool = SelectedTool.Heal;
-    //     gameManager.gridView.VisualizeHealLevels();
-    // }
+    private void OnHealClicked(HealClickedEvent healClickedEvent){
+        if(selectedTool == SelectedTool.Heal){
+            selectedTool = SelectedTool.None;
+            gameManager.gridView.VisualizeGarden();
+            gameManager.toolPanel.ResetButtonColors();
+            return;
+        }
+
+        selectedTool = SelectedTool.Heal;
+        gameManager.gridView.VisualizeGarden();
+    }
 
     public override void HandleEvent(Event gameEvent){
         
@@ -139,7 +192,7 @@ public class DecisionState : GameState {
                 break;
             case EventType.NutrientClicked: OnNutrientClicked((NutrientClickedEvent)gameEvent);
                 break;
-            case EventType.HealClicked:
+            case EventType.HealClicked: OnHealClicked((HealClickedEvent)gameEvent);
                 break;
             case EventType.RequestedMenu: OnRequestedMenu();
                 break;

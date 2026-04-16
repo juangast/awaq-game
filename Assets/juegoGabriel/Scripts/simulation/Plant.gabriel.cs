@@ -32,7 +32,7 @@ public class Plant{
         absorptionCapacity  = 5;
 
         // setial state
-        health =  UnityEngine.Random.Range(0, 10);
+        health =  maxHealth;
         water  = waterNeeded;
         nutrients = nutrientsNeeded;
     }

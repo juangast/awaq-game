@@ -56,7 +56,9 @@ public class ToolPanel : MonoBehaviour{
 
     public void OnHealClicked(){
         MarkSelectedButton(healButton);
-        // TODO: Implement heal tool and event dispatching.
+
+        HealClickedEvent healClickedEvent = new HealClickedEvent();
+        gameManager.Dispatch(healClickedEvent);
     }
 
 
