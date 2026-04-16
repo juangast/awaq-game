@@ -27,6 +27,7 @@ public class AnimalProgress : MonoBehaviour
 
     void Start()
     {
+        PlayerPrefs.DeleteAll();
         CargarProgreso();
 
         if (instance.vidaActual >= instance.vidaMaxima)
@@ -47,6 +48,11 @@ public class AnimalProgress : MonoBehaviour
         GuardarProgreso();
 
         Debug.Log("Vida actual: " + vidaActual);
+
+        if (vidaActual >= vidaMaxima)
+        {
+            Invoke(nameof(GanarJuego), 0.5f);
+        }
     }
 
     public void GuardarProgreso()
