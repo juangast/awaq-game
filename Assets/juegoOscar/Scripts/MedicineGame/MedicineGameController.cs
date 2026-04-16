@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using Unity.VisualScripting;
 
 public class MedicineGameControler : MonoBehaviour
 {
@@ -27,6 +28,8 @@ public class MedicineGameControler : MonoBehaviour
     public GameObject panelResultado;
     public TextMeshProUGUI textoResultado;
 
+    [Header("Sonido")]
+    public SoundManager soundManager;
 
     void Start()
     {
@@ -63,6 +66,7 @@ public class MedicineGameControler : MonoBehaviour
                         letraActual.Acierto();
                         puntos++;
                         ActualizarUI();
+                        soundManager.PlayDing();
 
                         if (puntos >= puntosParaGanar)
                         {
@@ -94,6 +98,8 @@ public class MedicineGameControler : MonoBehaviour
 
     void FalloGeneral()
     {
+        soundManager.PlayError();
+
         vidasActuales--;
         ActualizarVidasVisual();
 

@@ -8,15 +8,22 @@ public class SpongeGameController : MonoBehaviour
 {
     public static SpongeGameController instance;
 
+    [Header("Puntos")]
     private int puntos = 0;
     public TextMeshProUGUI textoPuntos;
 
+    [Header("Tiempo")]
     public float tiempo = 30f;
     public TextMeshProUGUI textoTiempo;
 
+    [Header("Resultados")]
     public GameObject panelResultado;
     public TextMeshProUGUI textoResultado;
 
+    [Header("Sonido")]
+    public SoundManager soundManager;
+
+    [Header("Particulas")]
     public int totalParticulas = 15; // cuántas se generaron
     private int particulasRestantes;
 
@@ -48,6 +55,8 @@ public class SpongeGameController : MonoBehaviour
 
     public void ParticulaLimpiada(int puntosGanados)
     {
+        soundManager.PlayScrub();
+
         puntos += puntosGanados;
         textoPuntos.text = "Puntos: " + puntos;
 
