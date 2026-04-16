@@ -11,7 +11,7 @@ public class VictoryController : MonoBehaviour
     {
         if (!PlayerPrefs.HasKey("CoinsEnviadas"))
         {
-            StartCoroutine(PutCoins(1, 10));
+            //StartCoroutine(PutCoins(1, 10));
             PlayerPrefs.SetInt("CoinsEnviadas", 1);
         }
         else
