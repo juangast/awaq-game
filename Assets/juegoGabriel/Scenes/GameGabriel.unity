@@ -16063,8 +16063,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GridView
   whiteTile: {fileID: 11400000, guid: d84ca84b16ecbed3abdeb7e44f191c58, type: 2}
-  debugTile: {fileID: 11400000, guid: 5d0962002fdcf4e4299a271a0a337b63, type: 2}
-  debugTile2: {fileID: 11400000, guid: 1e63cb7aedd6c9b3e8fbc1d25c01baac, type: 2}
+  emptySoil: {fileID: 11400000, guid: 94330a67d6de6f556b2d0e9d3527191b, type: 2}
+  healthyPlant: {fileID: 11400000, guid: 1e63cb7aedd6c9b3e8fbc1d25c01baac, type: 2}
+  exposedPlant: {fileID: 11400000, guid: 8c9736abdd4010f7b966f8f1ab9ded78, type: 2}
+  vulnerablePlant: {fileID: 11400000, guid: c408244ef9966568fb6419f2aa4c26db, type: 2}
+  criticalPlant: {fileID: 11400000, guid: 84397507403ac6678b2d74a58e957aab, type: 2}
+  deadPlant: {fileID: 11400000, guid: e3f1bad7e985529a8b303bcf3b5a9167, type: 2}
   gardenTilemap: {fileID: 1452435691}
   heatmapTilemap: {fileID: 773623743}
   offsetX: -11

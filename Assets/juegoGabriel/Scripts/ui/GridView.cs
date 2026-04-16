@@ -19,8 +19,12 @@ public class GridView : MonoBehaviour {
 
     // TODO: Remove these hardcoded references to tiles and use a dedicated TileLocator class.
     public Tile whiteTile;
-    public Tile debugTile;
-    public Tile debugTile2;
+    public Tile emptySoil;
+    public Tile healthyPlant;
+    public Tile exposedPlant;
+    public Tile vulnerablePlant;
+    public Tile criticalPlant;
+    public Tile deadPlant;
 
     // Selection
     private int selectedX = -1;
@@ -89,6 +93,17 @@ public class GridView : MonoBehaviour {
         }
     }
 
+    private Tile ChooseCellTile(Plant plant){
+
+        if(plant == null)       return emptySoil;
+        if(plant.health >= 10)  return healthyPlant;
+        if(plant.health >= 8)   return exposedPlant;
+        if(plant.health >= 5)   return vulnerablePlant;
+        if(plant.health > 0)    return criticalPlant;
+        
+        return deadPlant;
+    }
+
     /// <summary>
     /// Renders a single cell tile based on its state (e.g. presence of plant, water level, etc.)
     /// </summary>
@@ -102,7 +117,7 @@ public class GridView : MonoBehaviour {
 
         Vector3Int position = new Vector3Int(x + offsetX, y + offsetY, 0);
 
-        Tile tileToRender = plant != null ? debugTile2 : debugTile;
+        Tile tileToRender = ChooseCellTile(plant);
 
         gardenTilemap.SetTile(position, tileToRender);
 
