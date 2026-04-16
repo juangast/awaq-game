@@ -1,8 +1,7 @@
-using UnityEngine;
-
+[System.Serializable]
 public class CoinRescateAnimal
 {
-    public int postulant_id {get; set;}
-    public int coins {get; set;}
-    public string reason {get; set;}
+    public int postulant_id;
+    public int coins;
+    public string reason;
 }
