@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using TMPro;
+using Unity.VisualScripting;
 
 public class SprayGameController : MonoBehaviour
 {
@@ -9,18 +10,24 @@ public class SprayGameController : MonoBehaviour
 
     public int waspsParaGanar = 10;
 
+    [Header("Tiempo")]
     public float tiempo = 20f;
     public TextMeshProUGUI textoTiempo;
 
     private int eliminadas = 0;
     private bool juegoTerminado = false;
 
+    [Header("Puntos")]
     public int puntos = 0;
     public int puntosPorWasp = 10;
     public TextMeshProUGUI textoPuntos;
 
+    [Header("Resultado")]
     public GameObject panelResultado;
     public TextMeshProUGUI textoResultado;
+
+    [Header("Sonido")]
+    public SoundManager soundManager;
 
     void Awake()
     {
@@ -50,6 +57,8 @@ public class SprayGameController : MonoBehaviour
     public void WaspEliminada()
     {
         if (juegoTerminado) return;
+
+        soundManager.PlaySpray();
 
         eliminadas++;
 
