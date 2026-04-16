@@ -1,7 +1,10 @@
 using System;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class DecisionState : GameState {
+
+    private int actionPoints;
 
     private enum SelectedTool{
         None,
@@ -17,14 +20,27 @@ public class DecisionState : GameState {
     public DecisionState(GameManager gameManager) : base(gameManager){}
 
     public override void OnEnter(Action callback = null){
+
         Debug.Log("Entering decision state");
+
+        actionPoints = 15;
+
+        gameManager.pointCounter.Show();
+        gameManager.toolPanel.Show();
+        gameManager.progress.Show();
+
+        if(callback != null) callback();
     }
 
     public override void OnExit(){
         Debug.Log("Exiting decision state");
     }
 
-    public override void Update(){}
+    public override void Update(){
+        gameManager.pointCounter.SetCount(actionPoints);
+
+        if(actionPoints < 2) gameManager.NextRound();
+    }
 
     private void OnCellHovered(CellHoveredEvent cellEvent){
        
@@ -51,6 +67,8 @@ public class DecisionState : GameState {
         
         if(selectedTool == SelectedTool.None) return;
 
+        if(actionPoints < 2) return;
+
         int x = cellEvent.cellCoords.x;
         int y = cellEvent.cellCoords.y;
 
@@ -59,7 +77,10 @@ public class DecisionState : GameState {
 
         gameManager.confirmationPanel.Show($"Puntos de accion: -2\nAgua: {deltaWater}\nNutrientes: {deltaNutrient}");
     
+        int points = actionPoints;
+
         gameManager.Transition(StateType.Confirmation, () => {
+            actionPoints = points - 2;
             gameManager.grid.Commit();
         });
     }

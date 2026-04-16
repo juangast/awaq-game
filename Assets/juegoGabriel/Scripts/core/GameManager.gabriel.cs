@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -20,33 +21,14 @@ public class GameManager : MonoBehaviour{
     [SerializeField] public TransitionPanel transitionPanel;
     [SerializeField] public ConfirmationPanel confirmationPanel;
     [SerializeField] public ProgressBar progress;
-
+    [SerializeField] public ActionPointCounter pointCounter;
+    [SerializeField] public WeatherPanel weatherPanel;
     // Game State
 
     public Grid grid { get; private set; }
     private Dictionary<StateType, GameState> states;
     private GameState currentState;
     public int round {get; private set;}
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start(){
-
-        round = 1;
-        grid = new Grid(GRID_WIDTH,GRID_HEIGHT);
-
-        states = new Dictionary<StateType, GameState>();
-
-        // TODO : Implement each individual state
-
-        states[StateType.Decision] = new DecisionState(this);
-        states[StateType.Confirmation] = new ConfirmationState(this);
-
-        // states[StateType.Simulation] = new SimulationState(this);
-        // states[StateType.GameOver]   = new GameOverState(this);
-
-        currentState = states[StateType.Decision];
-        currentState.OnEnter();
-    }
 
     /// <summary>
     /// Dispatches a game event to the current state.
@@ -78,11 +60,35 @@ public class GameManager : MonoBehaviour{
         
         if(!states.ContainsKey(newState)) return false;
         
-            currentState.OnExit();
-            currentState = states[newState];
-            currentState.OnEnter(callback);
-            return true;
+        currentState.OnExit();
+        currentState = states[newState];
+        currentState.OnEnter(callback);
+        return true;
+    }
+    
+    public bool NextRound(){
+
+        int totalRounds = PlayerPrefs.GetInt("RoundLimit");
+
+        if(round >= totalRounds){
+            // Victory condition
+            SceneManager.LoadScene("MenuGabriel");
         }
+
+        transitionPanel.text = $"Ronda {++round}";
+
+        return 
+            Transition(StateType.Transition, () => {
+                Transition(StateType.Simulation, () => {
+
+                    transitionPanel.text = "¡Tu turno!";
+
+                    Transition(StateType.Transition, () => {
+                        Transition(StateType.Decision);
+                    });
+                });
+            });
+    }
 
     public void BackToMenu(){
         SceneManager.LoadScene("MenuGabriel");
@@ -97,4 +103,26 @@ public class GameManager : MonoBehaviour{
 
         currentState.Update();
     }
+
+      // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start(){
+
+        round = 0;
+        grid = new Grid(GRID_WIDTH,GRID_HEIGHT);
+
+        states = new Dictionary<StateType, GameState>();
+
+        // TODO : Implement each individual state
+
+        states[StateType.Decision]     = new DecisionState(this);
+        states[StateType.Confirmation] = new ConfirmationState(this);
+        states[StateType.Transition]   = new TransitionState(this);
+        states[StateType.Initial]      = new InitialState(this);
+        states[StateType.Simulation]   = new SimulationState(this);
+
+        currentState = states[StateType.Initial];
+
+        NextRound();
+    }
+
 }

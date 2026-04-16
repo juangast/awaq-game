@@ -31,12 +31,11 @@ public class GridCell{
         
         if(!HasPlant()) return;
         
+        if(plant.health <= 0) return;
+
+
         plant.Absorb(this); 
         plant.Update();
-
-        if(plant.health <= 0) {
-            plant = null;
-        }
     }
 
     // Helpers
