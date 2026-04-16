@@ -1,12 +1,13 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class TransitionPanel : MonoBehaviour{
 
     [SerializeField] private CanvasRenderer panel;
+    [SerializeField] public TextMeshProUGUI message;
     public string text;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start(){
         Hide();
     }
