@@ -7,7 +7,8 @@ public class AnimalProgress : MonoBehaviour
 
     [Header("Configuración")]
     public int vidaMaxima = 5;
-    public int vidaActual;
+    public int VidaStart;
+    private int vidaActual;
 
     private const string KEY_VIDA = "ANIMAL_VIDA";
 
@@ -27,6 +28,11 @@ public class AnimalProgress : MonoBehaviour
     void Start()
     {
         CargarProgreso();
+
+        if (instance.vidaActual >= instance.vidaMaxima)
+        {
+            Invoke(nameof(GanarJuego), 1f); // pequeño delay opcional
+        }
     }
 
     public void SumarVida(int cantidad)
@@ -41,11 +47,6 @@ public class AnimalProgress : MonoBehaviour
         GuardarProgreso();
 
         Debug.Log("Vida actual: " + vidaActual);
-
-        if (vidaActual >= vidaMaxima)
-        {
-            GanarJuego();
-        }
     }
 
     public void GuardarProgreso()
@@ -56,7 +57,17 @@ public class AnimalProgress : MonoBehaviour
 
     public void CargarProgreso()
     {
-        vidaActual = PlayerPrefs.GetInt(KEY_VIDA, 0);
+        if (!PlayerPrefs.HasKey(KEY_VIDA))
+        {
+            vidaActual = VidaStart;
+            PlayerPrefs.SetInt(KEY_VIDA, vidaActual);
+        }
+        else
+        {
+            vidaActual = PlayerPrefs.GetInt(KEY_VIDA);
+        }
+
+        Debug.Log("Vida cargada: " + vidaActual);
     }
 
     public float ObtenerPorcentaje()

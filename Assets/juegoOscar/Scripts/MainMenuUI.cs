@@ -5,7 +5,12 @@ public class MainMenuUI : MonoBehaviour
 {
     public Image barraVida;
 
-    void Start()
+    void OnEnable()
+    {
+        UpdateUI();
+    }
+
+    void Update()
     {
         UpdateUI();
     }
