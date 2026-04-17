@@ -16,6 +16,7 @@ public class NutrientActionState : GameState {
         Debug.Log("Entering nutrient state");
         gameManager.gridView.VisualizeNutrientLevels();
         gameManager.toolPanel.MarkNutrient();
+        gameManager.sfx.PlayNutrientSound();
 
         if(callback != null) callback();
     }
@@ -51,6 +52,7 @@ public class NutrientActionState : GameState {
         gameManager.Transition(StateType.Confirmation, () => {
             gameManager.actionPoints -= 2;
             gameManager.grid.Commit();
+            gameManager.sfx.PlayNutrientSound();
         });
     }
 
@@ -68,6 +70,7 @@ public class NutrientActionState : GameState {
             case EventType.WaterClicked: 
             case EventType.HealClicked:
             case EventType.RequestedMenu:
+            case EventType.TransplantClicked:
                 // Re-dispatch to decision state
                 gameManager.Transition(StateType.Decision, () => { gameManager.Dispatch(gameEvent); });
                 break;

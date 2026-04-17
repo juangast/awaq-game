@@ -16,6 +16,7 @@ public class HealActionState : GameState {
         Debug.Log("Entering heal state");
         gameManager.gridView.VisualizeGarden();
         gameManager.toolPanel.MarkHeal();
+        gameManager.sfx.PlayHealSound();
 
         if(callback != null) callback();
     }
@@ -58,6 +59,7 @@ public class HealActionState : GameState {
         gameManager.Transition(StateType.Confirmation, () => {
             gameManager.grid.GetCell(selectedX, selectedY).plant.Heal(healPower);
             gameManager.actionPoints = points - 2;
+            gameManager.sfx.PlayHealSound();
         });
     }
 
@@ -75,6 +77,7 @@ public class HealActionState : GameState {
             case EventType.WaterClicked: 
             case EventType.NutrientClicked: 
             case EventType.RequestedMenu:
+            case EventType.TransplantClicked:
                 // Re-dispatch to decision state
                 gameManager.Transition(StateType.Decision, () => { gameManager.Dispatch(gameEvent); });
                 break;
