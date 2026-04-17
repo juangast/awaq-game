@@ -141,7 +141,12 @@ public class MedicineGameControler : MonoBehaviour
             panelResultado.SetActive(true);
 
         if (textoResultado != null)
-            textoResultado.text = "¡GANASTE!";
+            textoResultado.text = "¡GANASTE!\nPuntos: " + puntos;
+
+        puntos += PlayerPrefs.GetInt("PuntosRescateAnimal",0);
+        PlayerPrefs.SetInt("PuntosRescateAnimal",puntos);
+        PlayerPrefs.SetInt("MedicinaFinished",1);
+        PlayerPrefs.Save();
 
         if (AnimalProgress.instance != null)
         {

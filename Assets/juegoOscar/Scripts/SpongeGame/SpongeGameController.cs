@@ -102,10 +102,15 @@ public class SpongeGameController : MonoBehaviour
         if (gano)
         {
             textoResultado.text = "¡GANASTE!\nPuntos: " + puntos;
+
+            puntos += PlayerPrefs.GetInt("PuntosRescateAnimal",0);
+            PlayerPrefs.SetInt("PuntosRescateAnimal",puntos);
+            PlayerPrefs.SetInt("EsponjaFinished",1);
+            PlayerPrefs.Save();
         }
         else
         {
-            textoResultado.text = "PERDISTE\nPuntos: " + puntos;
+            textoResultado.text = "PERDISTE";
         }
     }
 

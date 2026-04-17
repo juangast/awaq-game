@@ -35,7 +35,13 @@ public class VendaGameController : MonoBehaviour
     public void Ganar()
     {
         panelResultado.SetActive(true);
-        textoResultado.text = "¡Vendaje completado!";
+        textoResultado.text = "¡Vendaje completado!\nPuntos: " + puntos;
+
+        puntos += PlayerPrefs.GetInt("PuntosRescateAnimal",0);
+        PlayerPrefs.SetInt("PuntosRescateAnimal",puntos);
+        PlayerPrefs.SetInt("VendasFinished",1);
+        PlayerPrefs.Save();
+
         textoPuntos.text = "Puntos: " + puntos;
 
         if (AnimalProgress.instance != null)
