@@ -601,8 +601,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -78.661, y: -73}
-  m_SizeDelta: {x: 157.32, y: 100}
+  m_AnchoredPosition: {x: -26.9865, y: -15.6457}
+  m_SizeDelta: {x: 209.3741, y: 128.3932}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &678830705
 MonoBehaviour:
@@ -646,7 +646,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_Sprite: {fileID: 0}
-  m_Type: 0
+  m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -673,8 +673,9 @@ GameObject:
   m_Component:
   - component: {fileID: 872418225}
   - component: {fileID: 872418224}
+  - component: {fileID: 872418226}
   m_Layer: 0
-  m_Name: jaguar_4
+  m_Name: Capybara
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -729,7 +730,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -6769003582769538246, guid: cb38c48920860de42a07414cf92e357f, type: 3}
+  m_Sprite: {fileID: -9016995811209627143, guid: a1479648acffe8f4c8359e86d5dddfad, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -748,12 +749,34 @@ Transform:
   m_GameObject: {fileID: 872418223}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.74, y: -0.6, z: 0}
-  m_LocalScale: {x: 2.8658, y: 2.9185, z: 1}
+  m_LocalPosition: {x: -0.24, y: -0.6, z: 0}
+  m_LocalScale: {x: 4.108984, y: 3.7692425, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &872418226
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 872418223}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d84361ff8e2d95241ac728fd47041d89, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &947372294
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,130 +1,16 @@
 fileFormatVersion: 2
-guid: 0399b170ab76e8c4aaa4e27334eade04
+guid: a1479648acffe8f4c8359e86d5dddfad
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -230191243804450555
-    second: Barra_salud_0
+      213: -9016995811209627143
+    second: capybara sprite_0
   - first:
-      213: -7516254530964552178
-    second: Barra_salud_1
+      213: -1337270048926357810
+    second: capybara sprite_1
   - first:
-      213: 6352576579798310781
-    second: Barra_salud_2
-  - first:
-      213: -8184782546577638283
-    second: Barra_salud_3
-  - first:
-      213: -8196230998934608888
-    second: Barra_salud_4
-  - first:
-      213: -1105504405374194958
-    second: Barra_salud_5
-  - first:
-      213: 5024164699166629010
-    second: Barra_salud_6
-  - first:
-      213: 3581892830789102666
-    second: Barra_salud_7
-  - first:
-      213: 3789115615324437955
-    second: Barra_salud_8
-  - first:
-      213: -2830172832557454798
-    second: Barra_salud_9
-  - first:
-      213: 2690434676416621464
-    second: Barra_salud_10
-  - first:
-      213: 4130419417442962208
-    second: Barra_salud_11
-  - first:
-      213: 2551334035925925298
-    second: Barra_salud_12
-  - first:
-      213: 714877893345468570
-    second: Barra_salud_13
-  - first:
-      213: -7635915854049579123
-    second: Barra_salud_14
-  - first:
-      213: 367042426737282129
-    second: Barra_salud_15
-  - first:
-      213: 2835546843540543907
-    second: Barra_salud_16
-  - first:
-      213: -8703915429118916044
-    second: Barra_salud_17
-  - first:
-      213: 6801240601963683874
-    second: Barra_salud_18
-  - first:
-      213: 1486744889578995676
-    second: Barra_salud_19
-  - first:
-      213: 8886286382490098211
-    second: Barra_salud_20
-  - first:
-      213: 2853419819336547354
-    second: Barra_salud_21
-  - first:
-      213: -435274099224178074
-    second: Barra_salud_22
-  - first:
-      213: -4384802580361277185
-    second: Barra_salud_23
-  - first:
-      213: -8107819303037239428
-    second: Barra_salud_24
-  - first:
-      213: 5811747347167378772
-    second: Barra_salud_25
-  - first:
-      213: 1282570498076299718
-    second: Barra_salud_26
-  - first:
-      213: -8821948137512318384
-    second: Barra_salud_27
-  - first:
-      213: -8679338481177657965
-    second: Barra_salud_28
-  - first:
-      213: 5175588025861891993
-    second: Barra_salud_29
-  - first:
-      213: -7808145215495137393
-    second: Barra_salud_30
-  - first:
-      213: -362035530111636649
-    second: Barra_salud_31
-  - first:
-      213: 1028798601750674267
-    second: Barra_salud_32
-  - first:
-      213: 4168288831487599473
-    second: Barra_salud_33
-  - first:
-      213: 3002142469177666713
-    second: Barra_salud_34
-  - first:
-      213: 1714601354056247566
-    second: Barra_salud_35
-  - first:
-      213: -5254668913594232878
-    second: Barra_salud_36
-  - first:
-      213: 2344832458817159680
-    second: Barra_salud_37
-  - first:
-      213: 4693380406437632728
-    second: Barra_salud_38
-  - first:
-      213: 7172682215371693808
-    second: Barra_salud_39
-  - first:
-      213: -5250917482111495867
-    second: Barra_salud_40
+      213: 3659267955438491197
+    second: capybara sprite_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -259,13 +145,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Barra_complet
+      name: capybara sprite_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 942
-        width: 1836
-        height: 164
+        y: 256
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -274,20 +160,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 50161aa88423eccf0800000000000000
-      internalID: -230191243804450555
+      spriteID: 9f93aa375123dd280800000000000000
+      internalID: -9016995811209627143
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Barra_media_2
+      name: capybara sprite_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 742
-        width: 1836
-        height: 168
+        x: 128
+        y: 256
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -296,20 +182,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e060070b356e0b790800000000000000
-      internalID: -7516254530964552178
+      spriteID: ec6a9f4c9ff017de0800000000000000
+      internalID: -1337270048926357810
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Barra_media
+      name: capybara sprite_2
       rect:
         serializedVersion: 2
         x: 0
-        y: 532
-        width: 1836
-        height: 189
+        y: 128
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -318,74 +204,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7f185fedb2e82850800000000000000
-      internalID: 6352576579798310781
+      spriteID: d3691ed51d458c230800000000000000
+      internalID: 3659267955438491197
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Barra_casi_vacia
+      name: capybara sprite_3
       rect:
         serializedVersion: 2
-        x: 0
-        y: 355
-        width: 1836
-        height: 170
+        x: 128
+        y: 128
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 57c3c6383afc96e80800000000000000
-      internalID: -8184782546577638283
+      spriteID: 862c8f606b7dbd64a833c02d766f0de4
+      internalID: -1116908773
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Barra_vacia
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 172
-        width: 1836
-        height: 165
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 804257bf453214e80800000000000000
-      internalID: -8196230998934608888
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Barra_completa
+      name: capybara sprite_4
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1836
-        height: 159
+        width: 128
+        height: 128
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2faaa0cb99578a0f0800000000000000
-      internalID: -1105504405374194958
+      spriteID: 7da96ba1445327b4eb9ccc3039b490a1
+      internalID: 1025711274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: capybara sprite_5
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d3c422298078544b851ff762b1f77c7
+      internalID: 2046881604
       vertices: []
       indices: 
       edges: []
@@ -394,7 +280,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: a2f00b421ac39ab46aec0a17b75d12ff
+    spriteID: 4aef9887d0c08794990fc5668d3a6555
     internalID: 0
     vertices: []
     indices: 
@@ -404,14 +290,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":6.0},"gridSpriteSize":{"x":1836.0,"y":204.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":3.0},"gridSpriteSize":{"x":128.0,"y":128.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Barra_casi_vacia: -8184782546577638283
-      Barra_complet: -230191243804450555
-      Barra_completa: -1105504405374194958
-      Barra_media: 6352576579798310781
-      Barra_media_2: -7516254530964552178
-      Barra_vacia: -8196230998934608888
+      capybara sprite_0: -9016995811209627143
+      capybara sprite_1: -1337270048926357810
+      capybara sprite_2: 3659267955438491197
+      capybara sprite_3: -1116908773
+      capybara sprite_4: 1025711274
+      capybara sprite_5: 2046881604
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
