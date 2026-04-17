@@ -20,10 +20,6 @@ public class VictoryController : MonoBehaviour
             //StartCoroutine(PutCoins(1, monedas));
             PlayerPrefs.SetInt("CoinsEnviadas", 1);
         }
-        else
-        {
-            Debug.Log("Request no hecha");
-        }
     }
 
     IEnumerator PutCoins(int _id, int _coins)
@@ -44,14 +40,5 @@ public class VictoryController : MonoBehaviour
         web.SetRequestHeader("Content-Type", "application/json");
         web.certificateHandler = new ForceAcceptAllOscar();
         yield return web.SendWebRequest();
-
-        if (web.result == UnityWebRequest.Result.Success)
-        {
-            Debug.Log("Respuesta: " + web.downloadHandler.text);
-        }
-        else
-        {
-            Debug.LogError("Error: " + web.error);
-        }
     }
 }

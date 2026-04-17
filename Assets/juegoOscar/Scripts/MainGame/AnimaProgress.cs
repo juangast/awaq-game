@@ -47,8 +47,6 @@ public class AnimalProgress : MonoBehaviour
 
         GuardarProgreso();
 
-        Debug.Log("Vida actual: " + vidaActual);
-
         if (vidaActual >= vidaMaxima)
         {
             GanarJuego();
@@ -72,8 +70,6 @@ public class AnimalProgress : MonoBehaviour
         {
             vidaActual = PlayerPrefs.GetInt(KEY_VIDA);
         }
-
-        Debug.Log("Vida cargada: " + vidaActual);
     }
 
     public float ObtenerPorcentaje()
@@ -83,8 +79,6 @@ public class AnimalProgress : MonoBehaviour
 
     void GanarJuego()
     {
-        Debug.Log("¡Animal completamente curado!");
-
         SceneManager.LoadScene("VictoriaRescateAnimal");
     }
 }
