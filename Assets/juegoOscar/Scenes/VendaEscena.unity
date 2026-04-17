@@ -456,7 +456,7 @@ GameObject:
   - component: {fileID: 302151590}
   - component: {fileID: 302151589}
   m_Layer: 0
-  m_Name: Jaguar_fondo_0
+  m_Name: Fondo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -511,7 +511,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1128577433192708773, guid: a291adbb4420c8f458a854dae6f15643, type: 3}
+  m_Sprite: {fileID: 361386856522256201, guid: d1d2f666fdcadbd41bca33d9d0873def, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
