@@ -17,4 +17,9 @@ public class menuControllerMainL : MonoBehaviour
     {
         SceneManager.LoadScene("menuAaron");
     }
+
+    public void RescateAnimal()
+    {
+        SceneManager.LoadScene("IniciioRescateAnimal");
+    }
 }
