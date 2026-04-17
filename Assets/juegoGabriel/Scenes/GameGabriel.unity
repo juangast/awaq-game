@@ -13548,7 +13548,7 @@ GameObject:
   - component: {fileID: 1190376164}
   - component: {fileID: 1190376163}
   m_Layer: 5
-  m_Name: HealButton (1)
+  m_Name: TransplantButton
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18483,6 +18483,7 @@ MonoBehaviour:
   waterButton: {fileID: 2092571635}
   nutrientButton: {fileID: 497036799}
   healButton: {fileID: 1444825588}
+  transplantButton: {fileID: 1190376163}
 --- !u!1 &2134563002
 GameObject:
   m_ObjectHideFlags: 0

@@ -41,8 +41,6 @@ public class GameManager : MonoBehaviour{
     /// </param>
     public void Dispatch(Event gameEvent){
 
-        // TODO: Extract event handling logic to individual states. This is just a temporary implementation.
-
         if(currentState == null) return;
 
         currentState.HandleEvent(gameEvent);
@@ -130,6 +128,7 @@ public class GameManager : MonoBehaviour{
         states[StateType.Water]        = new WaterActionState(this);
         states[StateType.Nutrient]     = new NutrientActionState(this);
         states[StateType.Heal]         = new HealActionState(this);
+        states[StateType.Transplant]   = new TransplantActionState(this);
 
 
         currentState = states[StateType.Initial];

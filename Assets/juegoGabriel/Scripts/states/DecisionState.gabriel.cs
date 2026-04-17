@@ -60,22 +60,30 @@ public class DecisionState : GameState {
             gameManager.BackToMenu();
         });
     }
-    
+
     public override void HandleEvent(Event gameEvent){
         
         Debug.Log("Received event");
         Debug.Log(gameEvent);
 
         switch(gameEvent.type){
-            case EventType.CellHovered: OnCellHovered((CellHoveredEvent)gameEvent);
+            case EventType.CellHovered: 
+                OnCellHovered((CellHoveredEvent)gameEvent);
                 break;
-            case EventType.CellClicked: OnCellClicked((CellClickedEvent)gameEvent);
+            case EventType.CellClicked: 
+                OnCellClicked((CellClickedEvent)gameEvent);
                 break;
-            case EventType.WaterClicked: gameManager.Transition(StateType.Water);
+            case EventType.WaterClicked: 
+                gameManager.Transition(StateType.Water);
                 break;
-            case EventType.NutrientClicked: gameManager.Transition(StateType.Nutrient); 
+            case EventType.NutrientClicked: 
+                gameManager.Transition(StateType.Nutrient);
                 break;
-            case EventType.HealClicked: gameManager.Transition(StateType.Heal);
+            case EventType.HealClicked: 
+                gameManager.Transition(StateType.Heal);
+                break;
+            case EventType.TransplantClicked: 
+                gameManager.Transition(StateType.Transplant);
                 break;
             case EventType.RequestedMenu: OnRequestedMenu();
                 break;

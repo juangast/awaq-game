@@ -8,5 +8,6 @@ public enum StateType
     Simulation,
     Water,
     Nutrient,
-    Heal
+    Heal,
+    Transplant
 }
