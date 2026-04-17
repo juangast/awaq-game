@@ -23,6 +23,8 @@ public class GameManager : MonoBehaviour{
     [SerializeField] public ProgressBar progress;
     [SerializeField] public ActionPointCounter pointCounter;
     [SerializeField] public WeatherPanel weatherPanel;
+    [SerializeField] public SFXManager_gabriel sfx;
+    [SerializeField] public InformationPanel_gabriel informationPanel;
     // Game State
 
     public Grid grid { get; private set; }
@@ -79,13 +81,13 @@ public class GameManager : MonoBehaviour{
         actionPoints = 15;
 
         if(round >= totalRounds){
-            // Victory condition
-            SceneManager.LoadScene("MenuGabriel");
+            CheckFinalResult();
+            return false;
         }
 
         transitionPanel.text = $"Ronda {++round}";
 
-        return 
+        return
             Transition(StateType.Transition, () => {
                 Transition(StateType.Simulation, () => {
 
@@ -100,6 +102,50 @@ public class GameManager : MonoBehaviour{
 
     public void BackToMenu(){
         SceneManager.LoadScene("MenuGabriel");
+    }
+
+    /// <summary>
+    /// Checks if the game should end based on plant survival.
+    /// Returns true if game over conditions are met.
+    /// </summary>
+    public bool CheckGameOver(){
+        int totalPlants = grid.CountTotalPlants();
+        int alivePlants = grid.CountAlivePlants();
+        int deadPlants = grid.CountDeadPlants();
+
+        if (totalPlants > 0 && deadPlants >= totalPlants / 2.0f){
+            PlayerPrefs.SetInt("GameResult", 0); // 0 = defeat
+            PlayerPrefs.SetInt("AlivePlants", alivePlants);
+            PlayerPrefs.SetInt("TotalPlants", totalPlants);
+            PlayerPrefs.SetInt("FinalRound", round);
+            PlayerPrefs.Save();
+
+            SceneManager.LoadScene("GameOverGabriel");
+            return true;
+        }
+
+        return false;
+    }
+
+    /// <summary>
+    /// Checks victory/defeat conditions at the end of all rounds.
+    /// </summary>
+    public void CheckFinalResult(){
+        int totalPlants = grid.CountTotalPlants();
+        int alivePlants = grid.CountAlivePlants();
+
+        if (totalPlants > 0 && alivePlants < totalPlants / 2.0f){
+            PlayerPrefs.SetInt("GameResult", 0);
+        } else {
+            PlayerPrefs.SetInt("GameResult", 1);
+        }
+
+        PlayerPrefs.SetInt("AlivePlants", alivePlants);
+        PlayerPrefs.SetInt("TotalPlants", totalPlants);
+        PlayerPrefs.SetInt("FinalRound", round);
+        PlayerPrefs.Save();
+
+        SceneManager.LoadScene("GameOverGabriel");
     }
 
     // Update is called once per frame
@@ -133,8 +179,7 @@ public class GameManager : MonoBehaviour{
 
         currentState = states[StateType.Initial];
         prev = currentState.type;
-
-        NextRound();
+        currentState.OnEnter();
     }
 
 }

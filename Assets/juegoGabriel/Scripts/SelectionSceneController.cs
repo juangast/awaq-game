@@ -4,18 +4,18 @@ using UnityEngine.SceneManagement;
 public class SelectModeSceneController : MonoBehaviour{
 
     public void ChooseFive(){
-        PlayerPrefs.SetInt("RoundLimit", 5);
+        PlayerPrefs.SetInt("RoundLimit", 3);
         GoToGameGabriel();
     }
 
     public void ChooseTen(){
-        PlayerPrefs.SetInt("RoundLimit", 10);
+        PlayerPrefs.SetInt("RoundLimit", 5);
         GoToGameGabriel();
     }
 
 
     public void ChooseFiften(){
-        PlayerPrefs.SetInt("RoundLimit", 15);
+        PlayerPrefs.SetInt("RoundLimit", 10);
         GoToGameGabriel();
     }
 

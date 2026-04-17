@@ -16,6 +16,7 @@ public class WaterActionState : GameState {
         Debug.Log("Entering water state");
         gameManager.gridView.VisualizeWaterLevels();
         gameManager.toolPanel.MarkWater();
+        gameManager.sfx.PlayDropSound();
 
         if(callback != null) callback();
     }
@@ -51,6 +52,7 @@ public class WaterActionState : GameState {
         gameManager.Transition(StateType.Confirmation, () => {
             gameManager.actionPoints -= 2;
             gameManager.grid.Commit();
+            gameManager.sfx.PlayDropSound();
         });
     }
 
@@ -68,6 +70,7 @@ public class WaterActionState : GameState {
             case EventType.NutrientClicked: 
             case EventType.HealClicked:
             case EventType.RequestedMenu:
+            case EventType.TransplantClicked:
                 // Re-dispatch to decision state
                 gameManager.Transition(StateType.Decision, () => { gameManager.Dispatch(gameEvent); });
                 break;
