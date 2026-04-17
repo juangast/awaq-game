@@ -52,7 +52,6 @@ public class NutrientActionState : GameState {
         gameManager.Transition(StateType.Confirmation, () => {
             gameManager.actionPoints -= 2;
             gameManager.grid.Commit();
-            gameManager.sfx.PlayNutrientSound();
         });
     }
 

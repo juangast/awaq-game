@@ -52,7 +52,6 @@ public class WaterActionState : GameState {
         gameManager.Transition(StateType.Confirmation, () => {
             gameManager.actionPoints -= 2;
             gameManager.grid.Commit();
-            gameManager.sfx.PlayDropSound();
         });
     }
 

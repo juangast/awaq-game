@@ -23,14 +23,14 @@ public class VictoryController : MonoBehaviour
 
         if (!PlayerPrefs.HasKey("CoinsEnviadas"))
         {
-            //StartCoroutine(PutCoins(1, monedas));
+            StartCoroutine(PutCoins(1, monedas));
             PlayerPrefs.SetInt("CoinsEnviadas", 1);
         }
     }
 
     IEnumerator PutCoins(int _id, int _coins)
     {
-        string JSONurl = "https://127.0.0.1:2367/coins/add";
+        string JSONurl = "https://10.22.178.249:2367/coins/add";
 
         var data = new CoinRescateAnimal
         {
