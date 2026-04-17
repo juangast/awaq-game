@@ -44,6 +44,8 @@ public class VendaGameController : MonoBehaviour
 
         textoPuntos.text = "Puntos: " + puntos;
 
+        soundManager.PlayBell();
+
         if (AnimalProgress.instance != null)
         {
             AnimalProgress.instance.SumarVida(1);

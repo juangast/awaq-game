@@ -76,6 +76,8 @@ public class SpongeGameController : MonoBehaviour
 
         MostrarResultado(true);
 
+        soundManager.PlayBell();
+
         if (AnimalProgress.instance != null)
         {
             AnimalProgress.instance.SumarVida(1);
