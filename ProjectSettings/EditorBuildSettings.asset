@@ -68,6 +68,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/juegoOscar/Scenes/InstruccionesRescateAnimal.unity
     guid: 388203e3358e62249a716e4393dc9643
+  - enabled: 1
+    path: Assets/juegoOscar/Scenes/IniciioRescateAnimal.unity
+    guid: c7a9792d781d073488f795bb95f9356c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
