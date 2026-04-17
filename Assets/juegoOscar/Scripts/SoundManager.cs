@@ -30,6 +30,6 @@ public class SoundManager : MonoBehaviour
 
     public void PlayClick()
     {
-        AudioSource.PlayClipAtPoint(click,Camera.main.transform.position,1f);
+        AudioSource.PlayClipAtPoint(click,Camera.main.transform.position);
     }
 }

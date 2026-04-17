@@ -107,6 +107,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Wasp
   velocidad: 2
+  spriteAplastada: {fileID: -3314897567729983087, guid: 52893b85266beb74baaaac192ee94c87, type: 3}
+  tiempoDestruccion: 0.3
 --- !u!61 &7992854922990901277
 BoxCollider2D:
   m_ObjectHideFlags: 0
