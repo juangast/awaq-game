@@ -7,6 +7,8 @@ public class PathFollower : MonoBehaviour
     public LineDrawer lineDrawer;
     public PathVisualizer visualizer;
 
+    public AudioSource audioSource;
+
     public float distanciaMaxima = 1f;
 
     private Transform[] puntos;
@@ -54,12 +56,18 @@ public class PathFollower : MonoBehaviour
                 puntoActual++;
 
                 VendaGameController.instance.SumarPunto();
+
+                if (!audioSource.isPlaying)
+                    audioSource.Play();
             }
             return;
         }
 
         // Dibujar
         lineDrawer.UpdateLastPoint(mousePos);
+
+        if (!audioSource.isPlaying)
+            audioSource.Play();
 
         if (distancia < distanciaMaxima)
         {
@@ -73,6 +81,7 @@ public class PathFollower : MonoBehaviour
             if (puntoActual >= puntos.Length)
             {
                 juegoActivo = false;
+                audioSource.Stop();
                 VendaGameController.instance.Ganar();
             }
         }
@@ -81,8 +90,10 @@ public class PathFollower : MonoBehaviour
             if (distancia > distanciaMaxima * 2f)
             {
                 juegoActivo = false;
+                audioSource.Stop();
                 VendaGameController.instance.Perder();
             }
         }
     }
 }
+
