@@ -698,6 +698,7 @@ MonoBehaviour:
   panelResultado: {fileID: 1514201938}
   textoResultado: {fileID: 327682320}
   textoPuntos: {fileID: 1457251789}
+  soundManager: {fileID: 1095643911}
 --- !u!4 &564508354
 Transform:
   m_ObjectHideFlags: 0
@@ -1150,6 +1151,55 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 856637912}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1095643910
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1095643912}
+  - component: {fileID: 1095643911}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1095643911
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1095643910}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a61b7b42f1fd49f43b6c0ea4c7795cbc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  scrub: {fileID: 8300000, guid: 7d04fe1646e28744282393770211f8bd, type: 3}
+  spray: {fileID: 8300000, guid: 90ed2a614a9cb7f4db1d368823c8d062, type: 3}
+  ding: {fileID: 8300000, guid: 5c937a3d5b56d7a4387ccc6159b65128, type: 3}
+  wrong: {fileID: 8300000, guid: 79f334ad697bdef40859eae1662357c8, type: 3}
+  click: {fileID: 8300000, guid: 911bae42563a0410b9835864fb144d0a, type: 3}
+--- !u!4 &1095643912
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1095643910}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 307.79114, y: 193.3741, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1336861910
 GameObject:
@@ -1716,3 +1766,4 @@ SceneRoots:
   - {fileID: 810512125}
   - {fileID: 564508354}
   - {fileID: 856637912}
+  - {fileID: 1095643912}

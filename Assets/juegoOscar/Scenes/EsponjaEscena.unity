@@ -1269,6 +1269,7 @@ MonoBehaviour:
   spray: {fileID: 8300000, guid: 90ed2a614a9cb7f4db1d368823c8d062, type: 3}
   ding: {fileID: 8300000, guid: 5c937a3d5b56d7a4387ccc6159b65128, type: 3}
   wrong: {fileID: 8300000, guid: 79f334ad697bdef40859eae1662357c8, type: 3}
+  click: {fileID: 8300000, guid: 911bae42563a0410b9835864fb144d0a, type: 3}
 --- !u!4 &1571623668
 Transform:
   m_ObjectHideFlags: 0

@@ -111,6 +111,15 @@ public class SpongeGameController : MonoBehaviour
 
     public void RegresarAEscena()
     {
+        StartCoroutine(RegresarCoroutine());
+    }
+
+    IEnumerator RegresarCoroutine()
+    {
+        soundManager.PlayClick();
+
+        yield return new WaitForSecondsRealtime(0.2f);
+
         Time.timeScale = 1f;
         SceneManager.LoadScene("RescateAnimalEscena");
     }

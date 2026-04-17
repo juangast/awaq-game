@@ -6,6 +6,7 @@ public class SoundManager : MonoBehaviour
     public AudioClip spray;
     public AudioClip ding;
     public AudioClip wrong;
+    public AudioClip click;
 
     public void PlayScrub()
     {
@@ -25,5 +26,10 @@ public class SoundManager : MonoBehaviour
     public void PlayError()
     {
         AudioSource.PlayClipAtPoint(wrong,Camera.main.transform.position,0.5f);
+    }
+
+    public void PlayClick()
+    {
+        AudioSource.PlayClipAtPoint(click,Camera.main.transform.position,1f);
     }
 }

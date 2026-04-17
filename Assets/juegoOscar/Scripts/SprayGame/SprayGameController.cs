@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using TMPro;
-using Unity.VisualScripting;
+using System.Collections;
 
 public class SprayGameController : MonoBehaviour
 {
@@ -126,6 +126,15 @@ public class SprayGameController : MonoBehaviour
 
     public void RegresarAEscena()
     {
+        StartCoroutine(RegresarCoroutine());
+    }
+
+    IEnumerator RegresarCoroutine()
+    {
+        soundManager.PlayClick();
+
+        yield return new WaitForSecondsRealtime(0.2f);
+
         Time.timeScale = 1f;
         SceneManager.LoadScene("RescateAnimalEscena");
     }
