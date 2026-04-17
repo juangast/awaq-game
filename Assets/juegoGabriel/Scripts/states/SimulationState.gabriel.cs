@@ -24,7 +24,12 @@ public class SimulationState : GameState {
         gameManager.grid.SimulateTurn();
         gameManager.gridView.RenderGarden();
 
-        if(_callback != null) _callback(); 
+        // Check for game over condition (half or more plants dead)
+        if(gameManager.CheckGameOver()){
+            return; // Game over, scene will be loaded by CheckGameOver
+        }
+
+        if(_callback != null) _callback();
     }
 
     public override void OnEnter(Action callback = null){

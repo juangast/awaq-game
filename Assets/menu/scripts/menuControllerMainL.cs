@@ -13,6 +13,11 @@ public class menuControllerMainL : MonoBehaviour
         SceneManager.LoadScene("EntrarJuan");
     }
 
+    public void Agronomia(){
+        SceneManager.LoadScene("MenuGabriel");
+    }
+
+
     public void CombatePorEducacion()
     {
         SceneManager.LoadScene("menuAaron");

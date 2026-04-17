@@ -176,4 +176,49 @@ public class Grid {
         waterInput = 0;
         nutrientInput = 0;
     }
+
+    /// <summary>
+    /// Counts the total number of plants in the grid.
+    /// </summary>
+    public int CountTotalPlants(){
+        int count = 0;
+        for (int x = 0; x < width; x++){
+            for (int y = 0; y < height; y++){
+                if (cells[x, y].plant != null){
+                    count++;
+                }
+            }
+        }
+        return count;
+    }
+
+    /// <summary>
+    /// Counts the number of alive plants (health > 0) in the grid.
+    /// </summary>
+    public int CountAlivePlants(){
+        int count = 0;
+        for (int x = 0; x < width; x++){
+            for (int y = 0; y < height; y++){
+                if (cells[x, y].plant != null && cells[x, y].plant.health > 0){
+                    count++;
+                }
+            }
+        }
+        return count;
+    }
+
+    /// <summary>
+    /// Counts the number of dead plants (health <= 0) in the grid.
+    /// </summary>
+    public int CountDeadPlants(){
+        int count = 0;
+        for (int x = 0; x < width; x++){
+            for (int y = 0; y < height; y++){
+                if (cells[x, y].plant != null && cells[x, y].plant.health <= 0){
+                    count++;
+                }
+            }
+        }
+        return count;
+    }
 }
