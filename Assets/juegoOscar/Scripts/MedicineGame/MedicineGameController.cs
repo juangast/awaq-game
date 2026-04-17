@@ -8,6 +8,10 @@ using System.Collections;
 
 public class MedicineGameControler : MonoBehaviour
 {
+    [Header("Inicio")]
+    public GameObject panelInicio;
+    public float tiempoInicio = 2f;
+
     [Header("UI")]
     public TextMeshProUGUI textoPuntos;
     public Image[] livesImage;
@@ -37,6 +41,9 @@ public class MedicineGameControler : MonoBehaviour
         vidasActuales = vidas;
 
         ActualizarUI();
+
+        Time.timeScale = 0f;
+        StartCoroutine(InicioCoroutine());
     }
 
     void Update()
@@ -169,5 +176,15 @@ public class MedicineGameControler : MonoBehaviour
 
         Time.timeScale = 1f;
         SceneManager.LoadScene("RescateAnimalEscena");
+    }
+
+    IEnumerator InicioCoroutine()
+    {
+        panelInicio.SetActive(true);
+
+        yield return new WaitForSecondsRealtime(tiempoInicio);
+
+        panelInicio.SetActive(false);
+        Time.timeScale = 1f; // inicia el juego
     }
 }

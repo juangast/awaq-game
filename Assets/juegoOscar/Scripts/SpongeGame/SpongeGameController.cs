@@ -8,6 +8,10 @@ public class SpongeGameController : MonoBehaviour
 {
     public static SpongeGameController instance;
 
+    [Header("Inicio")]
+    public GameObject panelInicio;
+    public float tiempoInicio = 2f; // cuánto dura el panel
+
     [Header("Puntos")]
     private int puntos = 0;
     public TextMeshProUGUI textoPuntos;
@@ -37,6 +41,9 @@ public class SpongeGameController : MonoBehaviour
     void Start()
     {
         particulasRestantes = totalParticulas;
+
+        Time.timeScale = 0f;
+        StartCoroutine(InicioCoroutine());
     }
 
     void Update()
@@ -125,5 +132,15 @@ public class SpongeGameController : MonoBehaviour
 
         Time.timeScale = 1f;
         SceneManager.LoadScene("RescateAnimalEscena");
+    }
+
+    IEnumerator InicioCoroutine()
+    {
+        panelInicio.SetActive(true);
+
+        yield return new WaitForSecondsRealtime(tiempoInicio);
+
+        panelInicio.SetActive(false);
+        Time.timeScale = 1f; // inicia el juego
     }
 }

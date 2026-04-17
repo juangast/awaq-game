@@ -26,7 +26,7 @@ public class SoundManager : MonoBehaviour
 
     public void PlayError()
     {
-        AudioSource.PlayClipAtPoint(wrong,Camera.main.transform.position,0.7f);
+        AudioSource.PlayClipAtPoint(wrong,Camera.main.transform.position);
     }
 
     public void PlayClick()

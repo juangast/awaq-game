@@ -10,9 +10,13 @@ public class VictoryController : MonoBehaviour
 {
     public TextMeshProUGUI textoMonedas;
 
+    public AudioSource audioSource;
+
     void Start()
     {
         MusicManager.instance.StopAudio();
+
+        audioSource.Play();
         
         int monedas =  Mathf.FloorToInt(PlayerPrefs.GetInt("PuntosRescateAnimal",0) / 10);
         textoMonedas.text = $"Ganaste {monedas} monedas";
