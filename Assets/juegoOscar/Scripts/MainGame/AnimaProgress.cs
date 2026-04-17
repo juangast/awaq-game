@@ -51,7 +51,7 @@ public class AnimalProgress : MonoBehaviour
 
         if (vidaActual >= vidaMaxima)
         {
-            Invoke(nameof(GanarJuego), 0.5f);
+            GanarJuego();
         }
     }
 

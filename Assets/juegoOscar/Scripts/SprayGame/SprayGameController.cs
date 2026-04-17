@@ -83,6 +83,13 @@ public class SprayGameController : MonoBehaviour
         Debug.Log("GANASTE");
 
         textoResultado.text = "¡GANASTE!\nPuntos: " + puntos;
+
+        puntos += PlayerPrefs.GetInt("PuntosRescateAnimal",0);
+        PlayerPrefs.SetInt("PuntosRescateAnimal",puntos);
+        PlayerPrefs.SetInt("RociadorFinished",1);
+        PlayerPrefs.Save();
+
+
         panelResultado.SetActive(true);
 
         Time.timeScale = 0f;
@@ -99,7 +106,7 @@ public class SprayGameController : MonoBehaviour
 
         Debug.Log("PERDISTE");
 
-        textoResultado.text = "PERDISTE\nPuntos: " + puntos;
+        textoResultado.text = "PERDISTE" ;
         panelResultado.SetActive(true);
 
         Time.timeScale = 0f;

@@ -11,6 +11,7 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
     private Vector2 originalPosition;
     private Transform originalParent;
     private bool droppedOnSlot = false;
+    private bool isDragable = true;
 
     public enum ItemType
     {
@@ -28,6 +29,23 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
         canvasGroup = GetComponent<CanvasGroup>();
     }
 
+    void Start()
+    {
+        string KEY_DRAGABLE = itemType.ToString() + "Finished";
+
+        int valor = PlayerPrefs.GetInt(KEY_DRAGABLE, 0);
+        Debug.Log(KEY_DRAGABLE + " = " + valor);
+
+        if (valor == 1)
+        {
+            isDragable = false;
+            Debug.Log("Bloqueado: " + itemType);
+
+            canvasGroup.alpha = 0.5f;
+            canvasGroup.blocksRaycasts = false;
+        }
+    }
+
     public void OnPointerDown(PointerEventData eventData)
     {
         Debug.Log("PointerDown");
@@ -35,6 +53,8 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
 
     public void OnBeginDrag(PointerEventData eventData)
     {
+        if(!isDragable) return;
+
         Debug.Log("BeginDrag");
 
         originalPosition = rectTransform.anchoredPosition;
@@ -49,6 +69,8 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
 
     public void OnDrag(PointerEventData eventData)
     {
+        if (!isDragable) return;
+
         RectTransformUtility.ScreenPointToLocalPointInRectangle(
             canvas.transform as RectTransform,
             eventData.position,
@@ -61,6 +83,8 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
 
     public void OnEndDrag(PointerEventData eventData)
     {
+        if (!isDragable) return;
+
         Debug.Log("EndDrag");
 
         canvasGroup.alpha = 1f;
@@ -76,5 +100,10 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
     public void SetDroppedOnSlot()
     {
         droppedOnSlot = true;
+    }
+
+    public bool GetIsDragable()
+    {
+        return isDragable;
     }
 }

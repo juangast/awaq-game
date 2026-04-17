@@ -24,15 +24,19 @@ public class ItemSlot : MonoBehaviour, IDropHandler
 
             if (drag != null)
             {
+                if (!drag.GetIsDragable())
+                {
+                    Debug.Log("Bloqueado");
+                    return;
+                }
+
                 RectTransform dragged = drag.GetComponent<RectTransform>();
 
-                // Colocar en el slot
                 dragged.SetParent(transform);
                 dragged.anchoredPosition = Vector2.zero;
 
                 drag.SetDroppedOnSlot();
 
-                //Buscar qué escena corresponde
                 foreach (ItemScenePair pair in mappings)
                 {
                     if (pair.item == drag.itemType)
