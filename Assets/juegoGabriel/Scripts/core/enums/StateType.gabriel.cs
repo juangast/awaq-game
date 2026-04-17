@@ -3,5 +3,11 @@ public enum StateType
     Information,
     Decision,
     Confirmation,
-    Simulation
+    Transition,
+    Initial,
+    Simulation,
+    Water,
+    Nutrient,
+    Heal,
+    Transplant
 }

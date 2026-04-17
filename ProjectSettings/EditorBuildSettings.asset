@@ -48,6 +48,18 @@ EditorBuildSettings:
     path: Assets/juegoJuan/Scenes/VictoriaSceneJuan.unity
     guid: 17e4925b54c364828864d50c9315403b
   - enabled: 1
+    path: Assets/juegoGabriel/Scenes/AchievementsGabriel.unity
+    guid: f099065413994c5d89271fd54dcf663b
+  - enabled: 1
+    path: Assets/juegoGabriel/Scenes/SelectMode.unity
+    guid: dad791396036df3dc87447307bf3c214
+  - enabled: 1
+    path: Assets/juegoGabriel/Scenes/GameGabriel.unity
+    guid: 614aea3bcaab06788a337051907fef3a
+  - enabled: 1
+    path: Assets/juegoGabriel/Scenes/MenuGabriel.unity
+    guid: 88af2078b31c854da8ffd22b37fcaee2
+  - enabled: 1
     path: Assets/juegoOscar/Scenes/RescateAnimalEscena.unity
     guid: 6601a0e2a4158e340ac42aaf1716511f
   - enabled: 1

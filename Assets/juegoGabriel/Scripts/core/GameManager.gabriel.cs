@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Main controller of the game. It holds the main model (Grid) and manages the current game state.
@@ -16,32 +18,19 @@ public class GameManager : MonoBehaviour{
 
     [SerializeField] public ToolPanel toolPanel;
     [SerializeField] public GridView gridView;
+    [SerializeField] public TransitionPanel transitionPanel;
     [SerializeField] public ConfirmationPanel confirmationPanel;
-
+    [SerializeField] public ProgressBar progress;
+    [SerializeField] public ActionPointCounter pointCounter;
+    [SerializeField] public WeatherPanel weatherPanel;
     // Game State
 
     public Grid grid { get; private set; }
     private Dictionary<StateType, GameState> states;
     private GameState currentState;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start(){
-
-        grid = new Grid(GRID_WIDTH,GRID_HEIGHT);
-
-        states = new Dictionary<StateType, GameState>();
-
-        // TODO : Implement each individual state
-
-        states[StateType.Decision] = new DecisionState(this);
-        states[StateType.Confirmation] = new ConfirmationState(this);
-
-        // states[StateType.Simulation] = new SimulationState(this);
-        // states[StateType.GameOver]   = new GameOverState(this);
-
-        currentState = states[StateType.Decision];
-        currentState.OnEnter();
-    }
+    private StateType prev;
+    public int actionPoints { get; set; }
+    public int round {get; private set;}
 
     /// <summary>
     /// Dispatches a game event to the current state.
@@ -51,8 +40,6 @@ public class GameManager : MonoBehaviour{
     /// Encapsulates information about a user interaction or game occurrence.
     /// </param>
     public void Dispatch(Event gameEvent){
-
-        // TODO: Extract event handling logic to individual states. This is just a temporary implementation.
 
         if(currentState == null) return;
 
@@ -69,22 +56,85 @@ public class GameManager : MonoBehaviour{
     /// <returns>
     /// True if the transition was successful, false otherwise.
     /// </returns>
-    public bool Transition(StateType newState){
+    public bool Transition(StateType newState, Action callback = null){
         
         if(!states.ContainsKey(newState)) return false;
         
-            currentState.OnExit();
-            currentState = states[newState];
-            currentState.OnEnter();
+        prev = currentState.type;
 
-            return true;
+        currentState.OnExit();
+        currentState = states[newState];
+        currentState.OnEnter(callback);
+        return true;
+    }
+    
+    public void BackToPrev(Action callback = null){
+        Transition(prev, callback);
+    }
+
+    public bool NextRound(){
+
+        int totalRounds = PlayerPrefs.GetInt("RoundLimit");
+
+        actionPoints = 15;
+
+        if(round >= totalRounds){
+            // Victory condition
+            SceneManager.LoadScene("MenuGabriel");
         }
+
+        transitionPanel.text = $"Ronda {++round}";
+
+        return 
+            Transition(StateType.Transition, () => {
+                Transition(StateType.Simulation, () => {
+
+                    transitionPanel.text = "¡Tu turno!";
+
+                    Transition(StateType.Transition, () => {
+                        Transition(StateType.Decision);
+                    });
+                });
+            });
+    }
+
+    public void BackToMenu(){
+        SceneManager.LoadScene("MenuGabriel");
+    }
 
     // Update is called once per frame
     void Update(){
+
+        progress.SetRound(round);
 
         if(currentState == null) return;
 
         currentState.Update();
     }
+
+      // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start(){
+
+        round = 0;
+        grid = new Grid(GRID_WIDTH,GRID_HEIGHT);
+
+        states = new Dictionary<StateType, GameState>();
+
+        states[StateType.Decision]     = new DecisionState(this);
+        states[StateType.Confirmation] = new ConfirmationState(this);
+        states[StateType.Transition]   = new TransitionState(this);
+        states[StateType.Initial]      = new InitialState(this);
+        states[StateType.Simulation]   = new SimulationState(this);
+        states[StateType.Water]        = new WaterActionState(this);
+        states[StateType.Nutrient]     = new NutrientActionState(this);
+        states[StateType.Heal]         = new HealActionState(this);
+        states[StateType.Transplant]   = new TransplantActionState(this);
+
+
+        currentState = states[StateType.Initial];
+        prev = currentState.type;
+
+        NextRound();
+    }
+
 }

@@ -24,15 +24,15 @@ public class Plant{
     public Plant(){
 
         // Constrains
-        maxHealth           = 15;
+        maxHealth           = 10;
         maxWaterCapacity    = 15;
         maxNutrientCapacity = 15;
-        waterNeeded         = 8;
-        nutrientsNeeded     = 8;
-        absorptionCapacity  = 5;
+        waterNeeded         = 3;
+        nutrientsNeeded     = 3;
+        absorptionCapacity  = 3;
 
         // setial state
-        health = maxHealth;
+        health =  maxHealth;
         water  = waterNeeded;
         nutrients = nutrientsNeeded;
     }

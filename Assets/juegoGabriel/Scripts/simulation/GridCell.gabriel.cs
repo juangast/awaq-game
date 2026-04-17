@@ -24,19 +24,18 @@ public class GridCell{
         maxNutrientCapacity = 15;
         
         water = UnityEngine.Random.Range(0, 8);
-        nutrients = UnityEngine.Random.Range(0, 3);
+        nutrients = UnityEngine.Random.Range(0, 8);
     }
 
     public void UpdatePlant(){
         
         if(!HasPlant()) return;
         
+        if(plant.health <= 0) return;
+
+
         plant.Absorb(this); 
         plant.Update();
-
-        if(plant.health <= 0) {
-            plant = null;
-        }
     }
 
     // Helpers
