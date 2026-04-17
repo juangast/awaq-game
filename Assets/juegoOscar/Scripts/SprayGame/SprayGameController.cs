@@ -80,8 +80,6 @@ public class SprayGameController : MonoBehaviour
     {
         juegoTerminado = true;
 
-        Debug.Log("GANASTE");
-
         textoResultado.text = "¡GANASTE!\nPuntos: " + puntos;
 
         puntos += PlayerPrefs.GetInt("PuntosRescateAnimal",0);
@@ -89,6 +87,7 @@ public class SprayGameController : MonoBehaviour
         PlayerPrefs.SetInt("RociadorFinished",1);
         PlayerPrefs.Save();
 
+        soundManager.PlayBell();
 
         panelResultado.SetActive(true);
 

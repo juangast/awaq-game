@@ -148,6 +148,8 @@ public class MedicineGameControler : MonoBehaviour
         PlayerPrefs.SetInt("MedicinaFinished",1);
         PlayerPrefs.Save();
 
+        soundManager.PlayBell();
+
         if (AnimalProgress.instance != null)
         {
             AnimalProgress.instance.SumarVida(1);

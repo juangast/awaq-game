@@ -240,7 +240,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpongeGameController
   textoPuntos: {fileID: 953551529}
-  tiempo: 5
+  tiempo: 10
   textoTiempo: {fileID: 1404700626}
   panelResultado: {fileID: 922159563}
   textoResultado: {fileID: 2057737085}
@@ -639,7 +639,7 @@ Transform:
   m_GameObject: {fileID: 523535012}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.3729, y: 2.05, z: 0}
+  m_LocalPosition: {x: 0.06, y: -1.06, z: 0}
   m_LocalScale: {x: 0.9536076, y: 0.9768436, z: 0.71716}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1270,6 +1270,7 @@ MonoBehaviour:
   ding: {fileID: 8300000, guid: 5c937a3d5b56d7a4387ccc6159b65128, type: 3}
   wrong: {fileID: 8300000, guid: 79f334ad697bdef40859eae1662357c8, type: 3}
   click: {fileID: 8300000, guid: 911bae42563a0410b9835864fb144d0a, type: 3}
+  bell: {fileID: 8300000, guid: 4623f4dc61f7e174db5e1c79a6502fc7, type: 3}
 --- !u!4 &1571623668
 Transform:
   m_ObjectHideFlags: 0

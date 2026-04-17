@@ -12,6 +12,8 @@ public class VictoryController : MonoBehaviour
 
     void Start()
     {
+        MusicManager.instance.StopAudio();
+        
         int monedas =  Mathf.FloorToInt(PlayerPrefs.GetInt("PuntosRescateAnimal",0) / 10);
         textoMonedas.text = $"Ganaste {monedas} monedas";
 
