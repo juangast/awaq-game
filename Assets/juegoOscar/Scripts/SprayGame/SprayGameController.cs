@@ -104,8 +104,6 @@ public class SprayGameController : MonoBehaviour
     {
         juegoTerminado = true;
 
-        Debug.Log("PERDISTE");
-
         textoResultado.text = "PERDISTE" ;
         panelResultado.SetActive(true);
 
