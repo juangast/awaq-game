@@ -24,6 +24,7 @@ public class GameManager : MonoBehaviour{
     [SerializeField] public ActionPointCounter pointCounter;
     [SerializeField] public WeatherPanel weatherPanel;
     [SerializeField] public SFXManager_gabriel sfx;
+    [SerializeField] public InformationPanel_gabriel informationPanel;
     // Game State
 
     public Grid grid { get; private set; }
@@ -135,7 +136,9 @@ public class GameManager : MonoBehaviour{
         currentState = states[StateType.Initial];
         prev = currentState.type;
 
-        NextRound();
+        Debug.Log("Dwdwdw");
+
+        currentState.OnEnter();
     }
 
 }
