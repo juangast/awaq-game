@@ -18,10 +18,10 @@ public class TransitionState : GameState {
         yield return new WaitForSeconds(0.2f);
         foreach(char c in panel.text){
             panel.message.text += c;
-            yield return new WaitForSeconds(0.1f);
+            yield return new WaitForSeconds(0.05f);
         }
 
-        yield return new WaitForSeconds(1);
+        yield return new WaitForSeconds(0.5f);
 
         if(_callback != null)  _callback();
     }    
