@@ -16,8 +16,6 @@ public class ItemSlot : MonoBehaviour, IDropHandler
 
     public void OnDrop(PointerEventData eventData)
     {
-        Debug.Log("Drop");
-
         if (eventData.pointerDrag != null)
         {
             DragDrop drag = eventData.pointerDrag.GetComponent<DragDrop>();
@@ -26,7 +24,6 @@ public class ItemSlot : MonoBehaviour, IDropHandler
             {
                 if (!drag.GetIsDragable())
                 {
-                    Debug.Log("Bloqueado");
                     return;
                 }
 
@@ -46,8 +43,6 @@ public class ItemSlot : MonoBehaviour, IDropHandler
                         return;
                     }
                 }
-
-                Debug.Log("No hay escena asignada para este objeto");
             }
         }
     }

@@ -72,8 +72,6 @@ public class SpongeGameController : MonoBehaviour
     {
         juegoTerminado = true;
 
-        Debug.Log("¡Ganaste!");
-
         Time.timeScale = 0f;
 
         MostrarResultado(true);
@@ -87,8 +85,6 @@ public class SpongeGameController : MonoBehaviour
     void Perder()
     {
         juegoTerminado = true;
-
-        Debug.Log("Perdiste");
 
         Time.timeScale = 0f;
 

@@ -34,12 +34,10 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
         string KEY_DRAGABLE = itemType.ToString() + "Finished";
 
         int valor = PlayerPrefs.GetInt(KEY_DRAGABLE, 0);
-        Debug.Log(KEY_DRAGABLE + " = " + valor);
 
         if (valor == 1)
         {
             isDragable = false;
-            Debug.Log("Bloqueado: " + itemType);
 
             canvasGroup.alpha = 0.5f;
             canvasGroup.blocksRaycasts = false;
@@ -48,14 +46,12 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
 
     public void OnPointerDown(PointerEventData eventData)
     {
-        Debug.Log("PointerDown");
+
     }
 
     public void OnBeginDrag(PointerEventData eventData)
     {
         if(!isDragable) return;
-
-        Debug.Log("BeginDrag");
 
         originalPosition = rectTransform.anchoredPosition;
         originalParent = transform.parent;
@@ -84,8 +80,6 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
     public void OnEndDrag(PointerEventData eventData)
     {
         if (!isDragable) return;
-
-        Debug.Log("EndDrag");
 
         canvasGroup.alpha = 1f;
         canvasGroup.blocksRaycasts = true;
