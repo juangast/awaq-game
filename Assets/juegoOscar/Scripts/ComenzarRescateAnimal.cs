@@ -7,4 +7,19 @@ public class ComenzarRescateAnimal : MonoBehaviour
     {
         SceneManager.LoadScene("RescateAnimalEscena");
     }
+
+    public void Regresar()
+    {
+        SceneManager.LoadScene("IniciioRescateAnimal");
+    }
+
+    public void Instrucciones()
+    {
+        SceneManager.LoadScene("InstruccionesRescateAnimal");
+    }
+
+    public void Menu()
+    {
+        SceneManager.LoadScene("MenuTresJuegos");
+    }
 }
