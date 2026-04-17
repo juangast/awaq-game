@@ -9,10 +9,14 @@ public class SimulationState : GameState {
     private Action _callback;
 
     IEnumerator WeatherEffect(){
-      
+        
+        gameManager.sfx.PlayRainSound();
+
         yield return new WaitForSeconds(3);
 
         Simulate();
+
+        gameManager.sfx.StopCurrentSound();
     }    
 
     private void Simulate(){

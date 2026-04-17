@@ -20,6 +20,7 @@ public class TransplantActionState : GameState {
         Debug.Log("Entering transplant state");
         gameManager.gridView.VisualizeGarden();
         gameManager.toolPanel.MarkTransplant();
+        gameManager.sfx.PlayDigSound();
 
         firstX = null;
         firstY = null;
@@ -102,6 +103,7 @@ public class TransplantActionState : GameState {
             }
 
             gameManager.actionPoints = points - 2;
+            gameManager.sfx.PlayDigSound();
         });
 
         firstX = null;

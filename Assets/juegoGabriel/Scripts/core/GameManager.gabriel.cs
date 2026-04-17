@@ -23,6 +23,7 @@ public class GameManager : MonoBehaviour{
     [SerializeField] public ProgressBar progress;
     [SerializeField] public ActionPointCounter pointCounter;
     [SerializeField] public WeatherPanel weatherPanel;
+    [SerializeField] public SFXManager_gabriel sfx;
     // Game State
 
     public Grid grid { get; private set; }
