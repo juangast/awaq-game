@@ -4,14 +4,20 @@ using UnityEngine.Networking;
 using Newtonsoft.Json;
 using System.Collections;
 using System.Text;
+using TMPro;
 
 public class VictoryController : MonoBehaviour
 {
+    public TextMeshProUGUI textoMonedas;
+
     void Start()
     {
+        int monedas =  Mathf.FloorToInt(PlayerPrefs.GetInt("PuntosRescateAnimal",0) / 10);
+        textoMonedas.text = $"Ganaste {monedas} monedas";
+
         if (!PlayerPrefs.HasKey("CoinsEnviadas"))
         {
-            //StartCoroutine(PutCoins(1, 10));
+            //StartCoroutine(PutCoins(1, monedas));
             PlayerPrefs.SetInt("CoinsEnviadas", 1);
         }
         else
