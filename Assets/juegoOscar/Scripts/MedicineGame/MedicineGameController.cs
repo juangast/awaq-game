@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
-using Unity.VisualScripting;
+using System.Collections;
 
 public class MedicineGameControler : MonoBehaviour
 {
@@ -151,6 +151,15 @@ public class MedicineGameControler : MonoBehaviour
 
     public void RegresarAEscena()
     {
+        StartCoroutine(RegresarCoroutine());
+    }
+
+    IEnumerator RegresarCoroutine()
+    {
+        soundManager.PlayClick();
+
+        yield return new WaitForSecondsRealtime(0.2f);
+
         Time.timeScale = 1f;
         SceneManager.LoadScene("RescateAnimalEscena");
     }

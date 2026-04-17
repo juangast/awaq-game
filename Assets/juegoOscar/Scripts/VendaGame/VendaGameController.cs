@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using TMPro;
+using System.Collections;
 
 public class VendaGameController : MonoBehaviour
 {
@@ -10,6 +11,9 @@ public class VendaGameController : MonoBehaviour
     public GameObject panelResultado;
     public TextMeshProUGUI textoResultado;
     public TextMeshProUGUI textoPuntos;
+
+    [Header("Sound")]
+    public SoundManager soundManager;
 
     private int puntos = 0;
 
@@ -47,8 +51,16 @@ public class VendaGameController : MonoBehaviour
         textoPuntos.text = "Puntos: " + puntos;
     }
 
-        public void RegresarAEscena()
+    public void RegresarAEscena()
     {
+        StartCoroutine(RegresarCoroutine());
+    }
+
+    IEnumerator RegresarCoroutine()
+    {
+        soundManager.PlayClick();
+
+        yield return new WaitForSecondsRealtime(0.2f);
         Time.timeScale = 1f;
         SceneManager.LoadScene("RescateAnimalEscena");
     }
