@@ -10,6 +10,10 @@ public class SprayGameController : MonoBehaviour
 
     public int waspsParaGanar = 10;
 
+    [Header("Inicio")]
+    public GameObject panelInicio;
+    public float tiempoInicio = 2f; // cuánto dura el panel
+
     [Header("Tiempo")]
     public float tiempo = 20f;
     public TextMeshProUGUI textoTiempo;
@@ -37,6 +41,9 @@ public class SprayGameController : MonoBehaviour
     void Start()
     {
         ActualizarPuntos();
+
+        Time.timeScale = 0f;
+        StartCoroutine(InicioCoroutine());
     }
 
     void Update()
@@ -141,5 +148,15 @@ public class SprayGameController : MonoBehaviour
 
         Time.timeScale = 1f;
         SceneManager.LoadScene("RescateAnimalEscena");
+    }
+
+    IEnumerator InicioCoroutine()
+    {
+        panelInicio.SetActive(true);
+
+        yield return new WaitForSecondsRealtime(tiempoInicio);
+
+        panelInicio.SetActive(false);
+        Time.timeScale = 1f; // inicia el juego
     }
 }

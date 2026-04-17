@@ -7,6 +7,10 @@ public class VendaGameController : MonoBehaviour
 {
     public static VendaGameController instance;
 
+    [Header("Inicio")]
+    public GameObject panelInicio;
+    public float tiempoInicio = 2f; // cuánto dura el panel
+
     [Header("UI")]
     public GameObject panelResultado;
     public TextMeshProUGUI textoResultado;
@@ -25,6 +29,9 @@ public class VendaGameController : MonoBehaviour
     void Start()
     {
         panelResultado.SetActive(false);
+
+        Time.timeScale = 0f;
+        StartCoroutine(InicioCoroutine());
     }
 
     public void SumarPunto()
@@ -71,5 +78,15 @@ public class VendaGameController : MonoBehaviour
         yield return new WaitForSecondsRealtime(0.2f);
         Time.timeScale = 1f;
         SceneManager.LoadScene("RescateAnimalEscena");
+    }
+
+    IEnumerator InicioCoroutine()
+    {
+        panelInicio.SetActive(true);
+
+        yield return new WaitForSecondsRealtime(tiempoInicio);
+
+        panelInicio.SetActive(false);
+        Time.timeScale = 1f; // inicia el juego
     }
 }
