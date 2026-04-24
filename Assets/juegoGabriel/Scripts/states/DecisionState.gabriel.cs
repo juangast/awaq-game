@@ -61,31 +61,44 @@ public class DecisionState : GameState {
         });
     }
 
+    private void OnRequestedSkipTurn(){
+
+        gameManager.confirmationPanel.Show($"¿Estás seguro de que deseas saltar el turno? Se avanzará a la siguiente ronda.");
+
+        gameManager.Transition(StateType.Confirmation, () => {
+            gameManager.NextRound();
+        });
+    }
+
     public override void HandleEvent(Event gameEvent){
-        
+
         Debug.Log("Received event");
         Debug.Log(gameEvent);
 
         switch(gameEvent.type){
-            case EventType.CellHovered: 
+            case EventType.CellHovered:
                 OnCellHovered((CellHoveredEvent)gameEvent);
                 break;
-            case EventType.CellClicked: 
+            case EventType.CellClicked:
                 OnCellClicked((CellClickedEvent)gameEvent);
                 break;
-            case EventType.WaterClicked: 
+            case EventType.WaterClicked:
                 gameManager.Transition(StateType.Water);
                 break;
-            case EventType.NutrientClicked: 
+            case EventType.NutrientClicked:
                 gameManager.Transition(StateType.Nutrient);
                 break;
-            case EventType.HealClicked: 
+            case EventType.HealClicked:
                 gameManager.Transition(StateType.Heal);
                 break;
-            case EventType.TransplantClicked: 
+            case EventType.TransplantClicked:
                 gameManager.Transition(StateType.Transplant);
                 break;
-            case EventType.RequestedMenu: OnRequestedMenu();
+            case EventType.RequestedMenu:
+                OnRequestedMenu();
+                break;
+            case EventType.RequestedSkipTurn:
+                OnRequestedSkipTurn();
                 break;
             default:
                 break;

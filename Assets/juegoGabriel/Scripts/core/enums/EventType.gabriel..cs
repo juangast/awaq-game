@@ -7,5 +7,6 @@ public enum EventType{
     TransplantClicked,
     Confirmed,
     Cancelled,
-    RequestedMenu
+    RequestedMenu,
+    RequestedSkipTurn
 }
