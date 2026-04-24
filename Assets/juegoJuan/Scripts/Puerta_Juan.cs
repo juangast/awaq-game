@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 using TMPro;
 
 public class Puerta_Juan : MonoBehaviour
@@ -17,7 +16,7 @@ public class Puerta_Juan : MonoBehaviour
 
     void Update()
     {
-        if (jugadorCerca && Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
+        if (jugadorCerca && Input.GetKeyDown(KeyCode.E))
         {
             if (uiController.UseKey())
             {

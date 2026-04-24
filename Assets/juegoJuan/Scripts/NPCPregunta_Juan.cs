@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 using TMPro;
 
 public class NPCPregunta_Juan : MonoBehaviour
@@ -31,20 +30,17 @@ public class NPCPregunta_Juan : MonoBehaviour
 
     void Update()
     {
-        var kb = Keyboard.current;
-        if (kb == null) return;
-
-        if (jugadorCerca && !yaRespondio && npcActual == null && kb.eKey.wasPressedThisFrame)
+        if (jugadorCerca && !yaRespondio && npcActual == null && Input.GetKeyDown(KeyCode.E))
         {
             AbrirPregunta();
         }
 
-        if (esteActivo && (kb.enterKey.wasPressedThisFrame || kb.numpadEnterKey.wasPressedThisFrame))
+        if (esteActivo && Input.GetKeyDown(KeyCode.Return))
         {
             VerificarRespuesta();
         }
 
-        if (esteActivo && kb.escapeKey.wasPressedThisFrame)
+        if (esteActivo && Input.GetKeyDown(KeyCode.Escape))
         {
             CerrarPregunta();
         }

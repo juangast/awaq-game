@@ -34,7 +34,6 @@ public class UIController_Juan : MonoBehaviour
 
         if (lives <= 0)
         {
-            PostTotalCoins("juegoJuan_death");
             SceneManager.LoadScene("EndSceneJuan");
         }
     }
@@ -77,16 +76,6 @@ public class UIController_Juan : MonoBehaviour
     public void AddCoin(int amount = 1)
     {
         coins += amount;
-        UpdateCoinsUI();
-    }
-
-    public void PostTotalCoins(string reason)
-    {
-        if (coins <= 0) return;
-        if (CoinsAPIJuan.Instance == null) return;
-
-        CoinsAPIJuan.Instance.PostCoins(coins, reason);
-        coins = 0;
         UpdateCoinsUI();
     }
 

@@ -458,8 +458,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Escribe 1 o 2\u200B"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
+  m_sharedMaterial: {fileID: -8671829714997428268, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2680,8 +2680,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27a7211b02ba04d9393f65f46278a54f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCPregunta
-  pregunta: "\xBFCu\xE1nto es 2 + 2?"
-  respuestaCorrecta: 4
+  pregunta: "\xBFQu\xE9 es un ecosistema?  \n\n1) Un lugar donde viven seres vivos  
+    \n\n2) Una ciudad grande"
+  respuestaCorrecta: 1
   uiController: {fileID: 1292939725}
   panelPregunta: {fileID: 807464310}
   textoPregunta: {fileID: 335246476}
@@ -4430,8 +4431,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
+  m_sharedMaterial: {fileID: -8671829714997428268, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5274,8 +5275,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27a7211b02ba04d9393f65f46278a54f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCPregunta
-  pregunta: "\xBFCu\xE1nto es 2 + 2?"
-  respuestaCorrecta: 4
+  pregunta: "\xBFQu\xE9 significa biodiversidad?   \n\n1) Variedad de vida en la
+    naturaleza  \n \n2) Solo agua"
+  respuestaCorrecta: 1
   uiController: {fileID: 1292939725}
   panelPregunta: {fileID: 807464310}
   textoPregunta: {fileID: 335246476}
@@ -6566,51 +6568,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 208656031}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &463838250
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 463838252}
-  - component: {fileID: 463838251}
-  m_Layer: 0
-  m_Name: CoinsAPI
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &463838251
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 463838250}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9b6005647fcd2472abadde00062b5bd3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CoinsAPIJuan
-  postulantId: 1
---- !u!4 &463838252
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 463838250}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.88698, y: 6.96009, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &466857841
 GameObject:
@@ -8307,8 +8264,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 193.99}
-  m_SizeDelta: {x: 0, y: -387.97}
+  m_AnchoredPosition: {x: 0, y: 254.84}
+  m_SizeDelta: {x: 0, y: -509.67}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &572672641
 MonoBehaviour:
@@ -460339,8 +460296,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27a7211b02ba04d9393f65f46278a54f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCPregunta
-  pregunta: "\xBFCu\xE1nto es 2 + 2?"
-  respuestaCorrecta: 4
+  pregunta: "\xBFPor qu\xE9 es importante cuidar el agua?  \n\n1) Por que es necesaria
+    para la vida  \n\n2) Por que la usan las ciudades"
+  respuestaCorrecta: 1
   uiController: {fileID: 1292939725}
   panelPregunta: {fileID: 807464310}
   textoPregunta: {fileID: 335246476}
@@ -463762,8 +463720,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
+  m_sharedMaterial: {fileID: -8671829714997428268, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -465987,8 +465945,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27a7211b02ba04d9393f65f46278a54f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCPregunta
-  pregunta: "\xBFCu\xE1nto es 2 + 2?"
-  respuestaCorrecta: 4
+  pregunta: "\xBFQui\xE9n puede ayudar a cuidar el medio ambiente?   \n\n1) Solo
+    cient\xEDficos   \n\n2) Todas las personas"
+  respuestaCorrecta: 2
   uiController: {fileID: 1292939725}
   panelPregunta: {fileID: 807464310}
   textoPregunta: {fileID: 335246476}
@@ -466571,8 +466530,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Escribe 1 o 2
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
+  m_sharedMaterial: {fileID: -8671829714997428268, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -466875,8 +466834,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
+  m_sharedMaterial: {fileID: -8671829714997428268, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -468400,8 +468359,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27a7211b02ba04d9393f65f46278a54f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCPregunta
-  pregunta: "\xBFCu\xE1nto es 2 + 2?"
-  respuestaCorrecta: 4
+  pregunta: "\xBFPor qu\xE9 es importante cuidar la naturaleza?\n\n1) Porque mantiene
+    el equilibrio natural   \n\n2) Porque sirve para turistas"
+  respuestaCorrecta: 1
   uiController: {fileID: 1292939725}
   panelPregunta: {fileID: 807464310}
   textoPregunta: {fileID: 335246476}
@@ -470822,8 +470782,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: New Text
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
+  m_sharedMaterial: {fileID: -8671829714997428268, guid: 567af2b4b4c4e49c881eb4925c275dbe, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -475993,8 +475953,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27a7211b02ba04d9393f65f46278a54f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCPregunta
-  pregunta: "\xBFCu\xE1nto es 2 + 2?"
-  respuestaCorrecta: 4
+  pregunta: "\xBFPor qu\xE9 se usa la tecnolog\xEDa en la conservaci\xF3n?\n\n1)
+    Para monitorear la naturaleza  \n\n2) Para construir ciudades"
+  respuestaCorrecta: 1
   uiController: {fileID: 1292939725}
   panelPregunta: {fileID: 807464310}
   textoPregunta: {fileID: 335246476}
@@ -477623,8 +477584,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 27a7211b02ba04d9393f65f46278a54f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NPCPregunta
-  pregunta: "\xBFCu\xE1nto es 2 + 2?"
-  respuestaCorrecta: 4
+  pregunta: "\xBFPara qu\xE9 sirven las estaciones biol\xF3gicas? \n\n1) Construir
+    ciudades  \n\n2) Investigar la biodiversidad"
+  respuestaCorrecta: 2
   uiController: {fileID: 1292939725}
   panelPregunta: {fileID: 807464310}
   textoPregunta: {fileID: 335246476}
@@ -477904,50 +477866,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!1 &2032447830
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2032447832}
-  - component: {fileID: 2032447831}
-  m_Layer: 0
-  m_Name: QuestionManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &2032447831
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2032447830}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2df1714597a5646e1ab07f5b2e4d3525, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::QuestionManagerJuan
---- !u!4 &2032447832
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2032447830}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.88698, y: 6.96009, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2039063359
 GameObject:
   m_ObjectHideFlags: 0
@@ -479256,7 +479174,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cefebe26347b499eaf15bd6429fec23, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZonaVictoria
-  uiController: {fileID: 1292939725}
 --- !u!61 &2083474259
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -480728,5 +480645,3 @@ SceneRoots:
   - {fileID: 1417486320}
   - {fileID: 2083474260}
   - {fileID: 653204049}
-  - {fileID: 2032447832}
-  - {fileID: 463838252}
