@@ -26,6 +26,8 @@ public class VictoryController : MonoBehaviour
             StartCoroutine(PutCoins(1, monedas));
             PlayerPrefs.SetInt("CoinsEnviadas", 1);
         }
+
+        PlayerPrefs.DeleteAll();
     }
 
     IEnumerator PutCoins(int _id, int _coins)
