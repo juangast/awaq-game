@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using TMPro;
 
 public class NPCInfo_Juan : MonoBehaviour
@@ -13,7 +14,7 @@ public class NPCInfo_Juan : MonoBehaviour
 
     void Update()
     {
-        if (jugadorCerca && Input.GetKeyDown(KeyCode.E))
+        if (jugadorCerca && Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
         {
             if (mostrandoInfo)
                 Cerrar();
