@@ -373,9 +373,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpongeGameController
   panelInicio: {fileID: 1352409908}
   tiempoInicio: 2
-  textoPuntos: {fileID: 0}
+  textoPuntos: {fileID: 764155369}
   tiempo: 10
-  textoTiempo: {fileID: 0}
+  textoTiempo: {fileID: 399405209}
   panelResultado: {fileID: 922159563}
   textoResultado: {fileID: 2057737085}
   soundManager: {fileID: 1571623667}
