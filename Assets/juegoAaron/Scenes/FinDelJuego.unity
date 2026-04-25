@@ -178,8 +178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Resultado
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: bfb1a57a10a964cf28e6a2540ad1cf76, type: 2}
-  m_sharedMaterial: {fileID: -5752048125468466212, guid: bfb1a57a10a964cf28e6a2540ad1cf76, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 84881fb2b4e6348c7a4099b99e22b174, type: 2}
+  m_sharedMaterial: {fileID: 3722488332792778635, guid: 84881fb2b4e6348c7a4099b99e22b174, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -534,7 +534,7 @@ MonoBehaviour:
   colorNormal: {r: 1, g: 1, b: 1, a: 1}
   clipVictoria: {fileID: 8300000, guid: 974aa9fd5a51a485093b70878167de6f, type: 3}
   clipDerrota: {fileID: 8300000, guid: bcd60f7864dd34d848e9cae93650b84f, type: 3}
-  volumenResultado: 1
+  volumenResultado: 0.3
 --- !u!4 &1016899297
 Transform:
   m_ObjectHideFlags: 0
@@ -714,8 +714,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Reiniciar
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: bfb1a57a10a964cf28e6a2540ad1cf76, type: 2}
-  m_sharedMaterial: {fileID: -5752048125468466212, guid: bfb1a57a10a964cf28e6a2540ad1cf76, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
