@@ -81,4 +81,9 @@ public class AnimalProgress : MonoBehaviour
     {
         SceneManager.LoadScene("VictoriaRescateAnimal");
     }
+
+    public void Instrucciones()
+    {
+        SceneManager.LoadScene("InstruccionesRescateAnimal");
+    }
 }
