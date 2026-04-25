@@ -7,7 +7,7 @@ public class MenuSceneControllerLuis : MonoBehaviour
     public void StartGame()
     {
         SFXManagerLuis.Instance.PlayButtonPress();
-        SceneManager.LoadScene("DifficultySceneLuis");
+        SceneManager.LoadScene("TutorialLuis");
         
     }
 
