@@ -7,14 +7,21 @@ using Newtonsoft.Json;
 
 public class SincronizadorBackendAaron : MonoBehaviour
 {
-    public string urlAPI = "https://10.14.255.45:5001/coins/add";
+    public string urlCoins = "https://localhost:5050/coins/add";
+    public string urlLogros = "https://localhost:5050/achievements/add";
 
     [System.Serializable]
-    public class RecompensasPayload
+    public class CoinsPayload
     {
         public int postulant_id;
         public int coins;
         public string reason;
+    }
+
+    [System.Serializable]
+    public class LogrosPayload
+    {
+        public int postulant_id;
         public List<string> logros;
     }
 
@@ -25,30 +32,51 @@ public class SincronizadorBackendAaron : MonoBehaviour
 
     private IEnumerator EnviarRecompensasCoroutine()
     {
-        RecompensasPayload payload = new RecompensasPayload();
-        payload.postulant_id = 1; 
-        payload.coins = AdministradorResultadoAaron.monedasGanadas;
-        payload.reason = "Combate de Educación Recompensa";
-        payload.logros = AdministradorResultadoAaron.logrosDesbloqueados;
+        int idActual = 1;
 
-        string json = JsonConvert.SerializeObject(payload);
-        
-        UnityWebRequest web = new UnityWebRequest(urlAPI, "PUT");
-        byte[] bodyRaw = Encoding.UTF8.GetBytes(json);
-        web.uploadHandler = new UploadHandlerRaw(bodyRaw);
-        web.downloadHandler = new DownloadHandlerBuffer();
-        web.SetRequestHeader("Content-Type", "application/json");
-        web.certificateHandler = new ForceAcceptAllAaron();
-
-        yield return web.SendWebRequest();
-
-        if (web.result != UnityWebRequest.Result.Success)
+        if (AdministradorResultadoAaron.monedasGanadas > 0)
         {
-            Debug.LogError("Error al sincronizar recompensas: " + web.error);
+            CoinsPayload coinsPayload = new CoinsPayload();
+            coinsPayload.postulant_id = idActual;
+            coinsPayload.coins = AdministradorResultadoAaron.monedasGanadas;
+            coinsPayload.reason = "Combate de Educación Recompensa";
+
+            string jsonCoins = JsonConvert.SerializeObject(coinsPayload);
+            UnityWebRequest webCoins = new UnityWebRequest(urlCoins, "PUT");
+            byte[] bodyCoins = Encoding.UTF8.GetBytes(jsonCoins);
+            webCoins.uploadHandler = new UploadHandlerRaw(bodyCoins);
+            webCoins.downloadHandler = new DownloadHandlerBuffer();
+            webCoins.SetRequestHeader("Content-Type", "application/json");
+            webCoins.certificateHandler = new ForceAcceptAllAaron();
+
+            yield return webCoins.SendWebRequest();
+
+            if (webCoins.result != UnityWebRequest.Result.Success)
+                Debug.LogError("Error al sincronizar monedas: " + webCoins.error);
+            else
+                Debug.Log("Monedas sincronizadas: " + webCoins.downloadHandler.text);
         }
-        else
+
+        if (AdministradorResultadoAaron.logrosDesbloqueados != null && AdministradorResultadoAaron.logrosDesbloqueados.Count > 0)
         {
-            Debug.Log("Recompensas sincronizadas con éxito: " + web.downloadHandler.text);
+            LogrosPayload logrosPayload = new LogrosPayload();
+            logrosPayload.postulant_id = idActual;
+            logrosPayload.logros = AdministradorResultadoAaron.logrosDesbloqueados;
+
+            string jsonLogros = JsonConvert.SerializeObject(logrosPayload);
+            UnityWebRequest webLogros = new UnityWebRequest(urlLogros, "POST");
+            byte[] bodyLogros = Encoding.UTF8.GetBytes(jsonLogros);
+            webLogros.uploadHandler = new UploadHandlerRaw(bodyLogros);
+            webLogros.downloadHandler = new DownloadHandlerBuffer();
+            webLogros.SetRequestHeader("Content-Type", "application/json");
+            webLogros.certificateHandler = new ForceAcceptAllAaron();
+
+            yield return webLogros.SendWebRequest();
+
+            if (webLogros.result != UnityWebRequest.Result.Success)
+                Debug.LogError("Error al sincronizar logros: " + webLogros.error);
+            else
+                Debug.Log("Logros sincronizados: " + webLogros.downloadHandler.text);
         }
     }
 }
