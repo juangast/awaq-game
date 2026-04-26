@@ -21,9 +21,14 @@ public class VictoryController : MonoBehaviour
         int monedas =  Mathf.FloorToInt(PlayerPrefs.GetInt("PuntosRescateAnimal",0) / 10);
         textoMonedas.text = $"Ganaste {monedas} monedas";
 
-        PlayerPrefs.DeleteAll();
+        PlayerPrefs.DeleteKey("VendasFinished");
+        PlayerPrefs.DeleteKey("EsponjaFinished");
+        PlayerPrefs.DeleteKey("RociadorFinished");
+        PlayerPrefs.DeleteKey("MedicinaFinished");
 
         StartCoroutine(PutCoins(1, monedas));
+
+        StartCoroutine(UnlockAchievement(4));
     }
 
     IEnumerator PutCoins(int _id, int _coins)
@@ -41,6 +46,17 @@ public class VictoryController : MonoBehaviour
         Debug.Log(json);
 
         UnityWebRequest web = UnityWebRequest.Put(JSONurl, json);
+        web.SetRequestHeader("Content-Type", "application/json");
+        web.certificateHandler = new ForceAcceptAllOscar();
+        yield return web.SendWebRequest();
+        Debug.Log(web.error);
+    }
+
+    IEnumerator UnlockAchievement(int _id)
+    {
+        string JSONurl = $"https://gabrielfuente.com:5002/achievement/{_id}/1";
+
+        UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
         web.SetRequestHeader("Content-Type", "application/json");
         web.certificateHandler = new ForceAcceptAllOscar();
         yield return web.SendWebRequest();

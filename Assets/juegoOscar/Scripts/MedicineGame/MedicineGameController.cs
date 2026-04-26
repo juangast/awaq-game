@@ -4,7 +4,9 @@ using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using UnityEngine.Networking;
 using System.Collections;
+using Newtonsoft.Json;
 
 public class MedicineGameControler : MonoBehaviour
 {
@@ -161,6 +163,8 @@ public class MedicineGameControler : MonoBehaviour
         {
             AnimalProgress.instance.SumarVida(1);
         }
+
+        StartCoroutine(UnlockAchievement(4));
     }
 
     public void RegresarAEscena()
@@ -186,5 +190,16 @@ public class MedicineGameControler : MonoBehaviour
 
         panelInicio.SetActive(false);
         Time.timeScale = 1f; // inicia el juego
+    }
+
+    IEnumerator UnlockAchievement(int _id)
+    {
+        string JSONurl = $"https://gabrielfuente.com:5002/achievement/{_id}/4";
+
+        UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
+        web.SetRequestHeader("Content-Type", "application/json");
+        web.certificateHandler = new ForceAcceptAllOscar();
+        yield return web.SendWebRequest();
+        Debug.Log(web.error);
     }
 }
