@@ -40,6 +40,7 @@ public class AdministradorBatallaAaron : MonoBehaviour
 
     private void Start()
     {
+        AdministradorResultadoAaron.logrosDesbloqueados.Clear();
         if (sfxManager == null) sfxManager = FindAnyObjectByType<SFXManagerAaron>();
         usosRestantesVaraMagica = usosMaximosVaraMagica;
         esTurnoJugador = true;
@@ -113,6 +114,10 @@ public class AdministradorBatallaAaron : MonoBehaviour
     {
         rachaCorrectas++;
         penalizacionActual = 0;
+        
+        if (rachaCorrectas == 3) AgregarLogro("Sabio de la Selva");
+        if (rachaCorrectas == 5) AgregarLogro("Racha Imparable");
+        
         ActualizarUI();
     }
 
@@ -279,6 +284,7 @@ public class AdministradorBatallaAaron : MonoBehaviour
         ActualizarUI();
         if (enemigo.EstaDerrotado())
         {
+            AgregarLogro("Golpe Decisivo");
             batallaTerminada = true;
             esTurnoJugador = false;
             StartCoroutine(SecuenciaVictoriaAaron());
@@ -291,12 +297,17 @@ public class AdministradorBatallaAaron : MonoBehaviour
 
     private IEnumerator SecuenciaVictoriaAaron()
     {
+        AgregarLogro("Primera Victoria");
+        if (jugador.ObtenerPorcentajeVida() < 15) AgregarLogro("Sobreviviente");
+        if (usosRestantesVaraMagica == usosMaximosVaraMagica) AgregarLogro("Naturalista");
+
         MostrarMensajeAaron("¡Ganaste!", colorMensajeBueno);
         ActualizarUI();
         yield return new WaitForSeconds(tiempoAntesAnimacionFinal);
         if (animatorEnemigo != null) animatorEnemigo.SetTrigger("Morir");
         yield return new WaitForSeconds(tiempoMuerteEnemigo);
         AdministradorResultadoAaron.resultadoFinal = "¡Ganaste!";
+        AdministradorResultadoAaron.monedasGanadas = CalcularMonedasAaron();
         SceneManager.LoadScene("FinDelJuego");
     }
 
@@ -323,6 +334,7 @@ public class AdministradorBatallaAaron : MonoBehaviour
         }
         yield return new WaitForSeconds(tiempoDespuesHuidaJugador);
         AdministradorResultadoAaron.resultadoFinal = "¡Perdiste!";
+        AdministradorResultadoAaron.monedasGanadas = 5;
         SceneManager.LoadScene("FinDelJuego");
     }
 
@@ -346,5 +358,24 @@ public class AdministradorBatallaAaron : MonoBehaviour
         }
         if (controlVidaJugador != null) controlVidaJugador.ActualizarImagenVida();
         if (controlVidaEnemigo != null) controlVidaEnemigo.ActualizarImagenVida();
+    }
+
+    private int CalcularMonedasAaron()
+    {
+        float porcentaje = jugador.ObtenerPorcentajeVida();
+        if (porcentaje >= 70) return 100;
+        if (porcentaje >= 50) return 80;
+        if (porcentaje >= 30) return 60;
+        if (porcentaje >= 15) return 40;
+        return 20;
+    }
+
+    private void AgregarLogro(string nombreLogro)
+    {
+        if (!AdministradorResultadoAaron.logrosDesbloqueados.Contains(nombreLogro))
+        {
+            AdministradorResultadoAaron.logrosDesbloqueados.Add(nombreLogro);
+            MostrarMensajeAaron("¡Logro: " + nombreLogro + "!", Color.yellow);
+        }
     }
 }

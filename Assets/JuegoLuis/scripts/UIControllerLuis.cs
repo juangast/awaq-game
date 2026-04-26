@@ -68,6 +68,7 @@ public class UIControllerLuis : MonoBehaviour
         {
             yield return new WaitForSeconds(1);
             time += 1;
+            PlayerPrefs.SetInt("RunTimeSeconds", time);
             ActiveText();
         }
     }

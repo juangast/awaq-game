@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -36,8 +37,16 @@ public class PlayerMovement : MonoBehaviour
 
         if (!isAttacking && !isTakingDamage)
         {
-            float moveX = Input.GetAxisRaw("Horizontal");
-            float moveY = Input.GetAxisRaw("Vertical");
+            var kb = Keyboard.current;
+            float moveX = 0f;
+            float moveY = 0f;
+            if (kb != null)
+            {
+                if (kb.aKey.isPressed || kb.leftArrowKey.isPressed) moveX -= 1f;
+                if (kb.dKey.isPressed || kb.rightArrowKey.isPressed) moveX += 1f;
+                if (kb.sKey.isPressed || kb.downArrowKey.isPressed) moveY -= 1f;
+                if (kb.wKey.isPressed || kb.upArrowKey.isPressed) moveY += 1f;
+            }
 
             moveInput = new Vector2(moveX, moveY).normalized;
 
@@ -61,7 +70,7 @@ public class PlayerMovement : MonoBehaviour
             attackPoint.localPosition = lastDirection;
         }
 
-        if (Input.GetKeyDown(KeyCode.Z) && !isAttacking && !isTakingDamage)
+        if (Keyboard.current != null && Keyboard.current.zKey.wasPressedThisFrame && !isAttacking && !isTakingDamage)
         {
             Attack();
         }

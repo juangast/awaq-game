@@ -104,6 +104,7 @@ public class QuestionBoxBehaviorLuis : MonoBehaviour
         {
             GameControlLuis.Instance.sfxManager.PlayCorrectAnswer();
             GameControlLuis.Instance.AddPoints(50);
+            GameControlLuis.Instance.AddRunCorrectAnswer();
             GameControlLuis.Instance.uiController.ShowGhostPoints(50);
         }
         else

@@ -14,6 +14,9 @@ public class GameControlLuis : MonoBehaviour
        StopAllCoroutines();
        PlayerPrefs.SetInt("Lives", 3);
        PlayerPrefs.SetInt("Points", 0);
+       PlayerPrefs.SetInt("RunCoins", 0);
+       PlayerPrefs.SetInt("RunCorrectAnswers", 0);
+       PlayerPrefs.SetInt("RunTimeSeconds", 0);
        Instance = this;
        Instance.SetReferences();
        DontDestroyOnLoad(this);
@@ -92,6 +95,16 @@ public class GameControlLuis : MonoBehaviour
     public int GetPoints()
     {
         return PlayerPrefs.GetInt("Points");
+    }
+
+    public void AddRunCoin()
+    {
+        PlayerPrefs.SetInt("RunCoins", PlayerPrefs.GetInt("RunCoins") + 1);
+    }
+
+    public void AddRunCorrectAnswer()
+    {
+        PlayerPrefs.SetInt("RunCorrectAnswers", PlayerPrefs.GetInt("RunCorrectAnswers") + 1);
     }
 
 }

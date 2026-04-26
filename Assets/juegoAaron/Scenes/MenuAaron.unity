@@ -178,8 +178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Combate por turnos
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 84881fb2b4e6348c7a4099b99e22b174, type: 2}
+  m_sharedMaterial: {fileID: 3722488332792778635, guid: 84881fb2b4e6348c7a4099b99e22b174, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -739,8 +739,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -3.55, y: -13}
-  m_SizeDelta: {x: 1111.29, y: 571.83}
+  m_AnchoredPosition: {x: -3.55, y: -2.64}
+  m_SizeDelta: {x: 1111.29, y: 592.55}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1001826800
 MonoBehaviour:
@@ -767,8 +767,8 @@ MonoBehaviour:
     perder\xE1s el turno y tu precisi\xF3n bajar\xE1.\n\nLa Vara M\xE1gica Natural
     restaura vida.\n\nDerrota al enemigo antes de que te derrote.\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 84881fb2b4e6348c7a4099b99e22b174, type: 2}
+  m_sharedMaterial: {fileID: 3722488332792778635, guid: 84881fb2b4e6348c7a4099b99e22b174, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -792,8 +792,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 43
-  m_fontSizeBase: 43
+  m_fontSize: 46
+  m_fontSizeBase: 46
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1303,14 +1303,14 @@ MonoBehaviour:
   clipVictoria: {fileID: 0}
   clipDerrota: {fileID: 0}
   clipAparicionMega: {fileID: 0}
-  volumenClick: 1
+  volumenClick: 0.7
   volumenCorrecta: 1
   volumenIncorrecta: 1
   volumenGolpe: 1
   volumenMegaAtaque: 1
-  volumenCuracion: 1
-  volumenVictoria: 1
-  volumenDerrota: 1
+  volumenCuracion: 0.7
+  volumenVictoria: 0.3
+  volumenDerrota: 0.3
   volumenAparicionMega: 1
 --- !u!82 &2072803111
 AudioSource:

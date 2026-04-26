@@ -41,6 +41,8 @@ public class DragDrop : MonoBehaviour, IPointerDownHandler, IBeginDragHandler, I
 
             canvasGroup.alpha = 0.5f;
             canvasGroup.blocksRaycasts = false;
+
+            Destroy(gameObject);
         }
     }
 

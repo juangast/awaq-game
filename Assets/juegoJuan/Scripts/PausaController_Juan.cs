@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class PausaController_Juan : MonoBehaviour
@@ -7,7 +8,7 @@ public class PausaController_Juan : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape) && !enPausa)
+        if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame && !enPausa)
         {
             Pausar();
         }
