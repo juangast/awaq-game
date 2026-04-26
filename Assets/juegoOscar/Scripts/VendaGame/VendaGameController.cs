@@ -1,7 +1,9 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Networking;
 using TMPro;
 using System.Collections;
+using Newtonsoft.Json;
 
 public class VendaGameController : MonoBehaviour
 {
@@ -57,6 +59,8 @@ public class VendaGameController : MonoBehaviour
         {
             AnimalProgress.instance.SumarVida(1);
         }
+
+        StartCoroutine(UnlockAchievement(4));
     }
 
     public void Perder()
@@ -88,5 +92,16 @@ public class VendaGameController : MonoBehaviour
 
         panelInicio.SetActive(false);
         Time.timeScale = 1f; // inicia el juego
+    }
+
+    IEnumerator UnlockAchievement(int _id)
+    {
+        string JSONurl = $"https://gabrielfuente.com:5002/achievement/{_id}/5";
+
+        UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
+        web.SetRequestHeader("Content-Type", "application/json");
+        web.certificateHandler = new ForceAcceptAllOscar();
+        yield return web.SendWebRequest();
+        Debug.Log(web.error);
     }
 }
