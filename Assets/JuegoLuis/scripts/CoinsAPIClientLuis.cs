@@ -21,7 +21,7 @@ public class CoinsAPIClientLuis : MonoBehaviour
 
     IEnumerator PutCoins(int postulantId, int coins)
     {
-        string JSONUrl = "https://10.22.165.215:2367/coins/add";
+        string JSONUrl = "https://gabrielfuente.com:5004/coins/add";
 
         CoinsPayload payload = new CoinsPayload
         {
