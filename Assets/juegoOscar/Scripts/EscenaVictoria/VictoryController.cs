@@ -28,7 +28,7 @@
 
         IEnumerator PutCoins(int _id, int _coins)
         {
-            string JSONurl = "https://31.97.140.141:5004/coins/add";
+            string JSONurl = "https://gabrielfuente.com:5004/coins/add";
 
             var data = new CoinRescateAnimal
             {

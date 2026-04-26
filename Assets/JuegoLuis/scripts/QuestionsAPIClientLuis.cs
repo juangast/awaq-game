@@ -27,7 +27,7 @@ public class QuestionsAPIClientLuis : MonoBehaviour
 
     IEnumerator FetchQuestions()
     {
-        string url = "https://127.0.0.1:2367/questions";
+        string url = "https://gabrielfuente.com:5004/questions";
 
         UnityWebRequest web = UnityWebRequest.Get(url);
         web.downloadHandler = new DownloadHandlerBuffer();
