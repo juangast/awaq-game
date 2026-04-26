@@ -8,7 +8,7 @@ public class CoinsAPIJuan : MonoBehaviour
 {
     public static CoinsAPIJuan Instance { get; private set; }
 
-    private const string ApiUrl = "http://127.0.0.1:5050/coins/add"; 
+    private const string ApiUrl = "https://31.97.140.141:5004/coins/add"; 
     [SerializeField] private int postulantId = 1;
 
     void Awake()
