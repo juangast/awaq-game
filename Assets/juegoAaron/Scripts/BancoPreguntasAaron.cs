@@ -25,4 +25,10 @@ public class BancoPreguntasAaron : MonoBehaviour
         if (indiceActual >= preguntas.Length) indiceActual = 0;
         return preguntas[indiceActual];
     }
+
+    public void CargarPreguntasDesdeAPIAaron(PreguntaAaron[] nuevasPreguntas)
+    {
+        preguntas = nuevasPreguntas;
+        indiceActual = -1; 
+    }
 }
