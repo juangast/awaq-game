@@ -3,6 +3,8 @@ using UnityEngine.UI;
 using TMPro;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using UnityEngine.Networking;
+using Newtonsoft.Json;
 
 public class SpongeGameController : MonoBehaviour
 {
@@ -89,6 +91,8 @@ public class SpongeGameController : MonoBehaviour
         {
             AnimalProgress.instance.SumarVida(1);
         }
+
+        StartCoroutine(UnlockAchievement(4));
     }
 
     void Perder()
@@ -142,5 +146,16 @@ public class SpongeGameController : MonoBehaviour
 
         panelInicio.SetActive(false);
         Time.timeScale = 1f; // inicia el juego
+    }
+
+    IEnumerator UnlockAchievement(int _id)
+    {
+        string JSONurl = $"https://gabrielfuente.com:5002/achievement/{_id}/2";
+
+        UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
+        web.SetRequestHeader("Content-Type", "application/json");
+        web.certificateHandler = new ForceAcceptAllOscar();
+        yield return web.SendWebRequest();
+        Debug.Log(web.error);
     }
 }
