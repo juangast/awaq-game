@@ -20,14 +20,10 @@
             
             int monedas =  Mathf.FloorToInt(PlayerPrefs.GetInt("PuntosRescateAnimal",0) / 10);
             textoMonedas.text = $"Ganaste {monedas} monedas";
-
-            if (!PlayerPrefs.HasKey("CoinsEnviadas"))
-            {
-                StartCoroutine(PutCoins(1, monedas));
-                PlayerPrefs.SetInt("CoinsEnviadas", 1);
-            }
-
+            
             PlayerPrefs.DeleteAll();
+
+            StartCoroutine(PutCoins(1, monedas));
         }
 
         IEnumerator PutCoins(int _id, int _coins)
