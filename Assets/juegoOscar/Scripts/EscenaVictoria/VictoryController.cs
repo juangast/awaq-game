@@ -20,7 +20,7 @@
             
             int monedas =  Mathf.FloorToInt(PlayerPrefs.GetInt("PuntosRescateAnimal",0) / 10);
             textoMonedas.text = $"Ganaste {monedas} monedas";
-            
+
             PlayerPrefs.DeleteAll();
 
             StartCoroutine(PutCoins(1, monedas));
@@ -44,5 +44,6 @@
             web.SetRequestHeader("Content-Type", "application/json");
             web.certificateHandler = new ForceAcceptAllOscar();
             yield return web.SendWebRequest();
+            Debug.Log(web.error);
         }
     }
