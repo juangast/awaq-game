@@ -7352,14 +7352,14 @@ MonoBehaviour:
   clipDerrota: {fileID: 8300000, guid: bcd60f7864dd34d848e9cae93650b84f, type: 3}
   clipAparicionMega: {fileID: 8300000, guid: cba48dadfc78d4e9d81c920e631482e1, type: 3}
   volumenClick: 0.7
-  volumenCorrecta: 0.5
-  volumenIncorrecta: 0.5
+  volumenCorrecta: 0.8
+  volumenIncorrecta: 0.8
   volumenGolpe: 1
-  volumenMegaAtaque: 0.5
-  volumenCuracion: 0.5
-  volumenVictoria: 1
-  volumenDerrota: 1
-  volumenAparicionMega: 0.2
+  volumenMegaAtaque: 0.8
+  volumenCuracion: 0.65
+  volumenVictoria: 0.7
+  volumenDerrota: 0.7
+  volumenAparicionMega: 0.7
 --- !u!82 &1794341678
 AudioSource:
   m_ObjectHideFlags: 0
