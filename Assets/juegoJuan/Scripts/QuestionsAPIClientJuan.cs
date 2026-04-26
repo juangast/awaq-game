@@ -11,7 +11,7 @@ public class QuestionsAPIClientJuan : MonoBehaviour
     public List<QuestionDataJuan> Questions { get; private set; } = new List<QuestionDataJuan>();
     public bool HasQuestions => Questions != null && Questions.Count > 0;
 
-    private const string Url = "https://31.97.140.141:5004/questions";
+    private const string Url = "https://10.14.255.45:5002/questions";
     private const int GameId = 1;
 
     private void Awake()

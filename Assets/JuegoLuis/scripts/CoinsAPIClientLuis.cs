@@ -21,7 +21,7 @@ public class CoinsAPIClientLuis : MonoBehaviour
 
     public void SendCoins(int postulantId, int coins, string reason)
     {
-        string JSONUrl = "https://gabrielfuente.com:5004/coins/add";
+        string JSONUrl = "https://10.14.255.45:5000/coins/add";
         StartCoroutine(PutCoins(postulantId, coins, reason));
     }
 

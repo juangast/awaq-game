@@ -7,7 +7,7 @@ using Newtonsoft.Json;
 public class CargadorPreguntasAPI : MonoBehaviour
 {
     public BancoPreguntasAaron bancoPreguntas;
-    public string urlAPI = "https://localhost:5050/preguntas/4";
+    public string urlAPI = "https://10.14.255.45:5001/preguntas/4";
 
     private IEnumerator Start()
     {
