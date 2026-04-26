@@ -8,6 +8,7 @@ public class CoinBehaviorLuis : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             GameControlLuis.Instance.AddPoints(10);
+            GameControlLuis.Instance.AddRunCoin();
             GameControlLuis.Instance.uiController.ShowGhostPoints(10);
             GameControlLuis.Instance.sfxManager.PlayCoin();
             Destroy(gameObject);

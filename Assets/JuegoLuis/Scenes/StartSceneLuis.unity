@@ -846,6 +846,7 @@ GameObject:
   - component: {fileID: 1471788280}
   - component: {fileID: 1471788279}
   - component: {fileID: 1471788278}
+  - component: {fileID: 1471788281}
   m_Layer: 0
   m_Name: APIClients
   m_TagString: Untagged
@@ -892,6 +893,29 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1471788281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1471788277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb6b9c4f7368d4d0d9b4bd8195216d73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AchievementsAPIClientLuis
+  spriteEntries:
+  - imageKey: luis_primer_escape
+    sprite: {fileID: 2325683354374443130, guid: c7c084086841a4ae38b4e3ee8c236479, type: 3}
+  - imageKey: luis_coleccionista
+    sprite: {fileID: -5364781234275573559, guid: 128b7e622185b4e26ba85d1c7cf5f675, type: 3}
+  - imageKey: luis_sabio
+    sprite: {fileID: -1795250386248084342, guid: c76eb7ed80b83477cb101935fbe02719, type: 3}
+  - imageKey: luis_superviviente
+    sprite: {fileID: 9196853415105601964, guid: 0690124bc2f0549bd883bc0db75caf40, type: 3}
+  - imageKey: luis_veloz
+    sprite: {fileID: -2868599510420476911, guid: 31260b4f2a13c469fa58e250ac711c93, type: 3}
 --- !u!1 &1486927677
 GameObject:
   m_ObjectHideFlags: 0

@@ -16,18 +16,23 @@ public class CoinsAPIClientLuis : MonoBehaviour
 
     public void SendCoins(int postulantId, int coins)
     {
-        StartCoroutine(PutCoins(postulantId, coins));
+        StartCoroutine(PutCoins(postulantId, coins, "Fuga Salvaje"));
     }
 
-    IEnumerator PutCoins(int postulantId, int coins)
+    public void SendCoins(int postulantId, int coins, string reason)
     {
-        string JSONUrl = "https://10.22.165.215:2367/coins/add";
+        StartCoroutine(PutCoins(postulantId, coins, reason));
+    }
+
+    IEnumerator PutCoins(int postulantId, int coins, string reason)
+    {
+        string JSONUrl = "https://127.0.0.1:2367/coins/add";
 
         CoinsPayload payload = new CoinsPayload
         {
             postulant_id = postulantId,
             coins = coins,
-            reason = "Fuga Salvaje"
+            reason = reason
         };
         string jsonBody = JsonConvert.SerializeObject(payload);
         byte[] body = Encoding.UTF8.GetBytes(jsonBody);
