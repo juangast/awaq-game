@@ -53,7 +53,7 @@ public class EndSceneControllerLuis : MonoBehaviour
     public void RestartGame()
     {
         SFXManagerLuis.Instance.PlayButtonPress();
-        SceneManager.LoadScene("DifficultySceneLuis");
+        SceneManager.LoadScene("StartSceneLuis");
     }
 
     public void LeaveGame()
