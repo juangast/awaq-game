@@ -7,7 +7,7 @@ using Newtonsoft.Json;
 
 public class SincronizadorBackendAaron : MonoBehaviour
 {
-    public string urlAPI = "https://localhost:5050/coins/add";
+    public string urlAPI = "https://10.14.255.45:5001/coins/add";
 
     [System.Serializable]
     public class RecompensasPayload
