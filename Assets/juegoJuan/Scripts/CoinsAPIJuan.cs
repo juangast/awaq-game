@@ -34,7 +34,7 @@ public class CoinsAPIJuan : MonoBehaviour
     IEnumerator PostCoinsCoroutine(int amount, string reason)
     {
         
-        string json = $"{{\"postulant_id\":{postulantId},\"coins\":{amount},\"reason\":\"{reason}\"}}";
+        string json = $"{{\"postulant_id\":{postulantId},\"amount\":{amount},\"reason\":\"{reason}\"}}";
         byte[] body = Encoding.UTF8.GetBytes(json);
 
         using UnityWebRequest request = new UnityWebRequest(ApiUrl, "PUT");

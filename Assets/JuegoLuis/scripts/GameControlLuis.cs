@@ -11,28 +11,38 @@ public class GameControlLuis : MonoBehaviour
 
     public void Awake()
     {
-       StopAllCoroutines();
-       PlayerPrefs.SetInt("Lives", 3);
-       PlayerPrefs.SetInt("Points", 0);
-       PlayerPrefs.SetInt("RunCoins", 0);
-       PlayerPrefs.SetInt("RunCorrectAnswers", 0);
-       PlayerPrefs.SetInt("RunTimeSeconds", 0);
-       Instance = this;
-       Instance.SetReferences();
-       DontDestroyOnLoad(this);
-       SceneManager.sceneLoaded += OnSceneLoaded;
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        Instance = this;
+        SetReferences();
+        DontDestroyOnLoad(gameObject);
+        SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
     void OnDestroy()
     {
-        SceneManager.sceneLoaded -= OnSceneLoaded;
+        if (Instance == this) SceneManager.sceneLoaded -= OnSceneLoaded;
     }
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         Time.timeScale = 1f;
+        if (scene.name == "StartSceneLuis") ResetRun();
         uiController = FindAnyObjectByType<UIControllerLuis>();
         if (uiController != null) uiController.StartTimer();
+    }
+
+    public void ResetRun()
+    {
+        StopAllCoroutines();
+        PlayerPrefs.SetInt("Lives", 3);
+        PlayerPrefs.SetInt("Points", 0);
+        PlayerPrefs.SetInt("RunCoins", 0);
+        PlayerPrefs.SetInt("RunCorrectAnswers", 0);
+        PlayerPrefs.SetInt("RunTimeSeconds", 0);
     }
 
     void SetReferences(){
