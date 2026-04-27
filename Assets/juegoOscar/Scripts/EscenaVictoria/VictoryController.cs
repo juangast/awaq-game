@@ -25,6 +25,7 @@ public class VictoryController : MonoBehaviour
         PlayerPrefs.DeleteKey("EsponjaFinished");
         PlayerPrefs.DeleteKey("RociadorFinished");
         PlayerPrefs.DeleteKey("MedicinaFinished");
+        PlayerPrefs.DeleteKey("ANIMAL_VIDA");
 
         StartCoroutine(PutCoins(1, monedas));
 

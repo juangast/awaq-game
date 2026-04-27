@@ -27,7 +27,12 @@ public class AnimalProgress : MonoBehaviour
 
     void Start()
     {
-        PlayerPrefs.DeleteAll();
+        PlayerPrefs.DeleteKey("VendasFinished");
+        PlayerPrefs.DeleteKey("EsponjaFinished");
+        PlayerPrefs.DeleteKey("RociadorFinished");
+        PlayerPrefs.DeleteKey("MedicinaFinished");
+        PlayerPrefs.DeleteKey(KEY_VIDA);
+
         CargarProgreso();
 
         if (instance.vidaActual >= instance.vidaMaxima)
@@ -80,10 +85,5 @@ public class AnimalProgress : MonoBehaviour
     void GanarJuego()
     {
         SceneManager.LoadScene("VictoriaRescateAnimal");
-    }
-
-    public void Instrucciones()
-    {
-        SceneManager.LoadScene("InstruccionesRescateAnimal");
     }
 }
