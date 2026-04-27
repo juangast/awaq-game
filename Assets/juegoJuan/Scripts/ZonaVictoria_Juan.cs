@@ -11,6 +11,7 @@ public class ZonaVictoria_Juan : MonoBehaviour
         {
             if (uiController != null)
             {
+                uiController.SaveRunStatsToPrefs();
                 uiController.PostTotalCoins("juegoJuan_victory");
             }
             SceneManager.LoadScene("VictoriaSceneJuan");
