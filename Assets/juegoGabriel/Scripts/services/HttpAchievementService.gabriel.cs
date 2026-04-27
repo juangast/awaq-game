@@ -10,7 +10,7 @@ public class HttpAchievementService : IAchievementService {
 
     public async Task<Sprite> DownloadImage(string path){
     
-        string imageUrl = $"https://gabrielfuente.com:5002/img/{path}";
+        string imageUrl = $"https://10.14.255.45:5003/img/{path}";
 
         UnityWebRequest request = UnityWebRequestTexture.GetTexture(imageUrl);
 
@@ -35,7 +35,7 @@ public class HttpAchievementService : IAchievementService {
 
     public async Task<List<Achievement>> GetAchievementList(){
         
-        string JSONurl = "https://gabrielfuente.com:5002/achievement/list/2";
+        string JSONurl = "https://10.14.255.45:5003/achievement/list/2";
         UnityWebRequest request = UnityWebRequest.Get(JSONurl);
         request.certificateHandler = new ForceAcceptAll();
         await request.SendWebRequest();
@@ -51,7 +51,7 @@ public class HttpAchievementService : IAchievementService {
     }
     public async Task<List<Achievement>> GetPlayerAchievements(int playerId){
         
-        string JSONurl = $"https://gabrielfuente.com:5002/achievement/{playerId}/2";
+        string JSONurl = $"https://10.14.255.45:5003/achievement/{playerId}/2";
         UnityWebRequest request = UnityWebRequest.Get(JSONurl);
         request.certificateHandler = new ForceAcceptAll();
         await request.SendWebRequest();

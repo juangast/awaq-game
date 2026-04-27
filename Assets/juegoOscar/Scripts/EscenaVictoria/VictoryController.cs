@@ -33,7 +33,7 @@ public class VictoryController : MonoBehaviour
 
     IEnumerator PutCoins(int _id, int _coins)
     {
-        string JSONurl = "https://gabrielfuente.com:5004/coins/add";
+        string JSONurl = "https://10.14.255.45:5004/coins/add";
 
         var data = new CoinRescateAnimal
         {
@@ -54,7 +54,7 @@ public class VictoryController : MonoBehaviour
 
     IEnumerator UnlockAchievement(int _id)
     {
-        string JSONurl = $"https://gabrielfuente.com:5002/achievement/{_id}/1";
+        string JSONurl = $"https://10.14.255.45:5004/achievement/{_id}/1";
 
         UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
         web.SetRequestHeader("Content-Type", "application/json");

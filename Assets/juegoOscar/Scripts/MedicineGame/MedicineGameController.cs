@@ -194,7 +194,7 @@ public class MedicineGameControler : MonoBehaviour
 
     IEnumerator UnlockAchievement(int _id)
     {
-        string JSONurl = $"https://gabrielfuente.com:5002/achievement/{_id}/4";
+        string JSONurl = $"https://10.14.255.45:5004/achievement/{_id}/4";
 
         UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
         web.SetRequestHeader("Content-Type", "application/json");
