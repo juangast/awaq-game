@@ -7,8 +7,8 @@ using Newtonsoft.Json;
 
 public class SincronizadorBackendAaron : MonoBehaviour
 {
-    public string urlCoins = "https://localhost:5050/coins/add";
-    public string urlLogros = "https://localhost:5050/achievements/add";
+    public string urlCoins = "https://10.14.255.45:5001/coins/add";
+    public string urlLogros = "https://10.14.255.45:5001/achievements/add";
 
     [System.Serializable]
     public class CoinsPayload
