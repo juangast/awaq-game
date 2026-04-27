@@ -27,11 +27,7 @@ public class QuestionsAPIClientLuis : MonoBehaviour
 
     IEnumerator FetchQuestions()
     {
-<<<<<<< Updated upstream
-        string url = "https://127.0.0.1:2367/questions";
-=======
         string url = "https://10.14.255.45:5000/questions";
->>>>>>> Stashed changes
 
         UnityWebRequest web = UnityWebRequest.Get(url);
         web.downloadHandler = new DownloadHandlerBuffer();
