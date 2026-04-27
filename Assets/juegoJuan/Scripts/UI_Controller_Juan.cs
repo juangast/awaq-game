@@ -15,6 +15,10 @@ public class UIController_Juan : MonoBehaviour
     private int keys = 0;
     private int coins = 0;
 
+    private int runCoinsCollected = 0;
+    private int runKeysEarned = 0;
+    private int runEnemiesKilled = 0;
+
     void Start()
     {
         UpdateKeysUI();
@@ -34,9 +38,24 @@ public class UIController_Juan : MonoBehaviour
 
         if (lives <= 0)
         {
+            SaveRunStatsToPrefs();
             PostTotalCoins("juegoJuan_death");
             SceneManager.LoadScene("EndSceneJuan");
         }
+    }
+
+    public void AddEnemyKill()
+    {
+        runEnemiesKilled++;
+    }
+
+    public void SaveRunStatsToPrefs()
+    {
+        PlayerPrefs.SetInt("JuanRunCoins", runCoinsCollected);
+        PlayerPrefs.SetInt("JuanRunKeys", runKeysEarned);
+        PlayerPrefs.SetInt("JuanRunEnemiesKilled", runEnemiesKilled);
+        PlayerPrefs.SetInt("JuanRunLives", lives);
+        PlayerPrefs.Save();
     }
 
     public int GetLives()
@@ -47,6 +66,7 @@ public class UIController_Juan : MonoBehaviour
     public void AddKey(int amount = 1)
     {
         keys += amount;
+        runKeysEarned += amount;
         UpdateKeysUI();
     }
 
@@ -77,6 +97,7 @@ public class UIController_Juan : MonoBehaviour
     public void AddCoin(int amount = 1)
     {
         coins += amount;
+        runCoinsCollected += amount;
         UpdateCoinsUI();
     }
 

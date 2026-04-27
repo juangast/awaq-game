@@ -14,6 +14,7 @@ public class VidaEnemigo_Juan : MonoBehaviour
             if (uiController != null)
             {
                 uiController.AddCoin(1);
+                uiController.AddEnemyKill();
             }
             Destroy(gameObject);
         }
