@@ -26,13 +26,13 @@ public class CoinsAPIClientLuis : MonoBehaviour
 
     public void SendCoins(int postulantId, int coins, string reason)
     {
-        string JSONUrl = "https://10.14.255.45:5000/coins/add";
+        string JSONUrl = "https://127.0.0.1:2367/coins/add";
         StartCoroutine(PutCoins(postulantId, coins, reason));
     }
 
     IEnumerator PutCoins(int postulantId, int coins, string reason)
     {
-        string JSONUrl = "https://10.14.255.45:5000/coins/add";
+        string JSONUrl = "https://127.0.0.1:2367/coins/add";
 
         CoinsPayload payload = new CoinsPayload
         {

@@ -30,7 +30,7 @@ public class GameControlLuis : MonoBehaviour
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         Time.timeScale = 1f;
-        if (scene.name == "StartSceneLuis") ResetRun();
+        if (scene.name == "FugaSalvajeLuis") ResetRun();
         uiController = FindAnyObjectByType<UIControllerLuis>();
         if (uiController != null) uiController.StartTimer();
     }

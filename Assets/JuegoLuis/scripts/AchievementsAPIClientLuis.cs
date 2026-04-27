@@ -22,7 +22,7 @@ public class AchievementsAPIClientLuis : MonoBehaviour
     private HashSet<int> unlockedIds = new HashSet<int>();
 
     private const int GameId = 1;
-    private const string BaseUrl = "https://10.14.255.45:5000";
+    private const string BaseUrl = "https://127.0.0.1:2367";
 
     private void Awake()
     {
