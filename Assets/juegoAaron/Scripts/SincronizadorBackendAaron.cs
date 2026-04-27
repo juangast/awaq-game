@@ -32,7 +32,7 @@ public class SincronizadorBackendAaron : MonoBehaviour
 
     private IEnumerator EnviarRecompensasCoroutine()
     {
-        int idActual = 1;
+        int idActual = PlayerPrefs.GetInt("PostulantId", 1);
 
         if (AdministradorResultadoAaron.monedasGanadas > 0)
         {
