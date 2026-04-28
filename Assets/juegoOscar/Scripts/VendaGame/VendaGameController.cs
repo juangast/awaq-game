@@ -96,10 +96,11 @@ public class VendaGameController : MonoBehaviour
 
     IEnumerator UnlockAchievement(int _id)
     {
-        string JSONurl = $"https://10.14.255.45:5004/achievement/{_id}/5";
+        string JSONurl = $"https://aposporic-lelah-microclimatic.ngrok-free.dev/oscar/achievement/{_id}/5";
 
         UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
         web.SetRequestHeader("Content-Type", "application/json");
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllOscar();
         yield return web.SendWebRequest();
         Debug.Log(web.error);

@@ -7,8 +7,8 @@ using UnityEngine.Networking;
 
 public class APIClientLogin : MonoBehaviour
 {
-    private const string LoginUrl = "https://10.14.255.45:5004/login";
-    private const string SkinUrlBase = "https://10.14.255.45:5000/postulant/skin/";
+    private const string LoginUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/oscar/login";
+    private const string SkinUrlBase = "https://aposporic-lelah-microclimatic.ngrok-free.dev/luis/postulant/skin/";
 
     public void Login(string username, string password, Action<int> onResult, Action<string> onError)
     {
@@ -29,6 +29,7 @@ public class APIClientLogin : MonoBehaviour
         web.uploadHandler = new UploadHandlerRaw(body);
         web.downloadHandler = new DownloadHandlerBuffer();
         web.SetRequestHeader("Content-Type", "application/json");
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllLuis();
         yield return web.SendWebRequest();
 
@@ -58,6 +59,7 @@ public class APIClientLogin : MonoBehaviour
     {
         UnityWebRequest web = UnityWebRequest.Get(SkinUrlBase + postulantId);
         web.downloadHandler = new DownloadHandlerBuffer();
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllLuis();
         yield return web.SendWebRequest();
 

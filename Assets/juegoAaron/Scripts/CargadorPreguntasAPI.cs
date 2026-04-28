@@ -7,7 +7,7 @@ using Newtonsoft.Json;
 public class CargadorPreguntasAPI : MonoBehaviour
 {
     public BancoPreguntasAaron bancoPreguntas;
-    public string urlAPI = "https://10.14.255.45:5001/preguntas/4";
+    public string urlAPI = "https://aposporic-lelah-microclimatic.ngrok-free.dev/aaron/preguntas/4";
 
     private IEnumerator Start()
     {
@@ -18,6 +18,7 @@ public class CargadorPreguntasAPI : MonoBehaviour
     private IEnumerator CargarPreguntasDesdeAPIAaron()
     {
         UnityWebRequest web = UnityWebRequest.Get(urlAPI);
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllAaron();
         yield return web.SendWebRequest();
 

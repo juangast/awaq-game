@@ -22,7 +22,7 @@ public class AchievementsAPIClientJuan : MonoBehaviour
     private HashSet<int> unlockedIds = new HashSet<int>();
 
     private const int GameId = 5;
-    private const string BaseUrl = "https://10.14.255.45:5000";
+    private const string BaseUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/luis";
 
     private void Awake()
     {
@@ -76,6 +76,7 @@ public class AchievementsAPIClientJuan : MonoBehaviour
         string url = BaseUrl + "/achievement/list/" + GameId;
         UnityWebRequest web = UnityWebRequest.Get(url);
         web.downloadHandler = new DownloadHandlerBuffer();
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllJuan();
         yield return web.SendWebRequest();
 
@@ -103,6 +104,7 @@ public class AchievementsAPIClientJuan : MonoBehaviour
         string url = BaseUrl + "/achievement/" + postulantId + "/" + GameId;
         UnityWebRequest web = UnityWebRequest.Get(url);
         web.downloadHandler = new DownloadHandlerBuffer();
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllJuan();
         yield return web.SendWebRequest();
 
@@ -154,6 +156,7 @@ public class AchievementsAPIClientJuan : MonoBehaviour
         web.uploadHandler = new UploadHandlerRaw(new byte[0]);
         web.downloadHandler = new DownloadHandlerBuffer();
         web.SetRequestHeader("Content-Type", "application/json");
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllJuan();
         yield return web.SendWebRequest();
 

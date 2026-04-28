@@ -34,7 +34,7 @@ public class VictoryController : MonoBehaviour
 
     IEnumerator PutCoins(int _id, int _coins)
     {
-        string JSONurl = "https://10.14.255.45:5004/coins/add";
+        string JSONurl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/oscar/coins/add";
 
         var data = new CoinRescateAnimal
         {
@@ -48,6 +48,7 @@ public class VictoryController : MonoBehaviour
 
         UnityWebRequest web = UnityWebRequest.Put(JSONurl, json);
         web.SetRequestHeader("Content-Type", "application/json");
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllOscar();
         yield return web.SendWebRequest();
         Debug.Log(web.error);
@@ -55,10 +56,11 @@ public class VictoryController : MonoBehaviour
 
     IEnumerator UnlockAchievement(int _id)
     {
-        string JSONurl = $"https://10.14.255.45:5004/achievement/{_id}/1";
+        string JSONurl = $"https://aposporic-lelah-microclimatic.ngrok-free.dev/oscar/achievement/{_id}/1";
 
         UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
         web.SetRequestHeader("Content-Type", "application/json");
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllOscar();
         yield return web.SendWebRequest();
         Debug.Log(web.error);
