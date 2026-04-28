@@ -58,7 +58,14 @@ public class SFXManagerLuis : MonoBehaviour
         if (sceneName == "StartSceneLuis") clip = menuMusic;
         else if (sceneName == "DifficultySceneLuis") clip = difficultySceneMusic;
         else if (sceneName == "FugaSalvajeLuis") clip = gameMusic;
-        else if (sceneName == "EndSceneLuis") clip = loseSFX;
+
+        if (sceneName == "EndSceneLuis")
+        {
+            persistentSource.Stop();
+            persistentSource.clip = null;
+            if (loseSFX != null) persistentSource.PlayOneShot(loseSFX, 0.5f);
+            return;
+        }
 
         if (clip != null && persistentSource.clip != clip)
         {
