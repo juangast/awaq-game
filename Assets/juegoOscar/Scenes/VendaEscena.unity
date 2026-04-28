@@ -398,14 +398,14 @@ RectTransform:
   m_GameObject: {fileID: 244609188}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.80986, y: 1.80986, z: 1.80986}
+  m_LocalScale: {x: 3.012693, y: 3.012693, z: 3.012693}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 801457202}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 417, y: -0.5}
+  m_AnchoredPosition: {x: 851, y: -0.5}
   m_SizeDelta: {x: 43.4793, y: 41.2145}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &244609190
@@ -712,14 +712,14 @@ RectTransform:
   m_GameObject: {fileID: 327682317}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2.8951, y: 2.8951, z: 2.8951}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1514201939}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 25}
+  m_AnchoredPosition: {x: 0, y: 109.79}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &327682319
@@ -849,14 +849,14 @@ RectTransform:
   m_GameObject: {fileID: 535176508}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2.5203, y: 2.5203, z: 2.5203}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1006812243}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -8, y: -64.6}
+  m_AnchoredPosition: {x: -36.338, y: -112.87}
   m_SizeDelta: {x: 241.4392, y: 58.1832}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &535176510
@@ -1014,8 +1014,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 216.31581}
-  m_SizeDelta: {x: 0, y: -432.6417}
+  m_AnchoredPosition: {x: 0, y: 453.69092}
+  m_SizeDelta: {x: 0, y: -907.3921}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &801457203
 MonoBehaviour:
@@ -1479,14 +1479,14 @@ RectTransform:
   m_GameObject: {fileID: 1201936723}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2.5203, y: 2.5203, z: 2.5203}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1006812243}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 50, y: 3}
+  m_AnchoredPosition: {x: 109.84, y: 57.495}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1201936725
@@ -1667,14 +1667,14 @@ RectTransform:
   m_GameObject: {fileID: 1457251787}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2.0252, y: 2.0252, z: 2.0252}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 801457202}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 118.753296, y: -40.992126}
+  m_AnchoredPosition: {x: 242, y: -88}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1457251789
@@ -2038,14 +2038,14 @@ RectTransform:
   m_GameObject: {fileID: 1972207159}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.2899, y: 1.2899, z: 1.2899}
+  m_LocalScale: {x: 3.7343895, y: 3.7343895, z: 3.7343895}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1514201939}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 4.299988, y: -62.9}
+  m_AnchoredPosition: {x: 12.449, y: -144.69}
   m_SizeDelta: {x: 43.4793, y: 41.2145}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1972207161
