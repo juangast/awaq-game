@@ -74,6 +74,9 @@ public class AchievementToastLuis : MonoBehaviour
         toastRoot.gameObject.SetActive(true);
         toastRoot.anchoredPosition = offscreenPos;
 
+        if (SFXManagerLuis.Instance != null)
+            SFXManagerLuis.Instance.PlayAchievement();
+
         yield return Slide(offscreenPos, onscreenPos, slideDuration);
         yield return new WaitForSecondsRealtime(holdDuration);
         yield return Slide(onscreenPos, offscreenPos, slideDuration);

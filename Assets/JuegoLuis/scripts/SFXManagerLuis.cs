@@ -13,6 +13,7 @@ public class SFXManagerLuis : MonoBehaviour
     public AudioClip buttonPressSFX;
     public AudioClip correctAnswerSFX;
     public AudioClip wrongAnswerSFX;
+    public AudioClip achievementSFX;
 
     public AudioClip menuMusic;
     public AudioClip difficultySceneMusic;
@@ -120,6 +121,12 @@ public class SFXManagerLuis : MonoBehaviour
     {
         if (wrongAnswerSFX != null)
             persistentSource.PlayOneShot(wrongAnswerSFX, 1f);
+    }
+
+    public void PlayAchievement()
+    {
+        if (achievementSFX != null)
+            persistentSource.PlayOneShot(achievementSFX, 1f);
     }
 
 }

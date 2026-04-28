@@ -43,7 +43,7 @@ public class UIControllerLuis : MonoBehaviour
 
     public void ActiveText()
     {
-        timeText.text = "Tiempo: " + time;
+        timeText.text = "" + time;
     }
 
     public void StartTimer()
@@ -77,7 +77,7 @@ public class UIControllerLuis : MonoBehaviour
     {
         if(pointsText != null)
         {
-            pointsText.text = "Puntos: " + PlayerPrefs.GetInt("Points");
+            pointsText.text = "" + PlayerPrefs.GetInt("Points");
         }
     }
 

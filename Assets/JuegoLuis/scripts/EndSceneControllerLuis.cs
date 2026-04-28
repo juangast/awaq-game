@@ -14,7 +14,7 @@ public class EndSceneControllerLuis : MonoBehaviour
         string difficultyName = PlayerPrefs.GetString("DifficultyName", "Facil");
         int total = Mathf.RoundToInt(basePoints * multiplier);
 
-        pointsText.text = "Puntos: " + basePoints + " x " + multiplier + " (" + difficultyName + ") = " + total;
+        pointsText.text = "" + total;
 
         int postulantId = PlayerPrefs.GetInt("PostulantId", 1);
         CoinsAPIClientLuis.Instance.SendCoins(postulantId, total);
@@ -40,7 +40,7 @@ public class EndSceneControllerLuis : MonoBehaviour
         if (runCoins >= 20)
             AchievementsAPIClientLuis.Instance.UnlockByKey(postulantId, "luis_coleccionista");
 
-        if (runCorrect >= 5)
+        if (runCorrect >= 3)
             AchievementsAPIClientLuis.Instance.UnlockByKey(postulantId, "luis_sabio");
 
         if (runTimeSeconds >= 60 && difficultyName == "Dificil")
