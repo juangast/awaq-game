@@ -174,7 +174,7 @@ MonoBehaviour:
   titleText: {fileID: 402994876}
   subtitleText: {fileID: 750895801}
   slideDuration: 0.35
-  holdDuration: 2.5
+  holdDuration: 6
   offscreenOffset: 600
 --- !u!1 &268683286
 GameObject:
@@ -335,8 +335,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40
-  m_fontSizeBase: 40
+  m_fontSize: 50
+  m_fontSizeBase: 50
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -426,7 +426,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 576.01, y: 344.64}
+  m_AnchoredPosition: {x: 580, y: 356.75}
   m_SizeDelta: {x: 668.1, y: 277.68}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &635140467
@@ -705,8 +705,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 36
+  m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1857,8 +1857,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -84.05997, y: 62.010006}
-  m_SizeDelta: {x: 629.45, y: 138.02}
+  m_AnchoredPosition: {x: -10, y: 14.64}
+  m_SizeDelta: {x: 848.24, y: 232.75}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1804194464
 GameObject:
@@ -1900,8 +1900,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.47000122, y: -6.59}
-  m_SizeDelta: {x: 1821.05, y: 980.15}
+  m_AnchoredPosition: {x: 2.56, y: -3.57}
+  m_SizeDelta: {x: 1845.26, y: 998.31}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1804194466
 MonoBehaviour:
