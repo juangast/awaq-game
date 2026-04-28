@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 988d15b21939e40648166be593a2eea2
+guid: 7b691480cce60444fb4c4cab5345cea6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7964797111775476876
-    second: ChatGPT Image 26 abr 2026, 18_52_19_0
+      213: -585589091103881213
+    second: ChatGPT Image Apr 27, 2026 at 06_05_45 PM_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -139,13 +139,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 26 abr 2026, 18_52_19_0
+      name: ChatGPT Image Apr 27, 2026 at 06_05_45 PM_0
       rect:
         serializedVersion: 2
-        x: 86
-        y: 57
-        width: 827
-        height: 835
+        x: 0
+        y: 0
+        width: 1536
+        height: 1024
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 473c094e93b577190800000000000000
-      internalID: -7964797111775476876
+      spriteID: 308c86003d19fd7f0800000000000000
+      internalID: -585589091103881213
       vertices: []
       indices: 
       edges: []
@@ -174,7 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image 26 abr 2026, 18_52_19_0: -7964797111775476876
+      ChatGPT Image Apr 27, 2026 at 06_05_45 PM_0: -585589091103881213
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

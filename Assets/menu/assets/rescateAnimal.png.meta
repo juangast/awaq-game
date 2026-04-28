@@ -1,13 +1,10 @@
 fileFormatVersion: 2
-guid: 3d02a403b3f7840d6aa976409e18cd73
+guid: c023e7254b4054761948b8428091b8e3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1202039058090222308
-    second: ChatGPT Image 26 abr 2026, 18_52_30_0
-  - first:
-      213: -3829318730415749010
-    second: ChatGPT Image 26 abr 2026, 18_52_30_1
+      213: -2275199585523242337
+    second: ChatGPT Image Apr 27, 2026 at 06_06_54 PM_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -142,13 +139,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 26 abr 2026, 18_52_30_0
+      name: ChatGPT Image Apr 27, 2026 at 06_06_54 PM_0
       rect:
         serializedVersion: 2
-        x: 76
-        y: 143
-        width: 902
-        height: 699
+        x: 0
+        y: 0
+        width: 1536
+        height: 1024
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -157,30 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c1d136868df715fe0800000000000000
-      internalID: -1202039058090222308
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ChatGPT Image 26 abr 2026, 18_52_30_1
-      rect:
-        serializedVersion: 2
-        x: 311
-        y: 840
-        width: 42
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e68c1dd37e68bdac0800000000000000
-      internalID: -3829318730415749010
+      spriteID: f9a65cf080edc60e0800000000000000
+      internalID: -2275199585523242337
       vertices: []
       indices: 
       edges: []
@@ -199,8 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image 26 abr 2026, 18_52_30_0: -1202039058090222308
-      ChatGPT Image 26 abr 2026, 18_52_30_1: -3829318730415749010
+      ChatGPT Image Apr 27, 2026 at 06_06_54 PM_0: -2275199585523242337
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
