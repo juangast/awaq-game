@@ -10,10 +10,11 @@ public class HttpAchievementService : IAchievementService {
 
     public async Task<Sprite> DownloadImage(string path){
     
-        string imageUrl = $"https://10.14.255.45:5003/img/{path}";
+        string imageUrl = $"https://aposporic-lelah-microclimatic.ngrok-free.dev/gabriel/img/{path}";
 
         UnityWebRequest request = UnityWebRequestTexture.GetTexture(imageUrl);
 
+        request.SetRequestHeader("ngrok-skip-browser-warning", "true");
         request.certificateHandler = new ForceAcceptAll();
         await request.SendWebRequest();
 
@@ -35,8 +36,9 @@ public class HttpAchievementService : IAchievementService {
 
     public async Task<List<Achievement>> GetAchievementList(){
         
-        string JSONurl = "https://10.14.255.45:5003/achievement/list/2";
+        string JSONurl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/gabriel/achievement/list/2";
         UnityWebRequest request = UnityWebRequest.Get(JSONurl);
+        request.SetRequestHeader("ngrok-skip-browser-warning", "true");
         request.certificateHandler = new ForceAcceptAll();
         await request.SendWebRequest();
 
@@ -52,8 +54,9 @@ public class HttpAchievementService : IAchievementService {
     public async Task<List<Achievement>> GetPlayerAchievements(int playerId){
         
         int postulant_id = PlayerPrefs.GetInt("PostulantId", 1);
-        string JSONurl = $"https://10.14.255.45:5003/achievement/{postulant_id}/2";
+        string JSONurl = $"https://aposporic-lelah-microclimatic.ngrok-free.dev/gabriel/achievement/{postulant_id}/2";
         UnityWebRequest request = UnityWebRequest.Get(JSONurl);
+        request.SetRequestHeader("ngrok-skip-browser-warning", "true");
         request.certificateHandler = new ForceAcceptAll();
         await request.SendWebRequest();
 

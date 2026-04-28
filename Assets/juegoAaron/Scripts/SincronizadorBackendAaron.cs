@@ -7,8 +7,8 @@ using Newtonsoft.Json;
 
 public class SincronizadorBackendAaron : MonoBehaviour
 {
-    public string urlCoins = "https://10.14.255.45:5001/coins/add";
-    public string urlLogros = "https://10.14.255.45:5001/achievements/add";
+    public string urlCoins = "https://aposporic-lelah-microclimatic.ngrok-free.dev/aaron/coins/add";
+    public string urlLogros = "https://aposporic-lelah-microclimatic.ngrok-free.dev/aaron/achievements/add";
 
     [System.Serializable]
     public class CoinsPayload
@@ -47,6 +47,7 @@ public class SincronizadorBackendAaron : MonoBehaviour
             webCoins.uploadHandler = new UploadHandlerRaw(bodyCoins);
             webCoins.downloadHandler = new DownloadHandlerBuffer();
             webCoins.SetRequestHeader("Content-Type", "application/json");
+            webCoins.SetRequestHeader("ngrok-skip-browser-warning", "true");
             webCoins.certificateHandler = new ForceAcceptAllAaron();
 
             yield return webCoins.SendWebRequest();
@@ -69,6 +70,7 @@ public class SincronizadorBackendAaron : MonoBehaviour
             webLogros.uploadHandler = new UploadHandlerRaw(bodyLogros);
             webLogros.downloadHandler = new DownloadHandlerBuffer();
             webLogros.SetRequestHeader("Content-Type", "application/json");
+            webLogros.SetRequestHeader("ngrok-skip-browser-warning", "true");
             webLogros.certificateHandler = new ForceAcceptAllAaron();
 
             yield return webLogros.SendWebRequest();

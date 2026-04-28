@@ -194,10 +194,11 @@ public class MedicineGameControler : MonoBehaviour
 
     IEnumerator UnlockAchievement(int _id)
     {
-        string JSONurl = $"https://10.14.255.45:5004/achievement/{_id}/4";
+        string JSONurl = $"https://aposporic-lelah-microclimatic.ngrok-free.dev/oscar/achievement/{_id}/4";
 
         UnityWebRequest web = UnityWebRequest.PostWwwForm(JSONurl, "");
         web.SetRequestHeader("Content-Type", "application/json");
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllOscar();
         yield return web.SendWebRequest();
         Debug.Log(web.error);

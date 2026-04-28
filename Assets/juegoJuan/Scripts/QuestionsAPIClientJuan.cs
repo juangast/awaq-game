@@ -11,7 +11,7 @@ public class QuestionsAPIClientJuan : MonoBehaviour
     public List<QuestionDataJuan> Questions { get; private set; } = new List<QuestionDataJuan>();
     public bool HasQuestions => Questions != null && Questions.Count > 0;
 
-    private const string Url = "https://10.14.255.45:5002/questions";
+    private const string Url = "https://aposporic-lelah-microclimatic.ngrok-free.dev/juan/questions";
     private const int GameId = 1;
 
     private void Awake()
@@ -36,6 +36,7 @@ public class QuestionsAPIClientJuan : MonoBehaviour
     {
         UnityWebRequest web = UnityWebRequest.Get(Url);
         web.downloadHandler = new DownloadHandlerBuffer();
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllJuan();
         yield return web.SendWebRequest();
 

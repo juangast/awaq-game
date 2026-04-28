@@ -26,13 +26,13 @@ public class CoinsAPIClientLuis : MonoBehaviour
 
     public void SendCoins(int postulantId, int coins, string reason)
     {
-        string JSONUrl = "https://10.14.255.45:5000/coins/add";
+        string JSONUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/luis/coins/add";
         StartCoroutine(PutCoins(postulantId, coins, reason));
     }
 
     IEnumerator PutCoins(int postulantId, int coins, string reason)
     {
-        string JSONUrl = "https://10.14.255.45:5000/coins/add";
+        string JSONUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/luis/coins/add";
 
         CoinsPayload payload = new CoinsPayload
         {
@@ -47,6 +47,7 @@ public class CoinsAPIClientLuis : MonoBehaviour
         web.uploadHandler = new UploadHandlerRaw(body);
         web.downloadHandler = new DownloadHandlerBuffer();
         web.SetRequestHeader("Content-Type", "application/json");
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllLuis();
         yield return web.SendWebRequest();
 

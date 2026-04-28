@@ -8,7 +8,7 @@ public class CoinsAPIJuan : MonoBehaviour
 {
     public static CoinsAPIJuan Instance { get; private set; }
 
-    private const string ApiUrl = "https://10.14.255.45:5002/coins/add"; 
+    private const string ApiUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/juan/coins/add";
     [SerializeField] private int postulantId = 1;
 
     void Awake()
@@ -45,8 +45,9 @@ public class CoinsAPIJuan : MonoBehaviour
 
        
         request.SetRequestHeader("Content-Type", "application/json");
+        request.SetRequestHeader("ngrok-skip-browser-warning", "true");
 
-  
+
         request.certificateHandler = new ForceAcceptAllJuan();
 
         yield return request.SendWebRequest();

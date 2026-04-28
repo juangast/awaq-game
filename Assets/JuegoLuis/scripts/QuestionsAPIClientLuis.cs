@@ -27,10 +27,11 @@ public class QuestionsAPIClientLuis : MonoBehaviour
 
     IEnumerator FetchQuestions()
     {
-        string url = "https://10.14.255.45:5000/questions";
+        string url = "https://aposporic-lelah-microclimatic.ngrok-free.dev/luis/questions";
 
         UnityWebRequest web = UnityWebRequest.Get(url);
         web.downloadHandler = new DownloadHandlerBuffer();
+        web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllLuis();
         yield return web.SendWebRequest();
 
