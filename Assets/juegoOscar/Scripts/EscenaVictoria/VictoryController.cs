@@ -27,9 +27,9 @@ public class VictoryController : MonoBehaviour
         PlayerPrefs.DeleteKey("MedicinaFinished");
         PlayerPrefs.DeleteKey("ANIMAL_VIDA");
 
-        StartCoroutine(PutCoins(1, monedas));
+        StartCoroutine(PutCoins(PlayerPrefs.GetInt("PostulantId",1), monedas));
 
-        StartCoroutine(UnlockAchievement(4));
+        StartCoroutine(UnlockAchievement(PlayerPrefs.GetInt("PostulantId",1)));
     }
 
     IEnumerator PutCoins(int _id, int _coins)
