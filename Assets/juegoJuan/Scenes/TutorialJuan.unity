@@ -203,8 +203,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 50
+  m_fontSizeBase: 50
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -703,8 +703,8 @@ Transform:
   m_GameObject: {fileID: 1172417039}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.2683, y: -0.0086, z: 0}
-  m_LocalScale: {x: 0.95589334, y: 0.64566934, z: 1}
+  m_LocalPosition: {x: -4.2217, y: -0.0086, z: 0}
+  m_LocalScale: {x: 0.90378076, y: 0.64566934, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -745,8 +745,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 521, y: 0.000030517}
-  m_SizeDelta: {x: 504.8647, y: 255.4244}
+  m_AnchoredPosition: {x: 515, y: -33}
+  m_SizeDelta: {x: 393.7938, y: 181.3771}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1191701637
 MonoBehaviour:
