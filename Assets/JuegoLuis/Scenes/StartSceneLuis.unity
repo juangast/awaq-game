@@ -228,6 +228,7 @@ MonoBehaviour:
   buttonPressSFX: {fileID: 8300000, guid: 911bae42563a0410b9835864fb144d0a, type: 3}
   correctAnswerSFX: {fileID: 8300000, guid: 6b5d4b447d542423cbd36e758ea9ff85, type: 3}
   wrongAnswerSFX: {fileID: 8300000, guid: a59fc3297b1954df09cf34ce76a30483, type: 3}
+  achievementSFX: {fileID: 8300000, guid: 97203f8c5f90946ef9fffd7c73a13c20, type: 3}
   menuMusic: {fileID: 8300000, guid: a020c7e88fef549c589d5086d8527ecd, type: 3}
   difficultySceneMusic: {fileID: 8300000, guid: d18d00b06db6943c69ab136b4ee1e8f5, type: 3}
   gameMusic: {fileID: 8300000, guid: 2f0b9578e102d40c285b00964314f386, type: 3}
@@ -1433,7 +1434,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -305.15, y: -183.98}
+  m_AnchoredPosition: {x: -314.47, y: -206.02}
   m_SizeDelta: {x: 197.28, y: 132.01}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2031548707

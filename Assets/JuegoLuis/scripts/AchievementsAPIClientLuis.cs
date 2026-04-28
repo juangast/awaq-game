@@ -22,7 +22,7 @@ public class AchievementsAPIClientLuis : MonoBehaviour
     private HashSet<int> unlockedIds = new HashSet<int>();
 
     private const int GameId = 1;
-    private const string BaseUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/luis";
+    private const string BaseUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/gabriel";
 
     private void Awake()
     {
