@@ -5,6 +5,7 @@ using System.Threading.Tasks;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class AchievementSceneController : MonoBehaviour{
 
@@ -12,6 +13,7 @@ public class AchievementSceneController : MonoBehaviour{
     [SerializeField] private TextMeshProUGUI pageCounter;
     [SerializeField] private CanvasRenderer prevButton;
     [SerializeField] private CanvasRenderer nextButton;
+    [SerializeField] private TextMeshProUGUI noAchievementsLabel;
 
     private int page = 1;
     private int totalPages = 1;
@@ -46,9 +48,16 @@ public class AchievementSceneController : MonoBehaviour{
 
     public void DisplayCurrentPage(){
         
+        noAchievementsLabel.gameObject.SetActive(false);
+
         int perPage = 3;
         int offset = perPage * (page - 1);
         int n = achievements.Count;
+
+        if(n == 0){
+            noAchievementsLabel.gameObject.SetActive(true);
+            noAchievementsLabel.text = "No has desbloqueado ningún logro aún.";
+        }
 
         for(int i = 0; i < perPage; i++){
             AchievementCardPanel card = cards[i];

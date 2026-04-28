@@ -51,7 +51,8 @@ public class HttpAchievementService : IAchievementService {
     }
     public async Task<List<Achievement>> GetPlayerAchievements(int playerId){
         
-        string JSONurl = $"https://10.14.255.45:5003/achievement/{playerId}/2";
+        int postulant_id = PlayerPrefs.GetInt("PostulantId", 1);
+        string JSONurl = $"https://10.14.255.45:5003/achievement/{postulant_id}/2";
         UnityWebRequest request = UnityWebRequest.Get(JSONurl);
         request.certificateHandler = new ForceAcceptAll();
         await request.SendWebRequest();
