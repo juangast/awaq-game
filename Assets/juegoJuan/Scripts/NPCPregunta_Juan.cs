@@ -13,6 +13,10 @@ public class NPCPregunta_Juan : MonoBehaviour
     public Button botonOpcion2;
     public Button botonOpcion3;
     public Button botonOpcion4;
+    public TextMeshProUGUI textoOpcion1;
+    public TextMeshProUGUI textoOpcion2;
+    public TextMeshProUGUI textoOpcion3;
+    public TextMeshProUGUI textoOpcion4;
     public TextMeshProUGUI mensajeTexto;
 
     private bool jugadorCerca = false;
@@ -28,17 +32,6 @@ public class NPCPregunta_Juan : MonoBehaviour
         panelPregunta.SetActive(false);
         if (mensajeTexto != null)
             mensajeTexto.gameObject.SetActive(false);
-
-        if (textoPregunta != null)
-        {
-            textoPregunta.enableAutoSizing = true;
-            textoPregunta.fontSizeMin = 6;
-            textoPregunta.fontSizeMax = 12;
-            textoPregunta.enableWordWrapping = true;
-            textoPregunta.overflowMode = TextOverflowModes.Overflow;
-            textoPregunta.alignment = TextAlignmentOptions.TopLeft;
-            textoPregunta.raycastTarget = false;
-        }
     }
 
     void BindBotones()
@@ -107,7 +100,7 @@ public class NPCPregunta_Juan : MonoBehaviour
         esteActivo = true;
         panelPregunta.SetActive(true);
         BindBotones();
-        textoPregunta.text = ConstruirTextoPregunta(currentQuestion);
+        MostrarPregunta(currentQuestion);
         Time.timeScale = 0f;
     }
 
@@ -123,17 +116,17 @@ public class NPCPregunta_Juan : MonoBehaviour
         }
         else
         {
-            textoPregunta.text = "¡Incorrecto! Intenta de nuevo:\n" + ConstruirTextoPregunta(currentQuestion);
+            textoPregunta.text = "¡Incorrecto! Intenta de nuevo:\n" + currentQuestion.questionText;
         }
     }
 
-    string ConstruirTextoPregunta(QuestionDataJuan q)
+    void MostrarPregunta(QuestionDataJuan q)
     {
-        return q.questionText
-            + "\n\n1) " + q.answers[0]
-            + "\n2) " + q.answers[1]
-            + "\n3) " + q.answers[2]
-            + "\n4) " + q.answers[3];
+        textoPregunta.text = q.questionText;
+        if (textoOpcion1 != null) textoOpcion1.text = q.answers[0];
+        if (textoOpcion2 != null) textoOpcion2.text = q.answers[1];
+        if (textoOpcion3 != null) textoOpcion3.text = q.answers[2];
+        if (textoOpcion4 != null) textoOpcion4.text = q.answers[3];
     }
 
     void CerrarPregunta()

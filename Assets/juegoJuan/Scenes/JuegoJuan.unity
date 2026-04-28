@@ -1547,6 +1547,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -2334,6 +2338,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -2395,8 +2403,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 122.31, y: -331.93}
-  m_SizeDelta: {x: 213.14, y: 218.13}
+  m_AnchoredPosition: {x: 400.00012, y: -90.65}
+  m_SizeDelta: {x: 800, y: 218.13}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &171281883
 MonoBehaviour:
@@ -2462,7 +2470,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3305574171550262866, guid: 2cbda4134a6954b84b294a37a71eb7f2, type: 3}
+  m_Sprite: {fileID: -5494787943645335320, guid: db57fc3c6f7e64b7ba5802e019996ccc, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2955,6 +2963,10 @@ MonoBehaviour:
   botonOpcion2: {fileID: 1681747959}
   botonOpcion3: {fileID: 171281883}
   botonOpcion4: {fileID: 1446376681}
+  textoOpcion1: {fileID: 0}
+  textoOpcion2: {fileID: 0}
+  textoOpcion3: {fileID: 0}
+  textoOpcion4: {fileID: 0}
   mensajeTexto: {fileID: 1501670261}
 --- !u!58 &182865962
 CircleCollider2D:
@@ -3436,11 +3448,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 39500842948121738, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 48.00785
+      value: 41.94
       objectReference: {fileID: 0}
     - target: {fileID: 39500842948121738, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.5460892
+      value: -6.4
       objectReference: {fileID: 0}
     - target: {fileID: 39500842948121738, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3477,6 +3489,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
@@ -4465,6 +4481,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -4666,8 +4686,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 8.0444, y: 56.02}
-  m_SizeDelta: {x: 166.31, y: 75.21}
+  m_AnchoredPosition: {x: -3.15, y: 183.54}
+  m_SizeDelta: {x: 319.84, y: 75.719}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &335246475
 CanvasRenderer:
@@ -4706,8 +4726,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4281479730
+  m_fontColor: {r: 0.19607843, g: 0.1971787, b: 0.1971787, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -4724,15 +4744,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 7
-  m_fontSizeBase: 7
+  m_fontSize: 20
+  m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -5692,6 +5712,10 @@ MonoBehaviour:
   botonOpcion2: {fileID: 1681747959}
   botonOpcion3: {fileID: 171281883}
   botonOpcion4: {fileID: 1446376681}
+  textoOpcion1: {fileID: 0}
+  textoOpcion2: {fileID: 0}
+  textoOpcion3: {fileID: 0}
+  textoOpcion4: {fileID: 0}
   mensajeTexto: {fileID: 1501670261}
 --- !u!58 &384119431
 CircleCollider2D:
@@ -7849,6 +7873,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -7946,8 +7974,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 342.39, y: -265.03027}
-  m_SizeDelta: {x: 214.29, y: 157.62}
+  m_AnchoredPosition: {x: 272.61, y: -256.44}
+  m_SizeDelta: {x: 182.54, y: 140.54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &512879707
 GameObject:
@@ -8487,7 +8515,7 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
+  near clip plane: 0.2
   far clip plane: 1000
   field of view: 34
   orthographic: 1
@@ -8999,6 +9027,7 @@ RectTransform:
   - {fileID: 984900260}
   - {fileID: 1252908584}
   - {fileID: 1642707432}
+  - {fileID: 962256695}
   m_Father: {fileID: 2109641309}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -9019,7 +9048,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_Color: {r: 0.6886792, g: 0.6886792, b: 0.6886792, a: 0.392}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -9683,6 +9712,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
@@ -13106,7 +13139,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &807464311
 RectTransform:
   m_ObjectHideFlags: 0
@@ -13128,8 +13161,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0.5050049, y: 540}
-  m_SizeDelta: {x: 1.01, y: 1080}
+  m_AnchoredPosition: {x: 1.3425903, y: 581}
+  m_SizeDelta: {x: 396.62, y: 1352.36}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &807464312
 MonoBehaviour:
@@ -13151,7 +13184,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1191597652492296845, guid: 25544dbf5ff1d40efb7b7f7b172b4f24, type: 3}
+  m_Sprite: {fileID: 4149076140926757551, guid: ec7624cf8332a4b2ab914c6f4be72e79, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -83604,6 +83637,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -84170,6 +84207,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -84422,8 +84463,8 @@ Transform:
   m_GameObject: {fileID: 961046971}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -19.70316, y: 9.828289, z: 0}
-  m_LocalScale: {x: 6.360156, y: 8.312951, z: 1}
+  m_LocalPosition: {x: -19.7175, y: 9.4369, z: 0}
+  m_LocalScale: {x: 6.8823447, y: 8.900342, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1281550784}
@@ -84452,18 +84493,18 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 962256694}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2065415872}
   - {fileID: 1687240170}
-  m_Father: {fileID: 2109641309}
+  m_Father: {fileID: 572672640}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -111, y: 178.25}
+  m_AnchoredPosition: {x: -111, y: -259.53012}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &962256696
@@ -461396,8 +461437,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -438.52, y: -331.93}
-  m_SizeDelta: {x: 219.78, y: 218.12}
+  m_AnchoredPosition: {x: -403.40976, y: -331.93}
+  m_SizeDelta: {x: 800, y: 218.12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1039570917
 MonoBehaviour:
@@ -461463,7 +461504,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7539573199181421337, guid: b08001cd2ea1f43d79dfaaa8526fcacf, type: 3}
+  m_Sprite: {fileID: -5494787943645335320, guid: db57fc3c6f7e64b7ba5802e019996ccc, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -461662,6 +461703,10 @@ MonoBehaviour:
   botonOpcion2: {fileID: 1681747959}
   botonOpcion3: {fileID: 171281883}
   botonOpcion4: {fileID: 1446376681}
+  textoOpcion1: {fileID: 0}
+  textoOpcion2: {fileID: 0}
+  textoOpcion3: {fileID: 0}
+  textoOpcion4: {fileID: 0}
   mensajeTexto: {fileID: 1501670261}
 --- !u!58 &1048608304
 CircleCollider2D:
@@ -463320,6 +463365,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -463396,6 +463445,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
@@ -464816,7 +464869,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 285, y: -24.45}
+  m_AnchoredPosition: {x: 278, y: -13.94}
   m_SizeDelta: {x: 129.48, y: 85.19}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1252908585
@@ -464874,13 +464927,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 55
+  m_fontSizeBase: 55
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
@@ -465828,6 +465881,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
@@ -466789,8 +466846,8 @@ Transform:
   m_GameObject: {fileID: 1430257835}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -23.3, y: 16.8, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -23.1784, y: 16.7689, z: 0}
+  m_LocalScale: {x: 0.9095, y: 0.95091236, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 519420032}
@@ -466816,7 +466873,7 @@ MonoBehaviour:
   attackBoxSize: {x: 1, y: 1}
   enemyLayer:
     serializedVersion: 2
-    m_Bits: 8
+    m_Bits: 64
   attackDamage: 1
   hitsPerLife: 5
 --- !u!95 &1430257840
@@ -467081,6 +467138,10 @@ MonoBehaviour:
   botonOpcion2: {fileID: 1681747959}
   botonOpcion3: {fileID: 171281883}
   botonOpcion4: {fileID: 1446376681}
+  textoOpcion1: {fileID: 0}
+  textoOpcion2: {fileID: 0}
+  textoOpcion3: {fileID: 0}
+  textoOpcion4: {fileID: 0}
   mensajeTexto: {fileID: 1501670261}
 --- !u!58 &1435215992
 CircleCollider2D:
@@ -467512,8 +467573,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 426.62, y: -331.93}
-  m_SizeDelta: {x: 222.52, y: 218.12}
+  m_AnchoredPosition: {x: 399.9999, y: -331.93}
+  m_SizeDelta: {x: 800, y: 218.12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1446376681
 MonoBehaviour:
@@ -467579,7 +467640,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6166632679473620064, guid: 5e1dd918745164792b68ec746b65caec, type: 3}
+  m_Sprite: {fileID: -5494787943645335320, guid: db57fc3c6f7e64b7ba5802e019996ccc, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -468346,8 +468407,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.00012207031, y: 0.000015258789}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -1.3299866, y: 1.3300018}
+  m_SizeDelta: {x: -119.64, y: -61.14}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1526644447
 MonoBehaviour:
@@ -468369,7 +468430,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 
+  m_text: 1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -468396,13 +468457,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 45
+  m_fontSizeBase: 45
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -468639,6 +468700,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -468698,8 +468763,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -25, y: -101}
-  m_SizeDelta: {x: 207.2, y: 155.21}
+  m_AnchoredPosition: {x: -40.35, y: -110.18}
+  m_SizeDelta: {x: 176.5, y: 138.4}
   m_Pivot: {x: 0.5, y: 1.5457668}
 --- !u!222 &1535651158
 CanvasRenderer:
@@ -468915,8 +468980,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 111.020035, y: -259.47028}
-  m_SizeDelta: {x: 209.03, y: 145.54}
+  m_AnchoredPosition: {x: 75.52, y: -251.48}
+  m_SizeDelta: {x: 178.06, y: 129.77}
   m_Pivot: {x: 0.23751244, y: 0.5}
 --- !u!222 &1538625845
 CanvasRenderer:
@@ -469132,8 +469197,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.000015258789}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -2.5799866, y: 3.4300003}
+  m_SizeDelta: {x: -111.42, y: -61.72}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1547870655
 MonoBehaviour:
@@ -469155,7 +469220,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 
+  m_text: 3
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -469182,13 +469247,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 45
+  m_fontSizeBase: 45
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -469732,6 +469797,10 @@ MonoBehaviour:
   botonOpcion2: {fileID: 1681747959}
   botonOpcion3: {fileID: 171281883}
   botonOpcion4: {fileID: 1446376681}
+  textoOpcion1: {fileID: 1526644447}
+  textoOpcion2: {fileID: 1988921659}
+  textoOpcion3: {fileID: 1547870655}
+  textoOpcion4: {fileID: 1640220807}
   mensajeTexto: {fileID: 1501670261}
 --- !u!58 &1569403060
 CircleCollider2D:
@@ -469837,7 +469906,7 @@ Transform:
   m_GameObject: {fileID: 1569403057}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 19.9, y: 19.3, z: 0}
+  m_LocalPosition: {x: -15.8, y: 25.9, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -471062,6 +471131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (16)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -472115,8 +472188,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.000091552734, y: 0.000015258789}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -1.7099915, y: 4.290001}
+  m_SizeDelta: {x: -126.86, y: -70.29}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1640220807
 MonoBehaviour:
@@ -472138,7 +472211,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 
+  m_text: 4
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -472165,13 +472238,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 45
+  m_fontSizeBase: 45
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -472252,8 +472325,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7, y: -6.4}
-  m_SizeDelta: {x: 56.47, y: 49.09}
+  m_AnchoredPosition: {x: -16, y: -12.29}
+  m_SizeDelta: {x: 175.46, y: 88.49}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1642707433
 CanvasRenderer:
@@ -472310,8 +472383,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 55
+  m_fontSizeBase: 55
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -472349,7 +472422,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: -1.3419018}
+  m_margin: {x: 0, y: 0, z: 0, w: 2.0844593}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -472531,8 +472604,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 151, y: 4.92}
-  m_SizeDelta: {x: 125.43, y: 143.93}
+  m_AnchoredPosition: {x: 127, y: -5.8802}
+  m_SizeDelta: {x: 119.07, y: 165.53}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1654880699
 MonoBehaviour:
@@ -472623,6 +472696,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
@@ -472969,9 +473046,9 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -167.64, y: -331.93}
-  m_SizeDelta: {x: 223.22, y: 218.13}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -403.41006, y: -90.65}
+  m_SizeDelta: {x: 800, y: 218.13}
+  m_Pivot: {x: 0.49999958, y: 0.5}
 --- !u!114 &1681747959
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -473036,7 +473113,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6040379872764424646, guid: 4121a87dd36fe41cc8346e7f13fbc53e, type: 3}
+  m_Sprite: {fileID: -5494787943645335320, guid: db57fc3c6f7e64b7ba5802e019996ccc, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -473516,8 +473593,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 700.0001, y: 326.13013}
-  m_SizeDelta: {x: 85.93, y: 37.08}
+  m_AnchoredPosition: {x: 668, y: 329.03}
+  m_SizeDelta: {x: 162.48, y: 31.27}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1687240171
 MonoBehaviour:
@@ -473566,8 +473643,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -475033,8 +475110,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 858, y: -2.175}
-  m_SizeDelta: {x: 151.22, y: 172.94}
+  m_AnchoredPosition: {x: 819.35, y: -12.29}
+  m_SizeDelta: {x: 281.32, y: 229.04}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1792110993
 MonoBehaviour:
@@ -475670,6 +475747,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -476030,6 +476111,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
@@ -476533,6 +476618,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
@@ -477679,6 +477768,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: zombie (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
       value: 1
@@ -477765,6 +477858,10 @@ MonoBehaviour:
   botonOpcion2: {fileID: 1681747959}
   botonOpcion3: {fileID: 171281883}
   botonOpcion4: {fileID: 1446376681}
+  textoOpcion1: {fileID: 1526644447}
+  textoOpcion2: {fileID: 1988921659}
+  textoOpcion3: {fileID: 1547870655}
+  textoOpcion4: {fileID: 1640220807}
   mensajeTexto: {fileID: 1501670261}
 --- !u!58 &1947780243
 CircleCollider2D:
@@ -478285,8 +478382,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.000015258789, y: 0.000015258789}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -1.3399963, y: 3.9899979}
+  m_SizeDelta: {x: -119.63, y: -61.15}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1988921659
 MonoBehaviour:
@@ -478308,7 +478405,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 
+  m_text: 2
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -478335,13 +478432,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 45
+  m_fontSizeBase: 45
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -478865,6 +478962,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
@@ -479541,6 +479642,10 @@ MonoBehaviour:
   botonOpcion2: {fileID: 1681747959}
   botonOpcion3: {fileID: 171281883}
   botonOpcion4: {fileID: 1446376681}
+  textoOpcion1: {fileID: 1526644447}
+  textoOpcion2: {fileID: 1988921659}
+  textoOpcion3: {fileID: 1547870655}
+  textoOpcion4: {fileID: 1640220807}
   mensajeTexto: {fileID: 1501670261}
 --- !u!58 &2031813505
 CircleCollider2D:
@@ -480462,7 +480567,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 700, y: 237}
+  m_AnchoredPosition: {x: 656, y: 237}
   m_SizeDelta: {x: 162.48, y: 141.18}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2065415873
@@ -482191,8 +482296,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -110.76, y: 50.92}
-  m_SizeDelta: {x: 179.05, y: 66.75}
+  m_AnchoredPosition: {x: -208, y: 44}
+  m_SizeDelta: {x: 233.14, y: 98.57}
   m_Pivot: {x: 0.49999988, y: 0.49999994}
 --- !u!114 &2098636217
 MonoBehaviour:
@@ -482408,7 +482513,6 @@ RectTransform:
   - {fileID: 572672640}
   - {fileID: 1501670263}
   - {fileID: 807464311}
-  - {fileID: 962256695}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -482677,6 +482781,10 @@ PrefabInstance:
     - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: m_Name
       value: zombie
+      objectReference: {fileID: 0}
+    - target: {fileID: 4163698825375419308, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6886260635850624113, guid: a253f05ac2161443d8abaa003114e36c, type: 3}
       propertyPath: life
