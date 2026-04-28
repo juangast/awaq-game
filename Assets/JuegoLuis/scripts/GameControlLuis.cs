@@ -82,7 +82,6 @@ public class GameControlLuis : MonoBehaviour
         {
             foreach (AudioSource a in FindObjectsByType<AudioSource>(FindObjectsSortMode.None))
                 if (a.gameObject != sfxManager.gameObject) a.Stop();
-            sfxManager.PlayLose();
             SceneManager.LoadScene("EndSceneLuis");
         }
     }

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 988d15b21939e40648166be593a2eea2
+guid: 9447d26632ef96541a43bdc35cf9996e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7964797111775476876
-    second: ChatGPT Image 26 abr 2026, 18_52_19_0
+      213: 357395143717226450
+    second: marco_profile_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -139,13 +139,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ChatGPT Image 26 abr 2026, 18_52_19_0
+      name: marco_profile_0
       rect:
         serializedVersion: 2
-        x: 86
-        y: 57
-        width: 827
-        height: 835
+        x: 40
+        y: 48
+        width: 1172
+        height: 1164
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 473c094e93b577190800000000000000
-      internalID: -7964797111775476876
+      spriteID: 2d707b95df8b5f400800000000000000
+      internalID: 357395143717226450
       vertices: []
       indices: 
       edges: []
@@ -174,7 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ChatGPT Image 26 abr 2026, 18_52_19_0: -7964797111775476876
+      marco_profile_0: 357395143717226450
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

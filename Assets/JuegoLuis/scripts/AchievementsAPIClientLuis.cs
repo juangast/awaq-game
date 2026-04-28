@@ -92,6 +92,8 @@ public class AchievementsAPIClientLuis : MonoBehaviour
 
     public IEnumerator FetchUnlocked(int postulantId)
     {
+        unlockedIds.Clear();
+
         string url = BaseUrl + "/achievement/" + postulantId + "/" + GameId;
         UnityWebRequest web = UnityWebRequest.Get(url);
         web.downloadHandler = new DownloadHandlerBuffer();
@@ -107,7 +109,6 @@ public class AchievementsAPIClientLuis : MonoBehaviour
         try
         {
             List<AchievementLuis> list = JsonConvert.DeserializeObject<List<AchievementLuis>>(web.downloadHandler.text);
-            unlockedIds.Clear();
             if (list != null)
                 foreach (var a in list) unlockedIds.Add(a.achievement_id);
         }
