@@ -762,10 +762,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Bienvenido al combate por turnos.\n\nResponde preguntas para poder atacar.\n\nCada
-    arma tiene da\xF1o y una probabilidad de acierto distinta.\nSi fallas una pregunta,
-    perder\xE1s el turno y tu precisi\xF3n bajar\xE1.\n\nLa Vara M\xE1gica Natural
-    restaura vida.\n\nDerrota al enemigo antes de que te derrote.\n"
+  m_text: "Instrucciones\n\nResponde preguntas para poder atacar y derrotar al enemigo
+    \n\nCada arma tiene da\xF1o y una probabilidad de acierto distinta.\n\nSi fallas
+    una pregunta, perder\xE1s el turno.\n\nLa Vara M\xE1gica Natural restaura vida.\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 84881fb2b4e6348c7a4099b99e22b174, type: 2}
   m_sharedMaterial: {fileID: 3722488332792778635, guid: 84881fb2b4e6348c7a4099b99e22b174, type: 2}
@@ -1163,9 +1162,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AdministradorFinalAaron
   textoResultado: {fileID: 0}
+  textoMonedas: {fileID: 0}
   colorVictoria: {r: 0, g: 1, b: 0, a: 1}
   colorDerrota: {r: 1, g: 0, b: 0, a: 1}
   colorNormal: {r: 1, g: 1, b: 1, a: 1}
+  colorMonedas: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
   clipVictoria: {fileID: 8300000, guid: 974aa9fd5a51a485093b70878167de6f, type: 3}
   clipDerrota: {fileID: 8300000, guid: bcd60f7864dd34d848e9cae93650b84f, type: 3}
   volumenResultado: 0.3
