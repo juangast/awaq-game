@@ -71,6 +71,12 @@ public class AchievementsAPIClientJuan : MonoBehaviour
         return dot > 0 ? s.Substring(0, dot) : s;
     }
 
+    public IEnumerator EnsureLoaded()
+    {
+        if (Achievements == null || Achievements.Count == 0)
+            yield return FetchAchievements();
+    }
+
     IEnumerator FetchAchievements()
     {
         string url = BaseUrl + "/achievement/list/" + GameId;

@@ -12,6 +12,7 @@ public class VictoriaSceneControllerJuan : MonoBehaviour
     IEnumerator EvaluateAfterFetch(int postulantId)
     {
         if (AchievementsAPIClientJuan.Instance == null) yield break;
+        yield return AchievementsAPIClientJuan.Instance.EnsureLoaded();
         yield return AchievementsAPIClientJuan.Instance.FetchUnlocked(postulantId);
         EvaluateAchievements(postulantId);
     }
