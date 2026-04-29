@@ -2946,8 +2946,8 @@ MonoBehaviour:
   tiempoDespuesHuidaJugador: 0.35
   feedbackMensaje: {fileID: 1972113757}
   colorMensajeNeutral: {r: 1, g: 1, b: 1, a: 1}
-  colorMensajeBueno: {r: 0, g: 1, b: 0, a: 1}
-  colorMensajeMalo: {r: 1, g: 0, b: 0, a: 1}
+  colorMensajeBueno: {r: 0.4196079, g: 0.5568628, b: 0.1372549, a: 1}
+  colorMensajeMalo: {r: 0.6980392, g: 0.1333333, b: 0.1333333, a: 1}
   feedbackVidaJugador: {fileID: 2029062438}
   feedbackVidaEnemigo: {fileID: 610439312}
   controlVidaJugador: {fileID: 1628684723}
