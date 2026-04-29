@@ -5,7 +5,6 @@ using TMPro;
 
 public class NPCPregunta_Juan : MonoBehaviour
 {
-    [Header("Referencias")]
     public UIController_Juan uiController;
     public GameObject panelPregunta;
     public TextMeshProUGUI textoPregunta;
@@ -70,18 +69,10 @@ public class NPCPregunta_Juan : MonoBehaviour
 
     void AbrirPregunta()
     {
-        if (QuestionsAPIClientJuan.Instance == null || !QuestionsAPIClientJuan.Instance.HasQuestions)
-        {
-            Debug.LogWarning("[NPCPregunta_Juan] Preguntas del API aun no disponibles. Intenta de nuevo en un momento.");
-            return;
-        }
+        if (QuestionsAPIClientJuan.Instance == null || !QuestionsAPIClientJuan.Instance.HasQuestions) return;
 
         currentQuestion = QuestionsAPIClientJuan.Instance.GetRandomQuestion();
-        if (currentQuestion == null)
-        {
-            Debug.LogWarning("[NPCPregunta_Juan] No se pudo obtener una pregunta aleatoria.");
-            return;
-        }
+        if (currentQuestion == null) return;
 
         if (SFXController_Juan.Instance != null)
             SFXController_Juan.Instance.PlayMagicBook();
@@ -114,20 +105,17 @@ public class NPCPregunta_Juan : MonoBehaviour
     void MostrarPregunta(QuestionDataJuan q)
     {
         textoPregunta.text = q.questionText;
-        EscribirOpcion(botonOpcion1, textoOpcion1, q.answers[0], 1);
-        EscribirOpcion(botonOpcion2, textoOpcion2, q.answers[1], 2);
-        EscribirOpcion(botonOpcion3, textoOpcion3, q.answers[2], 3);
-        EscribirOpcion(botonOpcion4, textoOpcion4, q.answers[3], 4);
+        EscribirOpcion(botonOpcion1, textoOpcion1, q.answers[0]);
+        EscribirOpcion(botonOpcion2, textoOpcion2, q.answers[1]);
+        EscribirOpcion(botonOpcion3, textoOpcion3, q.answers[2]);
+        EscribirOpcion(botonOpcion4, textoOpcion4, q.answers[3]);
     }
 
-    void EscribirOpcion(Button boton, TextMeshProUGUI tmpAsignado, string texto, int n)
+    void EscribirOpcion(Button boton, TextMeshProUGUI tmp, string texto)
     {
-        TextMeshProUGUI tmp = tmpAsignado;
         if (tmp == null && boton != null)
             tmp = boton.GetComponentInChildren<TextMeshProUGUI>(true);
-
-        if (tmp != null)
-            tmp.text = texto;
+        if (tmp != null) tmp.text = texto;
     }
 
     void CerrarPregunta()

@@ -42,7 +42,7 @@ public class QuestionsAPIClientJuan : MonoBehaviour
 
         if (web.result != UnityWebRequest.Result.Success)
         {
-            Debug.Log("[QuestionsAPIClientJuan] Error fetching questions: " + web.error + " | " + web.downloadHandler.text);
+            Debug.Log("no jalo: " + web.error);
             yield break;
         }
 
@@ -51,9 +51,8 @@ public class QuestionsAPIClientJuan : MonoBehaviour
         {
             apiQuestions = JsonConvert.DeserializeObject<List<APIQuestionsJuan>>(web.downloadHandler.text);
         }
-        catch (System.Exception e)
+        catch
         {
-            Debug.Log("[QuestionsAPIClientJuan] Error parsing questions JSON: " + e.Message);
             yield break;
         }
 
@@ -80,6 +79,5 @@ public class QuestionsAPIClientJuan : MonoBehaviour
         }
 
         Questions = parsed;
-        Debug.Log("[QuestionsAPIClientJuan] Questions loaded from API: " + Questions.Count);
     }
 }
