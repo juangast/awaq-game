@@ -3,7 +3,6 @@ using System.Text;
 using UnityEngine;
 using UnityEngine.Networking;
 
-
 public class CoinsAPIJuan : MonoBehaviour
 {
     public static CoinsAPIJuan Instance { get; private set; }
@@ -33,7 +32,6 @@ public class CoinsAPIJuan : MonoBehaviour
 
     IEnumerator PostCoinsCoroutine(int amount, string reason)
     {
-        
         string json = $"{{\"postulant_id\":{postulantId},\"amount\":{amount},\"reason\":\"Laberinto\"}}";
         byte[] body = Encoding.UTF8.GetBytes(json);
 
@@ -42,24 +40,13 @@ public class CoinsAPIJuan : MonoBehaviour
         uploader.contentType = "application/json";
         request.uploadHandler = uploader;
         request.downloadHandler = new DownloadHandlerBuffer();
-
-       
         request.SetRequestHeader("Content-Type", "application/json");
         request.SetRequestHeader("ngrok-skip-browser-warning", "true");
-
-
         request.certificateHandler = new ForceAcceptAllJuan();
 
         yield return request.SendWebRequest();
 
         if (request.result != UnityWebRequest.Result.Success)
-        {
-            Debug.LogError("[CoinsAPIJuan] Error posting coins: " + request.error);
-        }
-        else
-        {
-       
-            Debug.Log("[CoinsAPIJuan] Coins posted: " + request.downloadHandler.text);
-        }
+            Debug.Log("fallo coins: " + request.error);
     }
 }

@@ -22,7 +22,7 @@ public class AchievementsAPIClientJuan : MonoBehaviour
     private HashSet<int> unlockedIds = new HashSet<int>();
 
     private const int GameId = 5;
-    private const string BaseUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/luis";
+    private const string BaseUrl = "https://aposporic-lelah-microclimatic.ngrok-free.dev/gabriel";
 
     private void Awake()
     {
@@ -82,7 +82,7 @@ public class AchievementsAPIClientJuan : MonoBehaviour
 
         if (web.result != UnityWebRequest.Result.Success)
         {
-            Debug.Log("Error fetching achievements: " + web.error + " | " + web.downloadHandler.text);
+            Debug.Log("no jalo: " + web.error);
             yield break;
         }
 
@@ -90,13 +90,10 @@ public class AchievementsAPIClientJuan : MonoBehaviour
         {
             Achievements = JsonConvert.DeserializeObject<List<AchievementJuan>>(web.downloadHandler.text);
         }
-        catch (System.Exception e)
+        catch
         {
-            Debug.Log("Error parsing achievements JSON: " + e.Message);
             yield break;
         }
-
-        Debug.Log("Achievements loaded from API: " + Achievements.Count);
     }
 
     public IEnumerator FetchUnlocked(int postulantId)
@@ -109,10 +106,7 @@ public class AchievementsAPIClientJuan : MonoBehaviour
         yield return web.SendWebRequest();
 
         if (web.result != UnityWebRequest.Result.Success)
-        {
-            Debug.Log("Error fetching unlocked: " + web.error + " | " + web.downloadHandler.text);
             yield break;
-        }
 
         try
         {
@@ -121,22 +115,14 @@ public class AchievementsAPIClientJuan : MonoBehaviour
             if (list != null)
                 foreach (var a in list) unlockedIds.Add(a.achievement_id);
         }
-        catch (System.Exception e)
-        {
-            Debug.Log("Error parsing unlocked JSON: " + e.Message);
-        }
+        catch { }
     }
 
     public void UnlockByKey(int postulantId, string imageKey)
     {
         AchievementJuan a = FindByImageKey(imageKey);
-        if (a == null)
-        {
-            Debug.LogWarning("Achievement not found for key: " + imageKey);
-            return;
-        }
-        if (unlockedIds.Contains(a.achievement_id))
-            return;
+        if (a == null) return;
+        if (unlockedIds.Contains(a.achievement_id)) return;
 
         unlockedIds.Add(a.achievement_id);
 
@@ -159,10 +145,5 @@ public class AchievementsAPIClientJuan : MonoBehaviour
         web.SetRequestHeader("ngrok-skip-browser-warning", "true");
         web.certificateHandler = new ForceAcceptAllJuan();
         yield return web.SendWebRequest();
-
-        if (web.result != UnityWebRequest.Result.Success)
-            Debug.Log("Error unlocking achievement " + achievementId + ": " + web.error + " | " + web.downloadHandler.text);
-        else
-            Debug.Log("Unlock response (" + achievementId + "): " + web.downloadHandler.text);
     }
 }

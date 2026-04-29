@@ -19,8 +19,6 @@ public class JugadorAtaque_Juan : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log("Golpee a: " + other.name);
-
         VidaEnemigo_Juan enemigo = other.GetComponent<VidaEnemigo_Juan>();
 
         if (enemigo == null)
@@ -30,7 +28,6 @@ public class JugadorAtaque_Juan : MonoBehaviour
 
         if (enemigo != null)
         {
-            Debug.Log("Le hice dano");
             enemigo.TakeDamage(damage);
         }
     }
