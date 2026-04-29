@@ -6,18 +6,29 @@ public class ProfileHeader_gabriel : MonoBehaviour{
     [SerializeField] private TMP_Text usernameLabel;
     [SerializeField] private Image catImage;
     [SerializeField] private SkinEntry_gabriel[] skinMap;
-    [SerializeField] private Sprite defaultSkin;
 
     private void Start(){
         if (usernameLabel != null)
             usernameLabel.text = PlayerPrefs.GetString("Username", "");
 
         if (catImage != null)
-            catImage.sprite = ResolveSkin(PlayerPrefs.GetString("SkinUrl", ""));
+        {
+            Sprite skin = ResolveSkin(PlayerPrefs.GetString("SkinUrl", ""));
+            if (skin != null)
+            {
+                catImage.sprite = skin;
+                catImage.color = Color.white;
+            }
+            else
+            {
+                catImage.sprite = null;
+                catImage.color = new Color(1, 1, 1, 0);
+            }
+        }
     }
 
     private Sprite ResolveSkin(string url){
-        if (string.IsNullOrEmpty(url)) return defaultSkin;
+        if (string.IsNullOrEmpty(url)) return null;
 
         string name = System.IO.Path.GetFileNameWithoutExtension(url);
         if (skinMap != null)
@@ -26,6 +37,6 @@ public class ProfileHeader_gabriel : MonoBehaviour{
                 if (entry != null && entry.apiName == name && entry.sprite != null)
                     return entry.sprite;
         }
-        return defaultSkin;
+        return null;
     }
 }

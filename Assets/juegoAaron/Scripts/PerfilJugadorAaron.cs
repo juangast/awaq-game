@@ -7,7 +7,6 @@ public class PerfilJugadorAaron : MonoBehaviour
     [SerializeField] private TMP_Text textoUsuario;
     [SerializeField] private Image imagenSkin;
     [SerializeField] private SkinEntryLuis[] mapaSkins;
-    [SerializeField] private Sprite skinPorDefecto;
 
     private void Start()
     {
@@ -15,12 +14,24 @@ public class PerfilJugadorAaron : MonoBehaviour
             textoUsuario.text = PlayerPrefs.GetString("Username", "Jugador");
 
         if (imagenSkin != null)
-            imagenSkin.sprite = ObtenerSkin(PlayerPrefs.GetString("SkinUrl", ""));
+        {
+            Sprite skin = ObtenerSkin(PlayerPrefs.GetString("SkinUrl", ""));
+            if (skin != null)
+            {
+                imagenSkin.sprite = skin;
+                imagenSkin.color = Color.white;
+            }
+            else
+            {
+                imagenSkin.sprite = null;
+                imagenSkin.color = new Color(1, 1, 1, 0);
+            }
+        }
     }
 
     private Sprite ObtenerSkin(string url)
     {
-        if (string.IsNullOrEmpty(url)) return skinPorDefecto;
+        if (string.IsNullOrEmpty(url)) return null;
 
         string nombre = System.IO.Path.GetFileNameWithoutExtension(url);
         if (mapaSkins != null)
@@ -29,6 +40,6 @@ public class PerfilJugadorAaron : MonoBehaviour
                 if (entry != null && entry.apiName == nombre && entry.sprite != null)
                     return entry.sprite;
         }
-        return skinPorDefecto;
+        return null;
     }
 }
