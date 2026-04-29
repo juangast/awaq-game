@@ -25,6 +25,7 @@ public class EndSceneControllerLuis : MonoBehaviour
     IEnumerator EvaluateAfterFetch(int postulantId, int total, string difficultyName)
     {
         if (AchievementsAPIClientLuis.Instance == null) yield break;
+        yield return AchievementsAPIClientLuis.Instance.EnsureLoaded();
         yield return AchievementsAPIClientLuis.Instance.FetchUnlocked(postulantId);
         EvaluateAchievements(postulantId, total, difficultyName);
     }

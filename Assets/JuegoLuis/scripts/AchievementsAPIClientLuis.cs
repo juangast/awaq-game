@@ -63,6 +63,12 @@ public class AchievementsAPIClientLuis : MonoBehaviour
         return null;
     }
 
+    public IEnumerator EnsureLoaded()
+    {
+        if (Achievements == null || Achievements.Count == 0)
+            yield return FetchAchievements();
+    }
+
     IEnumerator FetchAchievements()
     {
         string url = BaseUrl + "/achievement/list/" + GameId;
