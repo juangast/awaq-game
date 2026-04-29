@@ -16,10 +16,6 @@ public class MenuPrincipal_Juan : MonoBehaviour
 
     public void Salir()
     {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
+        SceneManager.LoadScene("MenuTresJuegos");
     }
 }

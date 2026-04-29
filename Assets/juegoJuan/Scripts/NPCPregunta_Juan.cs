@@ -19,7 +19,6 @@ public class NPCPregunta_Juan : MonoBehaviour
     public TextMeshProUGUI textoOpcion4;
     public TextMeshProUGUI mensajeTexto;
 
-    private bool jugadorCerca = false;
     private bool yaRespondio = false;
     private bool esteActivo = false;
 
@@ -63,11 +62,6 @@ public class NPCPregunta_Juan : MonoBehaviour
         var kb = Keyboard.current;
         if (kb == null) return;
 
-        if (jugadorCerca && !yaRespondio && npcActual == null && kb.eKey.wasPressedThisFrame)
-        {
-            AbrirPregunta();
-        }
-
         if (esteActivo && kb.escapeKey.wasPressedThisFrame)
         {
             CerrarPregunta();
@@ -82,14 +76,11 @@ public class NPCPregunta_Juan : MonoBehaviour
             return;
         }
 
+        currentQuestion = QuestionsAPIClientJuan.Instance.GetRandomQuestion();
         if (currentQuestion == null)
         {
-            currentQuestion = QuestionsAPIClientJuan.Instance.GetRandomQuestion();
-            if (currentQuestion == null)
-            {
-                Debug.LogWarning("[NPCPregunta_Juan] No se pudo obtener una pregunta aleatoria.");
-                return;
-            }
+            Debug.LogWarning("[NPCPregunta_Juan] No se pudo obtener una pregunta aleatoria.");
+            return;
         }
 
         if (SFXController_Juan.Instance != null)
@@ -123,10 +114,20 @@ public class NPCPregunta_Juan : MonoBehaviour
     void MostrarPregunta(QuestionDataJuan q)
     {
         textoPregunta.text = q.questionText;
-        if (textoOpcion1 != null) textoOpcion1.text = q.answers[0];
-        if (textoOpcion2 != null) textoOpcion2.text = q.answers[1];
-        if (textoOpcion3 != null) textoOpcion3.text = q.answers[2];
-        if (textoOpcion4 != null) textoOpcion4.text = q.answers[3];
+        EscribirOpcion(botonOpcion1, textoOpcion1, q.answers[0], 1);
+        EscribirOpcion(botonOpcion2, textoOpcion2, q.answers[1], 2);
+        EscribirOpcion(botonOpcion3, textoOpcion3, q.answers[2], 3);
+        EscribirOpcion(botonOpcion4, textoOpcion4, q.answers[3], 4);
+    }
+
+    void EscribirOpcion(Button boton, TextMeshProUGUI tmpAsignado, string texto, int n)
+    {
+        TextMeshProUGUI tmp = tmpAsignado;
+        if (tmp == null && boton != null)
+            tmp = boton.GetComponentInChildren<TextMeshProUGUI>(true);
+
+        if (tmp != null)
+            tmp.text = texto;
     }
 
     void CerrarPregunta()
@@ -137,27 +138,12 @@ public class NPCPregunta_Juan : MonoBehaviour
         Time.timeScale = 1f;
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (other.CompareTag("Player"))
-        {
-            jugadorCerca = true;
-            if (mensajeTexto != null && !yaRespondio)
-            {
-                mensajeTexto.text = "Presiona E para interactuar";
-                mensajeTexto.gameObject.SetActive(true);
-            }
-        }
-    }
+        if (yaRespondio) return;
+        if (npcActual != null) return;
+        if (!collision.gameObject.CompareTag("Player")) return;
 
-    private void OnTriggerExit2D(Collider2D other)
-    {
-        if (other.CompareTag("Player"))
-        {
-            jugadorCerca = false;
-            if (mensajeTexto != null)
-                mensajeTexto.gameObject.SetActive(false);
-            CerrarPregunta();
-        }
+        AbrirPregunta();
     }
 }
